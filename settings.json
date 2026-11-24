@@ -767,8 +767,8 @@
         {
           "key": "settingsSkin",
           "type": "enum",
-          "values": ["auto", "space", "crt", "modern"],
-          "label": "Settings sheet skin (Super+Alt+I): auto — by the rice"
+          "values": ["auto", "space", "vitreus", "crt", "modern", "rumda", "yami", "bruteon", "cozytile", "surface", "unit3", "dotmatrix", "glyph"],
+          "label": "Settings sheet skin (Super+Alt+I): auto — the rice's own"
         },
         {
           "key": "overviewStyle",
