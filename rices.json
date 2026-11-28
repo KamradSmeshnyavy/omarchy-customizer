@@ -366,6 +366,38 @@
         "Handheld-Nso",
         "Handheld-Custom"
       ]
+    },
+    {
+      "id": "fantasy",
+      "name": "Fantasy",
+      "after": "own (palettes: Lospec authors)",
+      "note": "The desktop is a made-up 16-colour fantasy console with its built-in editor: the bar is the red editor strip with numbered tabs for workspaces, Super+M is the sprite editor of settings (a 4×4 grid of tiles, sprite flags for levels, the CODE tab for sections), the dashboard is the editor with SPRITE / MAP / SFX / MUSIC / CARTS tabs, a tracker player, speech bubbles for notifications, a 16-colour OSD scale, a cartridge load for the lock. 12 open Lospec palettes and your own 16 colours — omarchy-fantasy-colors or the settings sheet.",
+      "note_ru": "Стол — выдуманная 16-цветная фэнтези-консоль со встроенным редактором: бар — красная строка редактора с вкладками-столами, Super+M — редактор спрайтов настроек (сетка тайлов 4×4, флаги спрайта для уровней, вкладка CODE для разделов), дашборд — редактор с вкладками SPRITE / MAP / SFX / MUSIC / CARTS, плеер — трекер, уведомления — пузыри-реплики, OSD — шкала из 16 цветов, блокировка — загрузка картриджа. 12 открытых палитр Lospec и свои 16 цветов — omarchy-fantasy-colors или панель настроек.",
+      "variants": [
+        {
+          "preset": "Fantasy-Sweetie16",
+          "name": "Fantasy",
+          "name_ru": "Fantasy"
+        }
+      ],
+      "dynamic": {
+        "wallhaven": "pixel art city"
+      },
+      "profiles": [
+        "Fantasy-Sweetie16",
+        "Fantasy-Pico8",
+        "Fantasy-Endesga16",
+        "Fantasy-Db16",
+        "Fantasy-Arne16",
+        "Fantasy-Na16",
+        "Fantasy-SteamLords",
+        "Fantasy-Aap16",
+        "Fantasy-Bubblegum16",
+        "Fantasy-IslandJoy16",
+        "Fantasy-Commodore64",
+        "Fantasy-Cga16",
+        "Fantasy-Custom"
+      ]
     }
   ]
 }

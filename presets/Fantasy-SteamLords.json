@@ -1,0 +1,10 @@
+{
+  "name": "Fantasy Steam Lords",
+  "name_ru": "Fantasy Steam Lords",
+  "note": "Own pixel rice — a 16-colour fantasy console, palette Steam Lords by Slynyrd (Lospec). Without pictures in ~/Wallpapers the wallpaper is the generated tile map 1-scene.png.",
+  "note_ru": "Свой пиксельный райс — 16-цветная фэнтези-консоль, палитра Steam Lords (Slynyrd, Lospec). Без картинок в ~/Wallpapers обои — карта тайлов генератора 1-scene.png.",
+  "style": "fantasy",
+  "theme": "fantasy-steamlords",
+  "wallpaper": "~/.config/omarchy/themes/fantasy-steamlords/backgrounds/0-original.png",
+  "fonts": "fantasy"
+}

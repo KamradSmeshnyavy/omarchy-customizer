@@ -1,0 +1,10 @@
+{
+  "name": "Fantasy Commodore 64",
+  "name_ru": "Fantasy Commodore 64",
+  "note": "Own pixel rice — a 16-colour fantasy console, palette Commodore 64 by Pepto (Lospec). Without pictures in ~/Wallpapers the wallpaper is the generated tile map 1-scene.png.",
+  "note_ru": "Свой пиксельный райс — 16-цветная фэнтези-консоль, палитра Commodore 64 (Pepto, Lospec). Без картинок в ~/Wallpapers обои — карта тайлов генератора 1-scene.png.",
+  "style": "fantasy",
+  "theme": "fantasy-c64",
+  "wallpaper": "~/.config/omarchy/themes/fantasy-c64/backgrounds/0-original.png",
+  "fonts": "fantasy"
+}

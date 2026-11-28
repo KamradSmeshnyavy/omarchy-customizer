@@ -1,0 +1,10 @@
+{
+  "name": "Fantasy CGA 16",
+  "name_ru": "Fantasy CGA 16",
+  "note": "Own pixel rice — a 16-colour fantasy console, palette CGA 16 by IBM PC (Lospec). Without pictures in ~/Wallpapers the wallpaper is the generated tile map 1-scene.png.",
+  "note_ru": "Свой пиксельный райс — 16-цветная фэнтези-консоль, палитра CGA 16 (IBM PC, Lospec). Без картинок в ~/Wallpapers обои — карта тайлов генератора 1-scene.png.",
+  "style": "fantasy",
+  "theme": "fantasy-cga",
+  "wallpaper": "~/.config/omarchy/themes/fantasy-cga/backgrounds/0-original.png",
+  "fonts": "fantasy"
+}

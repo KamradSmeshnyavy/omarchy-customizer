@@ -319,6 +319,16 @@ styles = {
         picker="handheld", dash_anim="fade", sound_pack="retro", window_sounds=True, fonts="handheld",
         attach="floating",
         look={"elevation": 0, "motion": 1.0, "material": "solid", "cornerScale": 0, "typeface": "shell"}),
+    "fantasy": plain(
+        "Fantasy", "Fantasy",
+        "Own pixel rice — the desktop is a made-up 16-colour fantasy console with its built-in editor: a red editor strip for a bar with numbered tabs for workspaces, Super+M is the sprite editor of settings (tiles, sprite flags for levels, a CODE tab for sections), the dashboard is the editor with SPRITE / MAP / SFX / MUSIC / CARTS tabs, speech bubbles for notifications, a cartridge load for the lock; Press Start 2P titles and Departure Mono; 12 Lospec palettes and your own 16 colours.",
+        "Свой пиксельный райс — стол как выдуманная 16-цветная фэнтези-консоль со встроенным редактором: бар — красная строка редактора с вкладками-столами, Super+M — редактор спрайтов настроек (тайлы, флаги спрайта для уровней, вкладка CODE для разделов), дашборд — редактор с вкладками SPRITE / MAP / SFX / MUSIC / CARTS, уведомления — пузыри-реплики, блокировка — загрузка картриджа; заголовки Press Start 2P и Departure Mono; 12 палитр Lospec и свои 16 цветов.",
+        geom={"gapsIn": 4, "gapsOut": 10, "borderSize": 2, "rounding": 0, "shadow": False},
+        bar="fantasy", opacity="solid", blur="off", anims="fantasy", lock="fantasy", launcher="fantasy",
+        radius=0, alpha=1.0, cards="fantasy", fx={"type": "fade", "duration": 300, "easing": "Linear"},
+        picker="fantasy", dash_anim="fade", sound_pack="retro", window_sounds=True, fonts="fantasy",
+        attach="floating",
+        look={"elevation": 0, "motion": 1.0, "material": "solid", "cornerScale": 0, "typeface": "shell"}),
 
 }
 
@@ -401,6 +411,11 @@ styles["handheld"]["widgets"].update(dashStyle="handheld", dashFollowBar=False, 
 styles["handheld"]["osd"].update(osdStyle="handheld", osdSide="bottom")
 styles["handheld"]["notifications"].update(notifyStyle="stock", notifyCards="handheld", notifyRadius=0, notifyWidth=380,
                                            notifyCorner="top-right")
+styles["fantasy"]["barLayout"] = "fantasy"
+styles["fantasy"]["widgets"].update(dashStyle="fantasy", dashFollowBar=False, dashBackground="background", dashAlpha=1)
+styles["fantasy"]["osd"].update(osdStyle="fantasy", osdSide="bottom")
+styles["fantasy"]["notifications"].update(notifyStyle="stock", notifyCards="fantasy", notifyRadius=0, notifyWidth=400,
+                                          notifyCorner="top-right")
 styles["quest"]["barLayout"] = "quest"
 styles["quest"]["widgets"].update(dashStyle="quest", dashFollowBar=False, dashBackground="background", dashAlpha=0.96)
 styles["quest"]["osd"].update(osdStyle="quest", osdSide="bottom")
@@ -416,7 +431,7 @@ THEMES = {"dotmatrix": ("nothing-steel-mono", "nothing-ashlight-mono"), "glyph":
           "glass": ("catppuccin", "catppuccin-latte"), "liquid": ("catppuccin", "catppuccin-latte"), "fluent": ("tokyo-night", "rose-pine"),
           "paper": ("kanagawa", "kanagawa-lotus"), "neumorph": ("nord", "bliss"),
           "brutal": ("gruvbox-material", "flexoki-light"), "retro": ("ibm", "bliss"), "neon": ("cyber-aura", ""),
-          "yami": ("yami-ash", ""), "rumda": ("rumda-dark", "rumda-light"), "surface": ("surface-dark", "surface-light"), "cozytile": ("cozytile-cozy", "cozytile-carbon"), "bruteon": ("bruteon-dark", "bruteon-light"), "unit3": ("unit3-dark", "unit3-paper"), "space": ("space-dusk", ""), "crt": ("crt-phosphor", ""), "modern": ("modern-default", ""), "quest": ("quest-classic", "quest-parchment"), "room": ("room-evening", "room-sakura"), "handheld": ("handheld-dmg", "handheld-dmg")}
+          "yami": ("yami-ash", ""), "rumda": ("rumda-dark", "rumda-light"), "surface": ("surface-dark", "surface-light"), "cozytile": ("cozytile-cozy", "cozytile-carbon"), "bruteon": ("bruteon-dark", "bruteon-light"), "unit3": ("unit3-dark", "unit3-paper"), "space": ("space-dusk", ""), "crt": ("crt-phosphor", ""), "modern": ("modern-default", ""), "quest": ("quest-classic", "quest-parchment"), "room": ("room-evening", "room-sakura"), "handheld": ("handheld-dmg", "handheld-dmg"), "fantasy": ("fantasy-sweetie16", "fantasy-sweetie16")}
 for name, st in styles.items():
     dark, light = THEMES[name]
     st["theme"] = {"dark": dark, "light": light or dark}

@@ -1,0 +1,10 @@
+{
+  "name": "Fantasy Arne 16",
+  "name_ru": "Fantasy Arne 16",
+  "note": "Own pixel rice — a 16-colour fantasy console, palette Arne 16 by Arne Niklas Jansson (Lospec). Without pictures in ~/Wallpapers the wallpaper is the generated tile map 1-scene.png.",
+  "note_ru": "Свой пиксельный райс — 16-цветная фэнтези-консоль, палитра Arne 16 (Arne Niklas Jansson, Lospec). Без картинок в ~/Wallpapers обои — карта тайлов генератора 1-scene.png.",
+  "style": "fantasy",
+  "theme": "fantasy-arne16",
+  "wallpaper": "~/.config/omarchy/themes/fantasy-arne16/backgrounds/0-original.png",
+  "fonts": "fantasy"
+}

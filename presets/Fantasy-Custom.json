@@ -1,0 +1,10 @@
+{
+  "name": "Fantasy — свои цвета",
+  "name_ru": "Fantasy — свои цвета",
+  "note": "Own pixel rice Fantasy in your own 16 colours (omarchy-fantasy-colors set … or the settings sheet, Super+Alt+I).",
+  "note_ru": "Свой пиксельный райс Fantasy в ваших 16 цветах (omarchy-fantasy-colors set … или панель настроек, Super+Alt+I).",
+  "style": "fantasy",
+  "theme": "fantasy-custom",
+  "wallpaper": "~/.config/omarchy/themes/fantasy-custom/backgrounds/0-original.png",
+  "fonts": "fantasy"
+}

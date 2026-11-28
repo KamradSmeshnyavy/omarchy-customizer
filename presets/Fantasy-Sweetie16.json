@@ -1,0 +1,10 @@
+{
+  "name": "Fantasy Sweetie 16",
+  "name_ru": "Fantasy Sweetie 16",
+  "note": "Own pixel rice — a 16-colour fantasy console, palette Sweetie 16 by GrafxKid (Lospec). Without pictures in ~/Wallpapers the wallpaper is the generated tile map 1-scene.png.",
+  "note_ru": "Свой пиксельный райс — 16-цветная фэнтези-консоль, палитра Sweetie 16 (GrafxKid, Lospec). Без картинок в ~/Wallpapers обои — карта тайлов генератора 1-scene.png.",
+  "style": "fantasy",
+  "theme": "fantasy-sweetie16",
+  "wallpaper": "~/.config/omarchy/themes/fantasy-sweetie16/backgrounds/0-original.png",
+  "fonts": "fantasy"
+}

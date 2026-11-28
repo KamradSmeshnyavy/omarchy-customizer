@@ -1,0 +1,10 @@
+{
+  "name": "Fantasy Island Joy 16",
+  "name_ru": "Fantasy Island Joy 16",
+  "note": "Own pixel rice — a 16-colour fantasy console, palette Island Joy 16 by Kerrie Lake (Lospec). Without pictures in ~/Wallpapers the wallpaper is the generated tile map 1-scene.png.",
+  "note_ru": "Свой пиксельный райс — 16-цветная фэнтези-консоль, палитра Island Joy 16 (Kerrie Lake, Lospec). Без картинок в ~/Wallpapers обои — карта тайлов генератора 1-scene.png.",
+  "style": "fantasy",
+  "theme": "fantasy-islandjoy16",
+  "wallpaper": "~/.config/omarchy/themes/fantasy-islandjoy16/backgrounds/0-original.png",
+  "fonts": "fantasy"
+}

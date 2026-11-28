@@ -1,0 +1,126 @@
+{
+  "name": "Fantasy",
+  "name_ru": "Fantasy",
+  "note": "Own pixel rice — the desktop is a made-up 16-colour fantasy console with its built-in editor: a red editor strip for a bar with numbered tabs for workspaces, Super+M is the sprite editor of settings (tiles, sprite flags for levels, a CODE tab for sections), the dashboard is the editor with SPRITE / MAP / SFX / MUSIC / CARTS tabs, speech bubbles for notifications, a cartridge load for the lock; Press Start 2P titles and Departure Mono; 12 Lospec palettes and your own 16 colours.",
+  "note_ru": "Свой пиксельный райс — стол как выдуманная 16-цветная фэнтези-консоль со встроенным редактором: бар — красная строка редактора с вкладками-столами, Super+M — редактор спрайтов настроек (тайлы, флаги спрайта для уровней, вкладка CODE для разделов), дашборд — редактор с вкладками SPRITE / MAP / SFX / MUSIC / CARTS, уведомления — пузыри-реплики, блокировка — загрузка картриджа; заголовки Press Start 2P и Departure Mono; 12 палитр Lospec и свои 16 цветов.",
+  "anims": "fantasy",
+  "opacity": "solid",
+  "blur": "off",
+  "shader": "off",
+  "hyprGeometry": {
+    "gapsIn": 4,
+    "gapsOut": 10,
+    "borderSize": 2,
+    "rounding": 0,
+    "shadow": false,
+    "noGaps": false
+  },
+  "barSkin": "fantasy",
+  "barLayout": "fantasy",
+  "barTransparent": false,
+  "lock": {
+    "design": "fantasy",
+    "wallpaperBlur": 0,
+    "wallpaperDim": 0.35
+  },
+  "launcher": {
+    "skin": "fantasy",
+    "backdrop": 0.75
+  },
+  "wallpaperFx": {
+    "type": "fade",
+    "duration": 300,
+    "easing": "Linear"
+  },
+  "imagePicker": {
+    "style": "fantasy",
+    "cardRadius": 0,
+    "selectedBorder": 1,
+    "dim": 0.5
+  },
+  "widgets": {
+    "widgetStyle": "style",
+    "clockStyle": "big",
+    "network": false,
+    "networkAnchor": "top-left",
+    "media": true,
+    "mediaAnchor": "bottom-left",
+    "dashStyle": "fantasy",
+    "dashFollowBar": false,
+    "dashAttach": "floating",
+    "dashBackground": "background",
+    "dashAlpha": 1,
+    "dashRadius": 0,
+    "dashBorder": true,
+    "dashAnimation": "fade",
+    "dashDuration": 250,
+    "home": false,
+    "deck": false,
+    "homeLayout": "auto",
+    "homeCards": "auto",
+    "homeHideWidgets": true,
+    "deckLayout": "auto",
+    "deckCards": "auto",
+    "deckTrigger": "dwell",
+    "settingsPanel": "auto",
+    "powerStyle": "auto",
+    "clipboardPanel": "auto",
+    "term": false,
+    "termAnchor": "top-left",
+    "sysinfoStyle": "rings",
+    "mediaStyle": "default",
+    "weather": false,
+    "overviewStyle": "auto"
+  },
+  "osd": {
+    "osdStyle": "fantasy",
+    "osdFollowBar": true,
+    "osdAttach": "floating",
+    "osdBackground": "background",
+    "osdAlpha": 1.0,
+    "osdRadius": 0,
+    "osdSide": "bottom",
+    "osdAlign": "center"
+  },
+  "notifications": {
+    "notifyStyle": "stock",
+    "notifyFollowBar": true,
+    "notifyAttach": "floating",
+    "notifyBackground": "background",
+    "notifyAlpha": 1.0,
+    "notifyRadius": 0,
+    "notifyCards": "fantasy",
+    "notifyCorner": "top-right",
+    "notifyWidth": 400
+  },
+  "sounds": {
+    "soundPack": "retro",
+    "windowSounds": true
+  },
+  "glyph": {
+    "glyphEnabled": false,
+    "glyphColor": "foreground",
+    "glyphCriticalColor": "urgent",
+    "glyphDuration": 1100,
+    "glyphThickness": 2.5,
+    "glyphInsetMode": "auto"
+  },
+  "fonts": "fantasy",
+  "look": {
+    "texture": "",
+    "elevation": 0,
+    "motion": 1.0,
+    "material": "solid",
+    "cornerScale": 0,
+    "typeface": "shell"
+  },
+  "wallpaperLook": {
+    "look": "color",
+    "pitch": 10,
+    "bright": 100
+  },
+  "theme": {
+    "dark": "fantasy-sweetie16",
+    "light": "fantasy-sweetie16"
+  }
+}

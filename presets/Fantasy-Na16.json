@@ -1,0 +1,10 @@
+{
+  "name": "Fantasy Na16",
+  "name_ru": "Fantasy Na16",
+  "note": "Own pixel rice — a 16-colour fantasy console, palette Na16 by Nauris (Lospec). Without pictures in ~/Wallpapers the wallpaper is the generated tile map 1-scene.png.",
+  "note_ru": "Свой пиксельный райс — 16-цветная фэнтези-консоль, палитра Na16 (Nauris, Lospec). Без картинок в ~/Wallpapers обои — карта тайлов генератора 1-scene.png.",
+  "style": "fantasy",
+  "theme": "fantasy-na16",
+  "wallpaper": "~/.config/omarchy/themes/fantasy-na16/backgrounds/0-original.png",
+  "fonts": "fantasy"
+}

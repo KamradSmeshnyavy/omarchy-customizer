@@ -1,0 +1,10 @@
+{
+  "name": "Fantasy Endesga 16",
+  "name_ru": "Fantasy Endesga 16",
+  "note": "Own pixel rice — a 16-colour fantasy console, palette Endesga 16 by ENDESGA (Lospec). Without pictures in ~/Wallpapers the wallpaper is the generated tile map 1-scene.png.",
+  "note_ru": "Свой пиксельный райс — 16-цветная фэнтези-консоль, палитра Endesga 16 (ENDESGA, Lospec). Без картинок в ~/Wallpapers обои — карта тайлов генератора 1-scene.png.",
+  "style": "fantasy",
+  "theme": "fantasy-endesga16",
+  "wallpaper": "~/.config/omarchy/themes/fantasy-endesga16/backgrounds/0-original.png",
+  "fonts": "fantasy"
+}
