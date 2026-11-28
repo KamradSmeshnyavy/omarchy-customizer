@@ -1,0 +1,126 @@
+{
+  "name": "Handheld",
+  "name_ru": "Handheld",
+  "note": "Own pixel rice — the whole desktop is a handheld console screen in four tones with an LCD grid: no transparency or smoothing, a thin status line of a bar, the console itself on Super+M (D-pad, A / B, SELECT / START), a save-and-status screen with a snake game as the dashboard, cartridges for windows; Press Start 2P titles and Departure Mono; 27 palettes and your own four colours.",
+  "note_ru": "Свой пиксельный райс — весь стол как экран карманной консоли в четыре тона с сеткой LCD: без прозрачности и сглаживания, бар — тонкая строка статуса, на Super+M — сама консоль (крестовина, A / B, SELECT / START), дашборд — экран сохранений и статуса со змейкой, окна — картриджи; заголовки Press Start 2P и Departure Mono; 27 палитр и свои четыре цвета.",
+  "anims": "handheld",
+  "opacity": "solid",
+  "blur": "off",
+  "shader": "off",
+  "hyprGeometry": {
+    "gapsIn": 4,
+    "gapsOut": 10,
+    "borderSize": 3,
+    "rounding": 0,
+    "shadow": false,
+    "noGaps": false
+  },
+  "barSkin": "handheld",
+  "barLayout": "handheld",
+  "barTransparent": false,
+  "lock": {
+    "design": "handheld",
+    "wallpaperBlur": 0,
+    "wallpaperDim": 0.35
+  },
+  "launcher": {
+    "skin": "handheld",
+    "backdrop": 0.75
+  },
+  "wallpaperFx": {
+    "type": "fade",
+    "duration": 250,
+    "easing": "Linear"
+  },
+  "imagePicker": {
+    "style": "handheld",
+    "cardRadius": 0,
+    "selectedBorder": 1,
+    "dim": 0.5
+  },
+  "widgets": {
+    "widgetStyle": "style",
+    "clockStyle": "big",
+    "network": false,
+    "networkAnchor": "top-left",
+    "media": true,
+    "mediaAnchor": "bottom-left",
+    "dashStyle": "handheld",
+    "dashFollowBar": false,
+    "dashAttach": "floating",
+    "dashBackground": "background",
+    "dashAlpha": 1,
+    "dashRadius": 0,
+    "dashBorder": true,
+    "dashAnimation": "fade",
+    "dashDuration": 225,
+    "home": false,
+    "deck": false,
+    "homeLayout": "auto",
+    "homeCards": "auto",
+    "homeHideWidgets": true,
+    "deckLayout": "auto",
+    "deckCards": "auto",
+    "deckTrigger": "dwell",
+    "settingsPanel": "auto",
+    "powerStyle": "auto",
+    "clipboardPanel": "auto",
+    "term": false,
+    "termAnchor": "top-left",
+    "sysinfoStyle": "rings",
+    "mediaStyle": "default",
+    "weather": false,
+    "overviewStyle": "auto"
+  },
+  "osd": {
+    "osdStyle": "handheld",
+    "osdFollowBar": true,
+    "osdAttach": "floating",
+    "osdBackground": "background",
+    "osdAlpha": 1.0,
+    "osdRadius": 0,
+    "osdSide": "bottom",
+    "osdAlign": "center"
+  },
+  "notifications": {
+    "notifyStyle": "stock",
+    "notifyFollowBar": true,
+    "notifyAttach": "floating",
+    "notifyBackground": "background",
+    "notifyAlpha": 1.0,
+    "notifyRadius": 0,
+    "notifyCards": "handheld",
+    "notifyCorner": "top-right",
+    "notifyWidth": 380
+  },
+  "sounds": {
+    "soundPack": "retro",
+    "windowSounds": true
+  },
+  "glyph": {
+    "glyphEnabled": false,
+    "glyphColor": "foreground",
+    "glyphCriticalColor": "urgent",
+    "glyphDuration": 1100,
+    "glyphThickness": 2.5,
+    "glyphInsetMode": "auto"
+  },
+  "fonts": "handheld",
+  "look": {
+    "texture": "",
+    "elevation": 0,
+    "motion": 1.0,
+    "material": "solid",
+    "cornerScale": 0,
+    "typeface": "shell"
+  },
+  "wallpaperLook": {
+    "look": "color",
+    "pitch": 10,
+    "bright": 100
+  },
+  "theme": {
+    "dark": "handheld-dmg",
+    "light": "handheld-dmg"
+  }
+}

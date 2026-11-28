@@ -1,0 +1,10 @@
+{
+  "name": "Handheld Kirokaze Gameboy",
+  "name_ru": "Handheld Kirokaze Gameboy",
+  "note": "Own pixel rice — a handheld console screen in four tones (palette by Kirokaze, Lospec). Without pictures in ~/Wallpapers the wallpaper is the generated hills scene 1-scene.png.",
+  "note_ru": "Свой пиксельный райс — экран карманной консоли в четыре тона (палитра Kirokaze, Lospec). Без картинок в ~/Wallpapers обои — холмы генератора 1-scene.png.",
+  "style": "handheld",
+  "theme": "handheld-kirokaze",
+  "wallpaper": "~/.config/omarchy/themes/handheld-kirokaze/backgrounds/0-original.png",
+  "fonts": "handheld"
+}

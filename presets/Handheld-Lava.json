@@ -1,0 +1,10 @@
+{
+  "name": "Handheld Lava-GB",
+  "name_ru": "Handheld Lava-GB",
+  "note": "Own pixel rice — a handheld console screen in four tones (palette by Aero, Lospec). Without pictures in ~/Wallpapers the wallpaper is the generated hills scene 1-scene.png.",
+  "note_ru": "Свой пиксельный райс — экран карманной консоли в четыре тона (палитра Aero, Lospec). Без картинок в ~/Wallpapers обои — холмы генератора 1-scene.png.",
+  "style": "handheld",
+  "theme": "handheld-lava",
+  "wallpaper": "~/.config/omarchy/themes/handheld-lava/backgrounds/0-original.png",
+  "fonts": "handheld"
+}

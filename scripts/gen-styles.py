@@ -309,6 +309,16 @@ styles = {
         picker="room", dash_anim="fade", sound_pack="classic", window_sounds=False, fonts="room",
         attach="floating",
         look={"elevation": 0, "motion": 0.8, "material": "solid", "cornerScale": 1, "typeface": "shell"}),
+    "handheld": plain(
+        "Handheld", "Handheld",
+        "Own pixel rice — the whole desktop is a handheld console screen in four tones with an LCD grid: no transparency or smoothing, a thin status line of a bar, the console itself on Super+M (D-pad, A / B, SELECT / START), a save-and-status screen with a snake game as the dashboard, cartridges for windows; Press Start 2P titles and Departure Mono; 27 palettes and your own four colours.",
+        "Свой пиксельный райс — весь стол как экран карманной консоли в четыре тона с сеткой LCD: без прозрачности и сглаживания, бар — тонкая строка статуса, на Super+M — сама консоль (крестовина, A / B, SELECT / START), дашборд — экран сохранений и статуса со змейкой, окна — картриджи; заголовки Press Start 2P и Departure Mono; 27 палитр и свои четыре цвета.",
+        geom={"gapsIn": 4, "gapsOut": 10, "borderSize": 3, "rounding": 0, "shadow": False},
+        bar="handheld", opacity="solid", blur="off", anims="handheld", lock="handheld", launcher="handheld",
+        radius=0, alpha=1.0, cards="handheld", fx={"type": "fade", "duration": 250, "easing": "Linear"},
+        picker="handheld", dash_anim="fade", sound_pack="retro", window_sounds=True, fonts="handheld",
+        attach="floating",
+        look={"elevation": 0, "motion": 1.0, "material": "solid", "cornerScale": 0, "typeface": "shell"}),
 
 }
 
@@ -386,6 +396,11 @@ styles["room"]["widgets"].update(dashStyle="room", dashFollowBar=False, dashBack
 styles["room"]["osd"].update(osdStyle="room", osdSide="bottom")
 styles["room"]["notifications"].update(notifyStyle="stock", notifyCards="room", notifyRadius=4, notifyWidth=380,
                                        notifyCorner="top-right")
+styles["handheld"]["barLayout"] = "handheld"
+styles["handheld"]["widgets"].update(dashStyle="handheld", dashFollowBar=False, dashBackground="background", dashAlpha=1)
+styles["handheld"]["osd"].update(osdStyle="handheld", osdSide="bottom")
+styles["handheld"]["notifications"].update(notifyStyle="stock", notifyCards="handheld", notifyRadius=0, notifyWidth=380,
+                                           notifyCorner="top-right")
 styles["quest"]["barLayout"] = "quest"
 styles["quest"]["widgets"].update(dashStyle="quest", dashFollowBar=False, dashBackground="background", dashAlpha=0.96)
 styles["quest"]["osd"].update(osdStyle="quest", osdSide="bottom")
@@ -401,7 +416,7 @@ THEMES = {"dotmatrix": ("nothing-steel-mono", "nothing-ashlight-mono"), "glyph":
           "glass": ("catppuccin", "catppuccin-latte"), "liquid": ("catppuccin", "catppuccin-latte"), "fluent": ("tokyo-night", "rose-pine"),
           "paper": ("kanagawa", "kanagawa-lotus"), "neumorph": ("nord", "bliss"),
           "brutal": ("gruvbox-material", "flexoki-light"), "retro": ("ibm", "bliss"), "neon": ("cyber-aura", ""),
-          "yami": ("yami-ash", ""), "rumda": ("rumda-dark", "rumda-light"), "surface": ("surface-dark", "surface-light"), "cozytile": ("cozytile-cozy", "cozytile-carbon"), "bruteon": ("bruteon-dark", "bruteon-light"), "unit3": ("unit3-dark", "unit3-paper"), "space": ("space-dusk", ""), "crt": ("crt-phosphor", ""), "modern": ("modern-default", ""), "quest": ("quest-classic", "quest-parchment"), "room": ("room-evening", "room-sakura")}
+          "yami": ("yami-ash", ""), "rumda": ("rumda-dark", "rumda-light"), "surface": ("surface-dark", "surface-light"), "cozytile": ("cozytile-cozy", "cozytile-carbon"), "bruteon": ("bruteon-dark", "bruteon-light"), "unit3": ("unit3-dark", "unit3-paper"), "space": ("space-dusk", ""), "crt": ("crt-phosphor", ""), "modern": ("modern-default", ""), "quest": ("quest-classic", "quest-parchment"), "room": ("room-evening", "room-sakura"), "handheld": ("handheld-dmg", "handheld-dmg")}
 for name, st in styles.items():
     dark, light = THEMES[name]
     st["theme"] = {"dark": dark, "light": light or dark}

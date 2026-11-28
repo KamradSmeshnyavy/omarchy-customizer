@@ -1,0 +1,10 @@
+{
+  "name": "Handheld Moonlight GB",
+  "name_ru": "Handheld Moonlight GB",
+  "note": "Own pixel rice — a handheld console screen in four tones (palette by Tofu, Lospec). Without pictures in ~/Wallpapers the wallpaper is the generated hills scene 1-scene.png.",
+  "note_ru": "Свой пиксельный райс — экран карманной консоли в четыре тона (палитра Tofu, Lospec). Без картинок в ~/Wallpapers обои — холмы генератора 1-scene.png.",
+  "style": "handheld",
+  "theme": "handheld-moonlight",
+  "wallpaper": "~/.config/omarchy/themes/handheld-moonlight/backgrounds/0-original.png",
+  "fonts": "handheld"
+}

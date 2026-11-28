@@ -1,0 +1,10 @@
+{
+  "name": "Handheld — свои цвета",
+  "name_ru": "Handheld — свои цвета",
+  "note": "Own pixel rice Handheld in your own four colours (omarchy-handheld-colors set … or the settings sheet, Super+Alt+I).",
+  "note_ru": "Свой пиксельный райс Handheld в ваших четырёх цветах (omarchy-handheld-colors set … или панель настроек, Super+Alt+I).",
+  "style": "handheld",
+  "theme": "handheld-custom",
+  "wallpaper": "~/.config/omarchy/themes/handheld-custom/backgrounds/0-original.png",
+  "fonts": "handheld"
+}

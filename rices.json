@@ -319,6 +319,53 @@
         "Cozy-Room-Rain",
         "Cozy-Room-Sakura"
       ]
+    },
+    {
+      "id": "handheld",
+      "name": "Handheld",
+      "after": "own (palettes: Lospec authors)",
+      "note": "The whole desktop is a handheld console screen in four tones with an LCD grid: a thin status line of a bar, the console itself on Super+M (D-pad changes values, A / B, SELECT for the Customizer, START for power), a save-and-status screen with a big clock, save slots for CPU / memory / disk and a snake game as the dashboard, cartridges for windows, a cartridge player, an inverted «!» plate for notifications, a boot screen for the lock. 27 palettes (four own and 23 open Lospec palettes) and your own four colours — omarchy-handheld-colors or the settings sheet.",
+      "note_ru": "Весь стол — экран карманной консоли в четыре тона с сеткой LCD: бар — тонкая строка статуса, на Super+M — сама консоль (крестовина меняет значения, A / B, SELECT — Customizer, START — питание), дашборд — экран сохранений и статуса с крупными часами, слотами CPU / память / диск и змейкой, окна — картриджи, плеер — картридж, уведомления — перевёрнутая плашка с «!», блокировка — экран загрузки. 27 палитр (четыре свои и 23 открытые с Lospec) и свои четыре цвета — omarchy-handheld-colors или панель настроек.",
+      "variants": [
+        {
+          "preset": "Handheld-Dmg",
+          "name": "Handheld",
+          "name_ru": "Handheld"
+        }
+      ],
+      "dynamic": {
+        "wallhaven": "gameboy pixel art"
+      },
+      "profiles": [
+        "Handheld-Dmg",
+        "Handheld-Pocket",
+        "Handheld-Virtual",
+        "Handheld-Amber",
+        "Handheld-Bgb",
+        "Handheld-Kirokaze",
+        "Handheld-Icecream",
+        "Handheld-Mist",
+        "Handheld-Rustic",
+        "Handheld-Hollow",
+        "Handheld-Ayy4",
+        "Handheld-Spacehaze",
+        "Handheld-Coldfire",
+        "Handheld-Nymph",
+        "Handheld-Blkaqu4",
+        "Handheld-Links",
+        "Handheld-Gold",
+        "Handheld-Andrade",
+        "Handheld-Nostalgia",
+        "Handheld-Pumpkin",
+        "Handheld-Redisdead",
+        "Handheld-Grapefruit",
+        "Handheld-Moonlight",
+        "Handheld-Velvet",
+        "Handheld-Lava",
+        "Handheld-Wish",
+        "Handheld-Nso",
+        "Handheld-Custom"
+      ]
     }
   ]
 }

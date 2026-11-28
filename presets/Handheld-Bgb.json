@@ -1,0 +1,10 @@
+{
+  "name": "Handheld Nintendo Gameboy (bgb)",
+  "name_ru": "Handheld Nintendo Gameboy (bgb)",
+  "note": "Own pixel rice — a handheld console screen in four tones. Without pictures in ~/Wallpapers the wallpaper is the generated hills scene 1-scene.png.",
+  "note_ru": "Свой пиксельный райс — экран карманной консоли в четыре тона. Без картинок в ~/Wallpapers обои — холмы генератора 1-scene.png.",
+  "style": "handheld",
+  "theme": "handheld-bgb",
+  "wallpaper": "~/.config/omarchy/themes/handheld-bgb/backgrounds/0-original.png",
+  "fonts": "handheld"
+}

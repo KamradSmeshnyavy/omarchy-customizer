@@ -1,0 +1,10 @@
+{
+  "name": "Handheld Pumpkin GB",
+  "name_ru": "Handheld Pumpkin GB",
+  "note": "Own pixel rice — a handheld console screen in four tones (palette by Isa, Lospec). Without pictures in ~/Wallpapers the wallpaper is the generated hills scene 1-scene.png.",
+  "note_ru": "Свой пиксельный райс — экран карманной консоли в четыре тона (палитра Isa, Lospec). Без картинок в ~/Wallpapers обои — холмы генератора 1-scene.png.",
+  "style": "handheld",
+  "theme": "handheld-pumpkin",
+  "wallpaper": "~/.config/omarchy/themes/handheld-pumpkin/backgrounds/0-original.png",
+  "fonts": "handheld"
+}
