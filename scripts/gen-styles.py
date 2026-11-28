@@ -289,6 +289,16 @@ styles = {
         picker="crt", dash_anim="fade", sound_pack="retro", window_sounds=False, fonts="crt",
         attach="floating",
         look={"elevation": 0, "motion": 1.0, "material": "solid", "cornerScale": 0, "typeface": "shell"}),
+    "quest": plain(
+        "Quest", "Quest",
+        "Own pixel rice in the spirit of 16-bit role-playing games: windows are dialogue boxes with a gradient and a double light frame, a pointing-hand cursor, the battery is HP, memory MP, uptime EXP; Press Start 2P titles, Pixelify Sans text and the Departure Mono terminal; windows pop open like a game dialogue.",
+        "Свой пиксельный райс в духе 16-битных ролевых игр: окна — диалоги с градиентом и двойной светлой рамкой, курсор-рука, батарея — HP, память — MP, аптайм — опыт; заголовки Press Start 2P, текст Pixelify Sans, терминал Departure Mono; окна раскрываются, как диалог в игре.",
+        geom={"gapsIn": 4, "gapsOut": 10, "borderSize": 3, "rounding": 6, "shadow": False},
+        bar="quest", opacity="solid", blur="off", anims="quest", lock="quest", launcher="quest",
+        radius=6, alpha=0.96, cards="quest", fx={"type": "fade", "duration": 360, "easing": "Linear"},
+        picker="quest", dash_anim="fade", sound_pack="retro", window_sounds=True, fonts="quest",
+        attach="floating",
+        look={"elevation": 0, "motion": 1.0, "material": "solid", "cornerScale": 0.5, "typeface": "shell"}),
 
 }
 
@@ -355,6 +365,12 @@ styles["crt"]["widgets"].update(dashStyle="crt", dashFollowBar=False, dashBackgr
 styles["crt"]["notifications"].update(notifyStyle="stock", notifyCards="crt", notifyRadius=0, notifyWidth=380,
                                        notifyCorner="top-right")
 styles["surface"]["widgets"].update(dashStyle="surface", powerStyle="auto", clockStyle="minimal")
+# Quest: свой бар, дашборд — экран статуса героя, уведомления — диалоговые окна внизу, OSD — полоска в окне
+styles["quest"]["barLayout"] = "quest"
+styles["quest"]["widgets"].update(dashStyle="quest", dashFollowBar=False, dashBackground="background", dashAlpha=0.96)
+styles["quest"]["osd"].update(osdStyle="quest", osdSide="bottom")
+styles["quest"]["notifications"].update(notifyStyle="stock", notifyCards="quest", notifyRadius=6, notifyWidth=420,
+                                        notifyCorner="top-right")
 for st in styles.values():
     st["widgets"].setdefault("sysinfoStyle", "rings")
     st["widgets"].setdefault("mediaStyle", "default")
@@ -365,7 +381,7 @@ THEMES = {"dotmatrix": ("nothing-steel-mono", "nothing-ashlight-mono"), "glyph":
           "glass": ("catppuccin", "catppuccin-latte"), "liquid": ("catppuccin", "catppuccin-latte"), "fluent": ("tokyo-night", "rose-pine"),
           "paper": ("kanagawa", "kanagawa-lotus"), "neumorph": ("nord", "bliss"),
           "brutal": ("gruvbox-material", "flexoki-light"), "retro": ("ibm", "bliss"), "neon": ("cyber-aura", ""),
-          "yami": ("yami-ash", ""), "rumda": ("rumda-dark", "rumda-light"), "surface": ("surface-dark", "surface-light"), "cozytile": ("cozytile-cozy", "cozytile-carbon"), "bruteon": ("bruteon-dark", "bruteon-light"), "unit3": ("unit3-dark", "unit3-paper"), "space": ("space-dusk", ""), "crt": ("crt-phosphor", ""), "modern": ("modern-default", "")}
+          "yami": ("yami-ash", ""), "rumda": ("rumda-dark", "rumda-light"), "surface": ("surface-dark", "surface-light"), "cozytile": ("cozytile-cozy", "cozytile-carbon"), "bruteon": ("bruteon-dark", "bruteon-light"), "unit3": ("unit3-dark", "unit3-paper"), "space": ("space-dusk", ""), "crt": ("crt-phosphor", ""), "modern": ("modern-default", ""), "quest": ("quest-classic", "quest-parchment")}
 for name, st in styles.items():
     dark, light = THEMES[name]
     st["theme"] = {"dark": dark, "light": light or dark}

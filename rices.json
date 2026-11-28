@@ -273,6 +273,30 @@
       "dynamic": {
         "wallhaven": "minimal black"
       }
+    },
+    {
+      "id": "quest",
+      "name": "Quest",
+      "after": "own",
+      "note": "A 16-bit role-playing game on the desktop: dialogue-box windows with a double light frame and a pointing hand, a bar of the party's stats (HP — battery, MP — memory, EXP — uptime, GOLD — free disk), the RPG command menu on Super+M, the hero's status screen as the dashboard, the bard's player, dialogue-box notifications that type themselves, the «CONTINUE?» lock screen. Five variants: Classic, Dusk, Forest, Dungeon and the light Parchment.",
+      "note_ru": "16-битная ролевая игра на столе: окна-диалоги с двойной светлой рамкой и курсор-рука, бар характеристик отряда (HP — батарея, MP — память, EXP — аптайм, GOLD — свободный диск), командное меню RPG на Super+M, экран статуса героя вместо дашборда, плеер барда, уведомления-диалоги с печатающимся текстом, блокировка «CONTINUE?». Пять вариантов: Классика, Закат, Лес, Подземелье и светлый Пергамент.",
+      "variants": [
+        {
+          "preset": "Quest-Classic",
+          "name": "Quest",
+          "name_ru": "Quest"
+        }
+      ],
+      "dynamic": {
+        "wallhaven": "pixel art castle"
+      },
+      "profiles": [
+        "Quest-Classic",
+        "Quest-Dusk",
+        "Quest-Forest",
+        "Quest-Dungeon",
+        "Quest-Parchment"
+      ]
     }
   ]
 }

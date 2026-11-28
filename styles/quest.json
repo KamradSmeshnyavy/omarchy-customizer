@@ -1,0 +1,121 @@
+{
+  "name": "Quest",
+  "name_ru": "Quest",
+  "note": "Own pixel rice in the spirit of 16-bit role-playing games: windows are dialogue boxes with a gradient and a double light frame, a pointing-hand cursor, the battery is HP, memory MP, uptime EXP; Press Start 2P titles, Pixelify Sans text and the Departure Mono terminal; windows pop open like a game dialogue.",
+  "note_ru": "Свой пиксельный райс в духе 16-битных ролевых игр: окна — диалоги с градиентом и двойной светлой рамкой, курсор-рука, батарея — HP, память — MP, аптайм — опыт; заголовки Press Start 2P, текст Pixelify Sans, терминал Departure Mono; окна раскрываются, как диалог в игре.",
+  "anims": "quest",
+  "opacity": "solid",
+  "blur": "off",
+  "shader": "off",
+  "hyprGeometry": {
+    "gapsIn": 4,
+    "gapsOut": 10,
+    "borderSize": 3,
+    "rounding": 6,
+    "shadow": false,
+    "noGaps": false
+  },
+  "barSkin": "quest",
+  "barLayout": "quest",
+  "barTransparent": false,
+  "lock": {
+    "design": "quest",
+    "wallpaperBlur": 0,
+    "wallpaperDim": 0.35
+  },
+  "launcher": {
+    "skin": "quest",
+    "backdrop": 0.75
+  },
+  "wallpaperFx": {
+    "type": "fade",
+    "duration": 360,
+    "easing": "Linear"
+  },
+  "imagePicker": {
+    "style": "quest",
+    "cardRadius": 6,
+    "selectedBorder": 1,
+    "dim": 0.5
+  },
+  "widgets": {
+    "widgetStyle": "style",
+    "clockStyle": "big",
+    "network": false,
+    "networkAnchor": "top-left",
+    "media": true,
+    "mediaAnchor": "bottom-left",
+    "dashStyle": "quest",
+    "dashFollowBar": false,
+    "dashAttach": "floating",
+    "dashBackground": "background",
+    "dashAlpha": 0.96,
+    "dashRadius": 6,
+    "dashBorder": true,
+    "dashAnimation": "fade",
+    "dashDuration": 280,
+    "home": false,
+    "deck": false,
+    "homeLayout": "auto",
+    "homeCards": "auto",
+    "homeHideWidgets": true,
+    "deckLayout": "auto",
+    "deckCards": "auto",
+    "deckTrigger": "dwell",
+    "settingsPanel": "auto",
+    "powerStyle": "auto",
+    "clipboardPanel": "auto",
+    "term": false,
+    "termAnchor": "top-left",
+    "sysinfoStyle": "rings",
+    "mediaStyle": "default",
+    "weather": false,
+    "overviewStyle": "auto"
+  },
+  "osd": {
+    "osdStyle": "quest",
+    "osdFollowBar": true,
+    "osdAttach": "floating",
+    "osdBackground": "background",
+    "osdAlpha": 0.96,
+    "osdRadius": 6,
+    "osdSide": "bottom",
+    "osdAlign": "center"
+  },
+  "notifications": {
+    "notifyStyle": "stock",
+    "notifyFollowBar": true,
+    "notifyAttach": "floating",
+    "notifyBackground": "background",
+    "notifyAlpha": 0.96,
+    "notifyRadius": 6,
+    "notifyCards": "quest",
+    "notifyCorner": "top-right",
+    "notifyWidth": 420
+  },
+  "sounds": {
+    "soundPack": "retro",
+    "windowSounds": true
+  },
+  "glyph": {
+    "glyphEnabled": false,
+    "glyphColor": "foreground",
+    "glyphCriticalColor": "urgent",
+    "glyphDuration": 1100,
+    "glyphThickness": 2.5,
+    "glyphInsetMode": "auto"
+  },
+  "fonts": "quest",
+  "look": {
+    "texture": "",
+    "elevation": 0,
+    "motion": 1.0,
+    "material": "solid",
+    "cornerScale": 0.5,
+    "typeface": "shell"
+  },
+  "theme": {
+    "dark": "quest-classic",
+    "light": "quest-parchment"
+  }
+}

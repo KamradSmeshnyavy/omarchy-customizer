@@ -1,0 +1,10 @@
+{
+  "name": "Quest Forest",
+  "name_ru": "Quest Лес",
+  "note": "Own pixel rice in the spirit of 16-bit role-playing games: green windows and a forest. The wallpaper falls back to the generated scene 1-scene.png when ~/Wallpapers has no picture.",
+  "note_ru": "Свой пиксельный райс в духе 16-битных ролевых игр: зелёные окна и лес. Без картинок в ~/Wallpapers обои — сцена генератора 1-scene.png.",
+  "style": "quest",
+  "theme": "quest-forest",
+  "wallpaper": "~/.config/omarchy/themes/quest-forest/backgrounds/0-original.jpg",
+  "fonts": "quest"
+}

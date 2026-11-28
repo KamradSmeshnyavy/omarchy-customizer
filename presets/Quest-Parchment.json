@@ -1,0 +1,10 @@
+{
+  "name": "Quest Parchment",
+  "name_ru": "Quest Пергамент",
+  "note": "Own pixel rice in the spirit of 16-bit role-playing games: light parchment windows in brown and red ink. The wallpaper falls back to the generated scene 1-scene.png when ~/Wallpapers has no picture.",
+  "note_ru": "Свой пиксельный райс в духе 16-битных ролевых игр: светлые окна-пергамент с коричневыми и красными чернилами. Без картинок в ~/Wallpapers обои — сцена генератора 1-scene.png.",
+  "style": "quest",
+  "theme": "quest-parchment",
+  "wallpaper": "~/.config/omarchy/themes/quest-parchment/backgrounds/0-original.png",
+  "fonts": "quest"
+}
