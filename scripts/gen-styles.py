@@ -299,6 +299,16 @@ styles = {
         picker="quest", dash_anim="fade", sound_pack="retro", window_sounds=True, fonts="quest",
         attach="floating",
         look={"elevation": 0, "motion": 1.0, "material": "solid", "cornerScale": 0.5, "typeface": "shell"}),
+    "room": plain(
+        "Cozy Room", "Cozy Room",
+        "Own pixel rice — a warm lofi room: the bar is a wooden shelf with books for workspaces and a candle for the battery, Super+M is an inventory of room items, the dashboard is the room itself with living items, notes on tape for notifications; Pixelify Sans in the shell, Departure Mono in the terminal; windows drift up softly.",
+        "Свой пиксельный райс — тёплая lofi-комната: бар — деревянная полка с книгами-столами и свечой-батареей, Super+M — инвентарь предметов комнаты, дашборд — сама комната с живыми предметами, уведомления — записки на скотче; Pixelify Sans в оболочке, Departure Mono в терминале; окна мягко выплывают снизу.",
+        geom={"gapsIn": 6, "gapsOut": 14, "borderSize": 2, "rounding": 8, "shadow": False},
+        bar="room", opacity="solid", blur="off", anims="room", lock="room", launcher="room",
+        radius=8, alpha=0.97, cards="room", fx={"type": "fade", "duration": 600, "easing": "OutCubic"},
+        picker="room", dash_anim="fade", sound_pack="classic", window_sounds=False, fonts="room",
+        attach="floating",
+        look={"elevation": 0, "motion": 0.8, "material": "solid", "cornerScale": 1, "typeface": "shell"}),
 
 }
 
@@ -371,6 +381,11 @@ styles["crt"]["notifications"].update(notifyStyle="stock", notifyCards="crt", no
                                        notifyCorner="top-right")
 styles["surface"]["widgets"].update(dashStyle="surface", powerStyle="auto", clockStyle="minimal")
 # Quest: свой бар, дашборд — экран статуса героя, уведомления — диалоговые окна внизу, OSD — полоска в окне
+styles["room"]["barLayout"] = "room"
+styles["room"]["widgets"].update(dashStyle="room", dashFollowBar=False, dashBackground="background", dashAlpha=1)
+styles["room"]["osd"].update(osdStyle="room", osdSide="bottom")
+styles["room"]["notifications"].update(notifyStyle="stock", notifyCards="room", notifyRadius=4, notifyWidth=380,
+                                       notifyCorner="top-right")
 styles["quest"]["barLayout"] = "quest"
 styles["quest"]["widgets"].update(dashStyle="quest", dashFollowBar=False, dashBackground="background", dashAlpha=0.96)
 styles["quest"]["osd"].update(osdStyle="quest", osdSide="bottom")
@@ -386,7 +401,7 @@ THEMES = {"dotmatrix": ("nothing-steel-mono", "nothing-ashlight-mono"), "glyph":
           "glass": ("catppuccin", "catppuccin-latte"), "liquid": ("catppuccin", "catppuccin-latte"), "fluent": ("tokyo-night", "rose-pine"),
           "paper": ("kanagawa", "kanagawa-lotus"), "neumorph": ("nord", "bliss"),
           "brutal": ("gruvbox-material", "flexoki-light"), "retro": ("ibm", "bliss"), "neon": ("cyber-aura", ""),
-          "yami": ("yami-ash", ""), "rumda": ("rumda-dark", "rumda-light"), "surface": ("surface-dark", "surface-light"), "cozytile": ("cozytile-cozy", "cozytile-carbon"), "bruteon": ("bruteon-dark", "bruteon-light"), "unit3": ("unit3-dark", "unit3-paper"), "space": ("space-dusk", ""), "crt": ("crt-phosphor", ""), "modern": ("modern-default", ""), "quest": ("quest-classic", "quest-parchment")}
+          "yami": ("yami-ash", ""), "rumda": ("rumda-dark", "rumda-light"), "surface": ("surface-dark", "surface-light"), "cozytile": ("cozytile-cozy", "cozytile-carbon"), "bruteon": ("bruteon-dark", "bruteon-light"), "unit3": ("unit3-dark", "unit3-paper"), "space": ("space-dusk", ""), "crt": ("crt-phosphor", ""), "modern": ("modern-default", ""), "quest": ("quest-classic", "quest-parchment"), "room": ("room-evening", "room-sakura")}
 for name, st in styles.items():
     dark, light = THEMES[name]
     st["theme"] = {"dark": dark, "light": light or dark}

@@ -1,0 +1,126 @@
+{
+  "name": "Cozy Room",
+  "name_ru": "Cozy Room",
+  "note": "Own pixel rice — a warm lofi room: the bar is a wooden shelf with books for workspaces and a candle for the battery, Super+M is an inventory of room items, the dashboard is the room itself with living items, notes on tape for notifications; Pixelify Sans in the shell, Departure Mono in the terminal; windows drift up softly.",
+  "note_ru": "Свой пиксельный райс — тёплая lofi-комната: бар — деревянная полка с книгами-столами и свечой-батареей, Super+M — инвентарь предметов комнаты, дашборд — сама комната с живыми предметами, уведомления — записки на скотче; Pixelify Sans в оболочке, Departure Mono в терминале; окна мягко выплывают снизу.",
+  "anims": "room",
+  "opacity": "solid",
+  "blur": "off",
+  "shader": "off",
+  "hyprGeometry": {
+    "gapsIn": 6,
+    "gapsOut": 14,
+    "borderSize": 2,
+    "rounding": 8,
+    "shadow": false,
+    "noGaps": false
+  },
+  "barSkin": "room",
+  "barLayout": "room",
+  "barTransparent": false,
+  "lock": {
+    "design": "room",
+    "wallpaperBlur": 0,
+    "wallpaperDim": 0.35
+  },
+  "launcher": {
+    "skin": "room",
+    "backdrop": 0.75
+  },
+  "wallpaperFx": {
+    "type": "fade",
+    "duration": 600,
+    "easing": "OutCubic"
+  },
+  "imagePicker": {
+    "style": "room",
+    "cardRadius": 8,
+    "selectedBorder": 1,
+    "dim": 0.5
+  },
+  "widgets": {
+    "widgetStyle": "style",
+    "clockStyle": "big",
+    "network": false,
+    "networkAnchor": "top-left",
+    "media": true,
+    "mediaAnchor": "bottom-left",
+    "dashStyle": "room",
+    "dashFollowBar": false,
+    "dashAttach": "floating",
+    "dashBackground": "background",
+    "dashAlpha": 1,
+    "dashRadius": 8,
+    "dashBorder": true,
+    "dashAnimation": "fade",
+    "dashDuration": 400,
+    "home": false,
+    "deck": false,
+    "homeLayout": "auto",
+    "homeCards": "auto",
+    "homeHideWidgets": true,
+    "deckLayout": "auto",
+    "deckCards": "auto",
+    "deckTrigger": "dwell",
+    "settingsPanel": "auto",
+    "powerStyle": "auto",
+    "clipboardPanel": "auto",
+    "term": false,
+    "termAnchor": "top-left",
+    "sysinfoStyle": "rings",
+    "mediaStyle": "default",
+    "weather": false,
+    "overviewStyle": "auto"
+  },
+  "osd": {
+    "osdStyle": "room",
+    "osdFollowBar": true,
+    "osdAttach": "floating",
+    "osdBackground": "background",
+    "osdAlpha": 0.97,
+    "osdRadius": 8,
+    "osdSide": "bottom",
+    "osdAlign": "center"
+  },
+  "notifications": {
+    "notifyStyle": "stock",
+    "notifyFollowBar": true,
+    "notifyAttach": "floating",
+    "notifyBackground": "background",
+    "notifyAlpha": 0.97,
+    "notifyRadius": 4,
+    "notifyCards": "room",
+    "notifyCorner": "top-right",
+    "notifyWidth": 380
+  },
+  "sounds": {
+    "soundPack": "classic",
+    "windowSounds": false
+  },
+  "glyph": {
+    "glyphEnabled": false,
+    "glyphColor": "foreground",
+    "glyphCriticalColor": "urgent",
+    "glyphDuration": 1100,
+    "glyphThickness": 2.5,
+    "glyphInsetMode": "auto"
+  },
+  "fonts": "room",
+  "look": {
+    "texture": "",
+    "elevation": 0,
+    "motion": 0.8,
+    "material": "solid",
+    "cornerScale": 1,
+    "typeface": "shell"
+  },
+  "wallpaperLook": {
+    "look": "color",
+    "pitch": 10,
+    "bright": 100
+  },
+  "theme": {
+    "dark": "room-evening",
+    "light": "room-sakura"
+  }
+}

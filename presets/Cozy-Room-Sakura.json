@@ -1,0 +1,10 @@
+{
+  "name": "Cozy Room Sakura",
+  "name_ru": "Cozy Room Сакура",
+  "note": "Own pixel rice — a warm lofi room: a light pink room by day. Without pictures in ~/Wallpapers the wallpaper is the generated room 1-scene.png.",
+  "note_ru": "Свой пиксельный райс — тёплая lofi-комната: светлая розовая комната днём. Без картинок в ~/Wallpapers обои — комната генератора 1-scene.png.",
+  "style": "room",
+  "theme": "room-sakura",
+  "wallpaper": "~/.config/omarchy/themes/room-sakura/backgrounds/0-original.png",
+  "fonts": "room"
+}

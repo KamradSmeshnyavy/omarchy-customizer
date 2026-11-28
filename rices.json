@@ -297,6 +297,28 @@
         "Quest-Dungeon",
         "Quest-Parchment"
       ]
+    },
+    {
+      "id": "room",
+      "name": "Cozy Room",
+      "after": "own",
+      "note": "A warm pixel lofi room: a wooden shelf bar with books for workspaces and a candle for the battery, an inventory of room items on Super+M (the antenna is Wi-Fi, the horn sound, the candle brightness, the sleeping cat do-not-disturb…), the room itself as the dashboard (the window shows the weather, the mug's steam is the CPU, the plant wilts as the disk fills, the cat walks when memory is busy, the books are your windows, the radio is the player, the door is power), notes on tape for notifications. Three variants: Evening, Rain and the light Sakura.",
+      "note_ru": "Тёплая пиксельная lofi-комната: бар — деревянная полка с книгами-столами и свечой-батареей, на Super+M — инвентарь предметов комнаты (антенна — Wi-Fi, рог — звук, свеча — яркость, спящий кот — не беспокоить…), дашборд — сама комната (окно показывает погоду, пар над кружкой — CPU, растение вянет, когда диск заполнен, кот ходит, когда занята память, книги — ваши окна, радио — плеер, дверь — питание), уведомления — записки на скотче. Три варианта: Вечер, Ливень и светлая Сакура.",
+      "variants": [
+        {
+          "preset": "Cozy-Room-Evening",
+          "name": "Cozy Room",
+          "name_ru": "Cozy Room"
+        }
+      ],
+      "dynamic": {
+        "wallhaven": "pixel art cozy room"
+      },
+      "profiles": [
+        "Cozy-Room-Evening",
+        "Cozy-Room-Rain",
+        "Cozy-Room-Sakura"
+      ]
     }
   ]
 }
