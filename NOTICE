@@ -48,6 +48,15 @@ This project includes or is based on:
   SIL Open Font License 1.1, Copyright (c) 2023 GitHub, Reserved Font Name "Monaspace" (fonts/OFL-Monaspace.txt).
   Handwritten monospaced code font of the Paper style (fonts/MonaspaceRadonVar.ttf), unmodified.
 
+- Pixel fonts of the pixel rices (Quest, Cozy Room, Handheld, Fantasy) in fonts/quest, unmodified unless noted:
+    Press Start 2P — https://github.com/codeman38/PressStart2P, SIL OFL 1.1, Copyright 2012 The Press Start 2P
+      Project Authors, Reserved Font Name "Press Start 2P" (fonts/quest/OFL-PressStart2P.txt).
+    Departure Mono — https://departuremono.com, SIL OFL 1.1, Copyright 2022–2024 Helena Zhang
+      (fonts/quest/OFL-DepartureMono.txt).
+    Jacquard 12 — https://github.com/scfried/soft-type-jacquard, SIL OFL 1.1, Copyright 2023 The Soft Type Project
+      Authors; this is the "Jacquard 12 Hell" build with Cyrillic from angelOS (https://github.com/MixaDoDs/AngelOS-Dotfiles),
+      Copyright 2026 the angelOS contributors (fonts/quest/OFL-Jacquard12Hell.txt).
+
 - Vitreus — https://github.com/natepayn3/Vitreus
   MIT License, Copyright (c) 2026 natepayn3.
   The Liquid Glass presets (presets/Liquid-*.json) follow its themes (themes/*.toml); the theme fonts in fonts/vitreus
