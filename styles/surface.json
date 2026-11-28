@@ -114,6 +114,11 @@
     "cornerScale": 0.8,
     "typeface": "shell"
   },
+  "wallpaperLook": {
+    "look": "color",
+    "pitch": 10,
+    "bright": 100
+  },
   "theme": {
     "dark": "surface-dark",
     "light": "surface-light"

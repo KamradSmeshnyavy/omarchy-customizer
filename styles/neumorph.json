@@ -114,6 +114,11 @@
     "cornerScale": 1.3,
     "typeface": "profile"
   },
+  "wallpaperLook": {
+    "look": "color",
+    "pitch": 10,
+    "bright": 100
+  },
   "theme": {
     "dark": "nord",
     "light": "bliss"

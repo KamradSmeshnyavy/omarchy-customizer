@@ -67,8 +67,8 @@
     "clipboardPanel": "auto",
     "term": false,
     "termAnchor": "top-left",
-    "sysinfoStyle": "vitreus",
     "mediaStyle": "vitreus",
+    "sysinfoStyle": "vitreus",
     "weather": false,
     "overviewStyle": "auto"
   },
@@ -113,6 +113,11 @@
     "material": "liquid",
     "cornerScale": 1.3,
     "typeface": "shell"
+  },
+  "wallpaperLook": {
+    "look": "color",
+    "pitch": 10,
+    "bright": 100
   },
   "theme": {
     "dark": "catppuccin",

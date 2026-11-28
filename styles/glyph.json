@@ -114,6 +114,11 @@
   },
   "barSkin": "glyph-pill",
   "barLayout": "glyph-rice",
+  "wallpaperLook": {
+    "look": "color",
+    "pitch": 10,
+    "bright": 100
+  },
   "theme": {
     "dark": "nothing-glyph-dark-mono",
     "light": "nothing-glyph-light-mono"

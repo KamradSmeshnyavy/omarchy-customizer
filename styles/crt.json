@@ -114,6 +114,11 @@
     "cornerScale": 0,
     "typeface": "shell"
   },
+  "wallpaperLook": {
+    "look": "color",
+    "pitch": 10,
+    "bright": 100
+  },
   "theme": {
     "dark": "crt-phosphor",
     "light": "crt-phosphor"

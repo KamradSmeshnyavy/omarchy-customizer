@@ -302,6 +302,11 @@ styles = {
 
 }
 
+# Вид обоев (wallpaper-look.json: mono / dots — из glyph-rice) сбрасывается каждым стилем в обычный цвет: иначе выбранный
+# однажды «mono» оставался после смены райса и все обои дальше были одноцветными. Свой вид райс задаёт пресетом.
+for st in styles.values():
+    st.setdefault("wallpaperLook", {"look": "color", "pitch": 10, "bright": 100})
+
 # Полнота: каждый стиль задаёт те же ручки, что и DOT-MATRIX, иначе переход между стилями будет неполным.
 def shape(d):
     return {k: (sorted(v) if isinstance(v, dict) else None) for k, v in d.items()

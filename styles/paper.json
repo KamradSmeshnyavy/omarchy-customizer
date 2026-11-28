@@ -114,6 +114,11 @@
     "cornerScale": 0.5,
     "typeface": "hand"
   },
+  "wallpaperLook": {
+    "look": "color",
+    "pitch": 10,
+    "bright": 100
+  },
   "theme": {
     "dark": "kanagawa",
     "light": "kanagawa-lotus"

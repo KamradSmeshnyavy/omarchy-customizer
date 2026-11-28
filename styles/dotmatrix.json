@@ -196,6 +196,11 @@
     "typeface": "profile",
     "texture": ""
   },
+  "wallpaperLook": {
+    "look": "color",
+    "pitch": 10,
+    "bright": 100
+  },
   "theme": {
     "dark": "nothing-steel-mono",
     "light": "nothing-ashlight-mono"

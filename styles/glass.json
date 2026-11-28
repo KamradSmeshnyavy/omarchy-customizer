@@ -114,6 +114,11 @@
     "cornerScale": 1.2,
     "typeface": "shell"
   },
+  "wallpaperLook": {
+    "look": "color",
+    "pitch": 10,
+    "bright": 100
+  },
   "theme": {
     "dark": "catppuccin",
     "light": "catppuccin-latte"

@@ -114,6 +114,11 @@
     "cornerScale": 0.4,
     "typeface": "hand"
   },
+  "wallpaperLook": {
+    "look": "color",
+    "pitch": 10,
+    "bright": 100
+  },
   "theme": {
     "dark": "rumda-dark",
     "light": "rumda-light"
