@@ -24,7 +24,7 @@
 #
 # State: ~/.local/state/hypr/reading-mode (exists = on) holds what has to come back:
 #   brightness=<raw value>  theme=<name>
-# The reading shader is written with the chosen TONE / INVERT / TEXTURE to ~/.local/state/hypr/reading-page.frag;
+# The reading shader is written with the chosen TONE / INVERT / TEXTURE (and the monitor's pixel size) to ~/.local/state/hypr/reading-page.frag;
 # hypr/customizer.lua re-applies the look while the state file exists, so a config reload keeps the page.
 set -euo pipefail
 # shellcheck source=i18n.sh
@@ -49,10 +49,15 @@ notify() {
         "$1" "${2:-}" >"$idf" 2>/dev/null || true
 }
 
-# Omarchy 4.5 keeps the current theme in ~/.local/state/omarchy/current/theme; older ones in ~/.config.
+# Omarchy 4.5 keeps the current theme in ~/.local/state/omarchy/current/theme (and marks it with
+# mode = "light" in colors.toml); older ones in ~/.config with a light.mode file.
 theme_is_light() {
-    [[ -f ${XDG_STATE_HOME:-$HOME/.local/state}/omarchy/current/theme/light.mode ||
-        -f $HOME/.config/omarchy/current/theme/light.mode ]]
+    local d
+    for d in "${XDG_STATE_HOME:-$HOME/.local/state}/omarchy/current/theme" "$HOME/.config/omarchy/current/theme"; do
+        [[ -f $d/light.mode ]] && return 0
+        grep -qE '^mode[[:space:]]*=[[:space:]]*"light"' "$d/colors.toml" 2>/dev/null && return 0
+    done
+    return 1
 }
 
 # light | dark — the page tone after resolving auto.
@@ -95,11 +100,17 @@ page_shader() {
     never) invert=0.0 ;;
     always) invert=1.0 ;;
     esac
+    # one pixel of the widest monitor (the screen shader samples each monitor's own frame; a smaller
+    # second monitor gets a slightly wider "4 px" — harmless)
+    local wh w=2560 h=1600
+    wh="$(hyprctl monitors -j 2>/dev/null | jq -r 'max_by(.width) | "\(.width) \(.height)"' 2>/dev/null || true)"
+    [[ $wh =~ ^[0-9]+\ [0-9]+$ ]] && read -r w h <<<"$wh"
     tex="$(cfg readingTexture 1)"
     [[ $tex =~ ^[0-9]+(\.[0-9]+)?$ ]] || tex=1
     [[ $tex == *.* ]] || tex="$tex.0"
     sed -e "s/^const float TONE    = .*;/const float TONE    = $tone;/" \
         -e "s/^const float INVERT  = .*;/const float INVERT  = $invert;/" \
+        -e "s|^const vec2  PX      = .*;|const vec2  PX      = vec2(1.0 / $w.0, 1.0 / $h.0);|" \
         -e "s/^const float TEXTURE = .*;/const float TEXTURE = $tex;/" "$src" >"$PAGE.tmp"
     mv -f "$PAGE.tmp" "$PAGE"
     echo "$PAGE"

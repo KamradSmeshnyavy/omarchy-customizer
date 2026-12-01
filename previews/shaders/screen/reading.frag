@@ -21,16 +21,18 @@ layout(binding = 1) uniform sampler2D tex;
 // TONE    0 = light page (dark ink on warm paper), 1 = dark page (warm light ink on graphite paper).
 // INVERT  0 = never: the source brightness is kept, only the palette changes;
 //         1 = always: the whole screen is flipped (photos look like negatives);
-//         2 = by area: the mean brightness around each pixel tells whether that part of the screen is
-//             light or dark, and only areas of the opposite tone are flipped — a light PDF stays a light
-//             page, a dark terminal next to it becomes one too (and the other way round on a dark page).
-// reading-mode.sh writes a copy with the chosen TONE / INVERT / TEXTURE to
-// ~/.local/state/hypr/reading-page.frag — keep these three lines exactly as is.
+//         2 = by area: only areas of the opposite tone are flipped — a light PDF stays a light page, a
+//             dark terminal next to it becomes one too (and the other way round on a dark page). See
+//             areaTone(): flat background decides by itself, so window edges stay clean.
+// PX      one screen pixel in texture coordinates.
+// reading-mode.sh writes a copy with the chosen TONE / INVERT / TEXTURE and the monitor's PX to
+// ~/.local/state/hypr/reading-page.frag — keep these four lines exactly as is.
 
 
 const float TONE    = 0.0;
 const float INVERT  = 2.0;
 const float TEXTURE = 1.0;
+const vec2  PX      = vec2(1.0 / 2560.0, 1.0 / 1600.0);
 
 const vec3  INK_LIGHT   = vec3(0.10, 0.10, 0.12);
 const vec3  PAPER_LIGHT = vec3(0.94, 0.92, 0.86);
@@ -72,8 +74,8 @@ float bayer4(vec2 p) {
 float luma(vec3 c) { return dot(c, vec3(0.2126, 0.7152, 0.0722)); }
 
 // Mean brightness around the pixel: the centre plus three rings of eight samples (24 lookups).
-float areaLuma(vec2 uv) {
-    float sum = luma(texture(tex, uv).rgb);
+float areaLuma(vec2 uv, float lum) {
+    float sum = lum;
     for (int r = 1; r <= 3; r++) {
         vec2 rad = AREA * float(r) / 3.0;
         for (int k = 0; k < 8; k++) {
@@ -84,6 +86,46 @@ float areaLuma(vec2 uv) {
     return sum / 25.0;
 }
 
+// Mean of eight samples on a ring of the given radius in pixels; their min and max go to `lo` / `hi`.
+float ringLuma(vec2 uv, float radius, out float lo, out float hi) {
+    float sum = 0.0;
+    lo = 1.0;
+    hi = 0.0;
+    for (int k = 0; k < 8; k++) {
+        float a = float(k) * 0.785398;
+        float v = luma(texture(tex, uv + vec2(cos(a), sin(a)) * radius * PX).rgb);
+        sum += v;
+        lo = min(lo, v);
+        hi = max(hi, v);
+    }
+    return sum / 8.0;
+}
+
+// Tone of the area the pixel belongs to: 1 = light, 0 = dark.
+//  - even background (nothing changes within 4 px) is its own area: the margin of a PDF viewer flips
+//    right up to the page edge and the page's corners stay paper — no dark fringe or corner blots;
+//  - ...unless it is a small shape (a dot, an icon) with the other tone all around at 10 px: that one
+//    follows its surroundings, so it stays filled instead of turning into an outline;
+//  - ink, text and edges follow the mean of a ~40 px neighbourhood;
+//  - where that is undecided (near the border of a light and a dark window) a 6 px ring decides.
+// Even background costs 17 lookups, the rest ~50.
+float areaTone(vec2 uv, float lum) {
+    float lo, hi, flo, fhi, slo, shi;
+    float own = smoothstep(0.4, 0.6, lum);
+    ringLuma(uv, 4.0, lo, hi);
+    float even = 1.0 - smoothstep(0.08, 0.2, max(hi, lum) - min(lo, lum));
+    if (even > 0.001) {
+        ringLuma(uv, 10.0, flo, fhi);
+        float enclosed = mix(smoothstep(0.45, 0.65, flo), 1.0 - smoothstep(0.35, 0.55, fhi), own);
+        even *= 1.0 - enclosed;
+    }
+    if (even > 0.999) return own;
+    float pL = smoothstep(0.35, 0.65, areaLuma(uv, lum));
+    float sure = abs(2.0 * pL - 1.0);
+    float pS = smoothstep(0.35, 0.65, ringLuma(uv, 6.0, slo, shi));
+    return mix(mix(pS, pL, sure), own, even);
+}
+
 void main() {
     vec3 c = texture(tex, v_texcoord).rgb;
     vec2 px = floor(gl_FragCoord.xy);
@@ -92,7 +134,7 @@ void main() {
     float lum = luma(c);
     float flip = INVERT > 1.5
         // by area: flip where the area's tone is the opposite of the page's
-        ? abs(TONE - (1.0 - smoothstep(0.42, 0.58, areaLuma(v_texcoord))))
+        ? abs(TONE - (1.0 - areaTone(v_texcoord, lum)))
         : INVERT;
     float b = mix(lum, 1.0 - lum, flip);
 

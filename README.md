@@ -175,7 +175,8 @@ tracking), flat windows (no gaps, black 1 px border, square corners, no blur / s
 or follows the theme (`auto`). No slow theme switch is needed: by default the shader inverts **by area** — the mean
 brightness around each pixel tells whether that part of the screen is light or dark, and only areas of the other
 tone are flipped, so a light PDF stays a light page while a dark terminal next to it becomes one too (and the other
-way round on a dark page). `always` flips the whole screen (photos look like negatives), `never` keeps the source
+way round on a dark page). Even background decides for itself and small dots and icons follow their surroundings,
+so the border between a light and a dark window and the corners of a page stay clean. `always` flips the whole screen (photos look like negatives), `never` keeps the source
 brightness. Turning it off just reloads Hyprland: `hypr/customizer.lua` re-applies your style,
 the Windows tab and screen shader, and only brightness and theme are put back by the script. A config reload during
 reading keeps the page (the reading block in `hypr/customizer.lua`, and the Customizer's restore after

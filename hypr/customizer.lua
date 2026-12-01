@@ -231,8 +231,18 @@ if exists(state .. "/hypr/reading-mode") then
 	-- a dark page (readingTone dark, or auto with a dark theme) gets a graphite border instead of black
 	local tone = json:match('"readingTone"%s*:%s*"([^"]*)"') or "light"
 	if tone == "auto" then
-		local light = exists(state .. "/omarchy/current/theme/light.mode")
-			or exists(home .. "/.config/omarchy/current/theme/light.mode")
+		-- light.mode (old themes) or mode = "light" in colors.toml (Omarchy 4.5)
+		local light = false
+		for _, d in ipairs({ state .. "/omarchy/current/theme", home .. "/.config/omarchy/current/theme" }) do
+			local c = io.open(d .. "/colors.toml", "r")
+			local toml = c and c:read("*a") or ""
+			if c then
+				c:close()
+			end
+			if exists(d .. "/light.mode") or toml:match('\nmode%s*=%s*"light"') or toml:match('^mode%s*=%s*"light"') then
+				light = true
+			end
+		end
 		tone = light and "light" or "dark"
 	end
 	local border = tone == "dark" and "rgba(3a3a3cff)" or "rgba(000000ff)"
