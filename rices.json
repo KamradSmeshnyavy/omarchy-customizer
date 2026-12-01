@@ -417,7 +417,11 @@
       },
       "profiles": [
         "AngelOS-Overdose",
-        "AngelOS-Angel"
+        "AngelOS-Angel",
+        "AngelOS-Kitsune",
+        "AngelOS-Witch",
+        "AngelOS-Android",
+        "AngelOS-Mermaid"
       ]
     }
   ]

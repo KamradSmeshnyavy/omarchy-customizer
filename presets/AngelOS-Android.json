@@ -1,0 +1,10 @@
+{
+  "name": "AngelOS Android",
+  "name_ru": "AngelOS Андроид",
+  "note": "AngelOS with an own mascot pair (not his): an android: a sunny city, white and cyan, little jet wings; below — the Virus: glitches, red, bad sectors. His shell, his Hell engine — her sprites, colours and wallpapers.",
+  "note_ru": "AngelOS со своей парой маскотов (не его): андроид: солнечный город, белый и голубой, крылышки; внизу — Вирус: глитч, красный, битые секторы. Его оболочка и его движок Ада — её спрайты, цвета и обои.",
+  "style": "angelos",
+  "theme": "angelos-android",
+  "wallpaper": "~/.config/omarchy/themes/angelos-android/backgrounds/0-original.png",
+  "fonts": "angelos"
+}

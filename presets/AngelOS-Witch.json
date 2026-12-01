@@ -1,0 +1,10 @@
+{
+  "name": "AngelOS Witch",
+  "name_ru": "AngelOS Ведьмочка",
+  "note": "AngelOS with an own mascot pair (not his): a little witch: violet night, a castle, gold; below — the Curse: poison fog, ravens, the cauldron. His shell, his Hell engine — her sprites, colours and wallpapers.",
+  "note_ru": "AngelOS со своей парой маскотов (не его): ведьмочка: фиолетовая ночь, замок, золото; внизу — Проклятие: ядовитый туман, вороны, котёл. Его оболочка и его движок Ада — её спрайты, цвета и обои.",
+  "style": "angelos",
+  "theme": "angelos-witch",
+  "wallpaper": "~/.config/omarchy/themes/angelos-witch/backgrounds/0-original.png",
+  "fonts": "angelos"
+}

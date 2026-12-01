@@ -1,0 +1,10 @@
+{
+  "name": "AngelOS Kitsune",
+  "name_ru": "AngelOS Кицунэ",
+  "note": "AngelOS with an own mascot pair (not his): a fox shrine maiden: temple and sakura, orange and vermilion; thrown down she becomes an onryō — darkness, blue fire, a hundred candles. His shell, his Hell engine — her sprites, colours and wallpapers.",
+  "note_ru": "AngelOS со своей парой маскотов (не его): лисица-мико: храм и сакура, рыжий и киноварь; сброшенная вниз она становится онрё — тьма, синий огонь, сто свечей. Его оболочка и его движок Ада — её спрайты, цвета и обои.",
+  "style": "angelos",
+  "theme": "angelos-kitsune",
+  "wallpaper": "~/.config/omarchy/themes/angelos-kitsune/backgrounds/0-original.png",
+  "fonts": "angelos"
+}

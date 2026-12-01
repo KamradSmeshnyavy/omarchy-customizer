@@ -1,0 +1,10 @@
+{
+  "name": "AngelOS Mermaid",
+  "name_ru": "AngelOS Русалка",
+  "note": "AngelOS with an own mascot pair (not his): a mermaid: a tropical island, turquoise and coral; below — the Siren: the deep, an anglerfish lantern. His shell, his Hell engine — her sprites, colours and wallpapers.",
+  "note_ru": "AngelOS со своей парой маскотов (не его): русалка: тропический остров, бирюза и коралл; внизу — Сирена: глубина, фонарь удильщика. Его оболочка и его движок Ада — её спрайты, цвета и обои.",
+  "style": "angelos",
+  "theme": "angelos-mermaid",
+  "wallpaper": "~/.config/omarchy/themes/angelos-mermaid/backgrounds/0-original.png",
+  "fonts": "angelos"
+}
