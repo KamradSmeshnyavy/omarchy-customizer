@@ -1584,10 +1584,16 @@
           "section": "Reading mode"
         },
         {
-          "key": "readingPage",
+          "key": "readingTone",
           "type": "enum",
-          "values": ["auto", "paper", "invert"],
-          "label": "Dark theme as a page: auto (invert when dark) · paper · invert"
+          "values": ["light", "dark", "auto"],
+          "label": "Page: light · dark · auto (follow the theme)"
+        },
+        {
+          "key": "readingInvert",
+          "type": "enum",
+          "values": ["smart", "never", "always"],
+          "label": "Invert: smart (only areas of the other tone) · never · always"
         },
         {
           "key": "readingShader",

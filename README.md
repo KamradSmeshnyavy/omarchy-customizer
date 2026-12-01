@@ -171,17 +171,21 @@ GIF stays GIF, video becomes mp4.
 long reading: the `reading` screen shader (an e-ink response curve, monochrome ink on warm paper; grain, directional
 fibres and a 4×4 ordered dither only on the paper, so text edges stay clean; faint vignette; static — cheapest damage
 tracking), flat windows (no gaps, black 1 px border, square corners, no blur / shadow / dimming), no animations and
-40% screen brightness. A dark theme does not need a slow theme switch: in `auto` the shader inverts brightness when the
-theme is dark, so the page is light anyway (photos then look like negatives — set a light **theme while reading**
-and `paper` if that matters). Turning it off just reloads Hyprland: `hypr/customizer.lua` re-applies your style,
+40% screen brightness. The page is **light** (dark ink on warm paper) or **dark** (warm light ink on graphite paper),
+or follows the theme (`auto`). No slow theme switch is needed: by default the shader inverts **by area** — the mean
+brightness around each pixel tells whether that part of the screen is light or dark, and only areas of the other
+tone are flipped, so a light PDF stays a light page while a dark terminal next to it becomes one too (and the other
+way round on a dark page). `always` flips the whole screen (photos look like negatives), `never` keeps the source
+brightness. Turning it off just reloads Hyprland: `hypr/customizer.lua` re-applies your style,
 the Windows tab and screen shader, and only brightness and theme are put back by the script. A config reload during
 reading keeps the page (the reading block in `hypr/customizer.lua`, and the Customizer's restore after
 `configreloaded` ends with `reading-mode.sh look`).
 
 Settings — **Windows → Shader**, under the shader list (`~/.config/omarchy/customizer/reading-mode.json`):
-dark theme as a page (`auto` / `paper` / `invert`), page shader (`reading`, `paper`, `film`, `gameboy`, `none`),
+page (`light` / `dark` / `auto`), invert (`smart` / `never` / `always`), page shader (`reading`, `paper`, `film`, `gameboy`, `none`),
 paper texture strength, brightness (`0` — don't touch), theme while reading, flat windows, keep animations. A change
-made while reading applies at once. Inspired by the reading mode of
+made while reading applies at once. On / off, page, invert and texture are also on the **Screen** page of the
+Settings sheet (Super+Alt+I, `kamradsmeshnyavy.widgets`). Inspired by the reading mode of
 [surface-dots](https://github.com/snes19xx/surface-dots); the code is our own.
 
 New screen shaders: `reading`, `film` (black-and-white film: filmic curve, frozen silver grain, vignette) and

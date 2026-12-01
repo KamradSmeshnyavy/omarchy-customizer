@@ -221,20 +221,28 @@ hl.layer_rule({ match = { namespace = "omarchy-customizer" }, blur = true, ignor
 -- Reading mode (scripts/reading-mode.sh): while ~/.local/state/hypr/reading-mode exists, keep the flat
 -- "printed page" look and its shader over everything above, so a config reload doesn't end it.
 -- Settings: ~/.config/omarchy/customizer/reading-mode.json (readingFlat, readingAnimations, readingShader).
--- The reading shader comes from ~/.local/state/hypr/reading-page.frag — the script bakes INVERT / TEXTURE there.
+-- The reading shader comes from ~/.local/state/hypr/reading-page.frag — the script bakes TONE / INVERT / TEXTURE there.
 if exists(state .. "/hypr/reading-mode") then
 	local f = io.open(home .. "/.config/omarchy/customizer/reading-mode.json", "r")
 	local json = f and f:read("*a") or ""
 	if f then
 		f:close()
 	end
+	-- a dark page (readingTone dark, or auto with a dark theme) gets a graphite border instead of black
+	local tone = json:match('"readingTone"%s*:%s*"([^"]*)"') or "light"
+	if tone == "auto" then
+		local light = exists(state .. "/omarchy/current/theme/light.mode")
+			or exists(home .. "/.config/omarchy/current/theme/light.mode")
+		tone = light and "light" or "dark"
+	end
+	local border = tone == "dark" and "rgba(3a3a3cff)" or "rgba(000000ff)"
 	if json:match('"readingFlat"%s*:%s*false') == nil then
 		hl.config({
 			general = {
 				gaps_in = 0,
 				gaps_out = 0,
 				border_size = 1,
-				col = { active_border = "rgba(000000ff)", inactive_border = "rgba(000000ff)" },
+				col = { active_border = border, inactive_border = border },
 			},
 			decoration = {
 				rounding = 0,

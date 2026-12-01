@@ -9,18 +9,22 @@
 #   reading-mode.sh [toggle|on|off|status|restore|look]
 #
 # Settings — Customizer → Windows → Shader → Reading mode, file ~/.config/omarchy/customizer/reading-mode.json:
-#   readingPage        auto | paper | invert — how a dark theme becomes a page: auto inverts brightness in
-#                      the shader when the theme is dark (instant, photos look like negatives), paper never
-#                      inverts (use with readingTheme), invert always does
+#   readingTone        light | dark | auto — the page: dark ink on warm paper, or warm light ink on graphite
+#                      paper; auto follows the theme (light.mode in the current theme → light)
+#   readingInvert      smart | never | always — smart flips only the areas whose tone is the opposite of the
+#                      page (a light PDF stays as is, a dark terminal becomes a page too); never keeps the
+#                      source brightness; always flips the whole screen (photos look like negatives)
+#                      (the old readingPage key is still read: auto → smart, paper → never, invert → always)
 #   readingShader      reading | paper | film | gameboy | none
 #   readingTexture     0..2 — strength of the paper texture (grain, fibres, dither)
 #   readingBrightness  0..100 — screen brightness while reading, 0 = don't touch (default 40)
 #   readingTheme       Omarchy theme for reading, empty = keep the current one
 #   readingFlat        true — flat windows;   readingAnimations  false — animations off
+#   (only the reading shader knows the tone and inversion; other page shaders are used as is)
 #
 # State: ~/.local/state/hypr/reading-mode (exists = on) holds what has to come back:
 #   brightness=<raw value>  theme=<name>
-# The reading shader is written with the chosen INVERT / TEXTURE to ~/.local/state/hypr/reading-page.frag;
+# The reading shader is written with the chosen TONE / INVERT / TEXTURE to ~/.local/state/hypr/reading-page.frag;
 # hypr/customizer.lua re-applies the look while the state file exists, so a config reload keeps the page.
 set -euo pipefail
 # shellcheck source=i18n.sh
@@ -45,12 +49,39 @@ notify() {
         "$1" "${2:-}" >"$idf" 2>/dev/null || true
 }
 
-theme_is_light() { [[ -f $HOME/.config/omarchy/current/theme/light.mode ]]; }
+# Omarchy 4.5 keeps the current theme in ~/.local/state/omarchy/current/theme; older ones in ~/.config.
+theme_is_light() {
+    [[ -f ${XDG_STATE_HOME:-$HOME/.local/state}/omarchy/current/theme/light.mode ||
+        -f $HOME/.config/omarchy/current/theme/light.mode ]]
+}
 
-# The shader for the page: the reading shader gets INVERT / TEXTURE baked into a copy, any other
+# light | dark — the page tone after resolving auto.
+page_tone() {
+    case "$(cfg readingTone light)" in
+    dark) echo dark ;;
+    auto) if theme_is_light; then echo light; else echo dark; fi ;;
+    *) echo light ;;
+    esac
+}
+
+# smart | never | always, with the old readingPage key as a fallback.
+page_invert() {
+    local v
+    v="$(cfg readingInvert "")"
+    if [[ -z $v ]]; then
+        case "$(cfg readingPage "")" in
+        paper) v=never ;;
+        invert) v=always ;;
+        *) v=smart ;;
+        esac
+    fi
+    echo "$v"
+}
+
+# The shader for the page: the reading shader gets TONE / INVERT / TEXTURE baked into a copy, any other
 # shader is used as is. Prints the path, or nothing for "none".
 page_shader() {
-    local name src invert=0.0 tex
+    local name src tone=0.0 invert=2.0 tex
     name="$(cfg readingShader reading)"
     [[ $name != none && -n $name ]] || return 0
     src="$("$CUSTOMIZER_DIR/scripts/crt-toggle.sh" list | grep -m1 "/$name\.frag$" || true)"
@@ -59,15 +90,16 @@ page_shader() {
         echo "$src"
         return
     fi
-    case "$(cfg readingPage auto)" in
-    invert) invert=1.0 ;;
-    paper) invert=0.0 ;;
-    *) theme_is_light || invert=1.0 ;;
+    [[ $(page_tone) == dark ]] && tone=1.0
+    case "$(page_invert)" in
+    never) invert=0.0 ;;
+    always) invert=1.0 ;;
     esac
     tex="$(cfg readingTexture 1)"
     [[ $tex =~ ^[0-9]+(\.[0-9]+)?$ ]] || tex=1
     [[ $tex == *.* ]] || tex="$tex.0"
-    sed -e "s/^const float INVERT  = .*;/const float INVERT  = $invert;/" \
+    sed -e "s/^const float TONE    = .*;/const float TONE    = $tone;/" \
+        -e "s/^const float INVERT  = .*;/const float INVERT  = $invert;/" \
         -e "s/^const float TEXTURE = .*;/const float TEXTURE = $tex;/" "$src" >"$PAGE.tmp"
     mv -f "$PAGE.tmp" "$PAGE"
     echo "$PAGE"
@@ -78,10 +110,11 @@ page_shader() {
 # `reading-mode.sh look` last — otherwise its opacity / blur / geometry restore would undo the page.
 look() {
     [[ -f $STATE ]] || return 0
-    local lua="" path
+    local lua="" path border="rgba(000000ff)"
+    [[ $(page_tone) == dark ]] && border="rgba(3a3a3cff)"
     if [[ $(cfg readingFlat true) == true ]]; then
         lua+='hl.config({ general = { gaps_in = 0, gaps_out = 0, border_size = 1,'
-        lua+=' col = { active_border = "rgba(000000ff)", inactive_border = "rgba(000000ff)" } },'
+        lua+=" col = { active_border = \"$border\", inactive_border = \"$border\" } },"
         lua+=' decoration = { rounding = 0, dim_inactive = false, blur = { enabled = false }, shadow = { enabled = false } } })'
         lua+=' hl.window_rule({ match = { class = ".*" }, rounding = 0 })'
     fi
