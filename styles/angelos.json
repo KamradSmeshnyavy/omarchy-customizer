@@ -28,7 +28,7 @@
     "backdrop": 0.75
   },
   "wallpaperFx": {
-    "type": "pixelize",
+    "type": "angelos",
     "duration": 750,
     "easing": "Linear"
   },

@@ -325,7 +325,7 @@ styles = {
         "Порт angelOS (MixaDoDs, MIT) — розовая пиксельная оболочка в духе NEEDY GIRL OVERDOSE на его же коде: таскбар Win98 с «Пуском», сердечками-столами и кнопками окон, .exe-окна на столе (часы, sysmon, музыка), в углу ангел, который болтает и которого можно сбросить в Ад — тогда правит демоница одного из девяти кругов со своими цветами, картинами и пакостями; Pixeloid Sans и Pixeloid Mono.",
         geom={"gapsIn": 5, "gapsOut": 15, "borderSize": 2, "rounding": 0, "shadow": False},
         bar="angelos", opacity="solid", blur="off", anims="angelos", lock="angelos", launcher="angelos",
-        radius=0, alpha=0.96, cards="angelos", fx={"type": "pixelize", "duration": 750, "easing": "Linear"},
+        radius=0, alpha=0.96, cards="angelos", fx={"type": "angelos", "duration": 750, "easing": "Linear"},
         picker="angelos", dash_anim="fade", sound_pack="angelos", window_sounds=True, fonts="angelos",
         attach="floating", osd_side="bottom",
         look={"elevation": 0, "motion": 1.0, "material": "solid", "cornerScale": 0, "typeface": "shell"}),
