@@ -69,3 +69,10 @@ This project includes or is based on:
 
 - Rice transition (`transition/shell.qml`, `scripts/rice-transition.sh`): after utilities/session/TransitionShared.qml
   and transition.sh of elifouts/Dotfiles (https://github.com/elifouts/Dotfiles), GPL-3.0; own code.
+
+- Fonts of the AngelOS rice in fonts/angelos (from github.com/MixaDoDs/AngelOS-Dotfiles, .local/share/fonts/pixel),
+  unmodified:
+    Pixeloid Sans, Pixeloid Mono — GGBotNet (https://ggbot.itch.io/pixeloid-font), SIL OFL 1.1
+      (fonts/angelos/OFL-Pixeloid.txt).
+    CozetteVector — Ines (github.com/slavfox/Cozette), MIT (fonts/angelos/LICENSE-Cozette.txt).
+- sounds/angelos — angelOS's «pc2k» pack by MixaDoDs (MIT; recordings CC0, listed in sounds/angelos/SOURCES.md).
