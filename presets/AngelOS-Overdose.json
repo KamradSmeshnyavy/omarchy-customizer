@@ -1,0 +1,10 @@
+{
+  "name": "AngelOS Overdose",
+  "name_ru": "AngelOS Overdose",
+  "note": "Port of angelOS by MixaDoDs (MIT) — his night look «overdose»: plum surfaces, hot pink, his release wallpapers (Uriel by night first). Throw the angel down and the theme turns to the circle of Hell she lands in.",
+  "note_ru": "Порт angelOS (MixaDoDs, MIT) — его ночь «overdose»: сливовые поверхности, горячий розовый, его обои релизов (первая — Uriel ночью). Сбросишь ангела вниз — тема станет кругом Ада, куда она упала.",
+  "style": "angelos",
+  "theme": "angelos-overdose",
+  "wallpaper": "~/.config/omarchy/themes/angelos-overdose/backgrounds/0-original.png",
+  "fonts": "angelos"
+}

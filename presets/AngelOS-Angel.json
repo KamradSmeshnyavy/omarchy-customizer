@@ -1,0 +1,10 @@
+{
+  "name": "AngelOS Angel",
+  "name_ru": "AngelOS Angel",
+  "note": "Port of angelOS by MixaDoDs (MIT) — his day look: kraft-paper surfaces with ink outlines, the same pink, the golden Ophanim wallpaper.",
+  "note_ru": "Порт angelOS (MixaDoDs, MIT) — его день: поверхности из крафтовой бумаги с чернильным контуром, тот же розовый, золотые Офанимы на обоях.",
+  "style": "angelos",
+  "theme": "angelos-angel",
+  "wallpaper": "~/.config/omarchy/themes/angelos-angel/backgrounds/0-original.png",
+  "fonts": "angelos"
+}

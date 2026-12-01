@@ -398,6 +398,27 @@
         "Fantasy-Cga16",
         "Fantasy-Custom"
       ]
+    },
+    {
+      "id": "angelos",
+      "name": "AngelOS",
+      "after": "angelOS by MixaDoDs (MIT) — his own code",
+      "note": "angelOS on its own code: a Win98 taskbar with Start, heart workspaces, window buttons and the song line, .exe windows on the desktop (clock, sysmon, music), the angel in the corner who talks — drag her down and she falls into Hell: the demon of one of nine circles rules, with the circle's colours, Doré's and Martin's paintings and her pranks; seek the way out to bring the angel back. Super+M is his Start, the dashboard his stream, the lock his «ngo» screen with hearts. Day (paper) and night (overdose).",
+      "note_ru": "angelOS на его же коде: таскбар Win98 с «Пуском», сердечками-столами, кнопками окон и строкой песни, .exe-окна на столе (часы, sysmon, музыка), в углу ангел, который болтает — стащи её вниз, и она упадёт в Ад: правит демоница одного из девяти кругов со своими цветами, картинами Доре и Мартина и пакостями; ищи выход, чтобы вернуть ангела. Super+M — его «Пуск», дашборд — его стрим, блокировка — его экран «ngo» с сердечками. День (бумага) и ночь (overdose).",
+      "variants": [
+        {
+          "preset": "AngelOS-Overdose",
+          "name": "AngelOS",
+          "name_ru": "AngelOS"
+        }
+      ],
+      "dynamic": {
+        "wallhaven": "pixel art night sky"
+      },
+      "profiles": [
+        "AngelOS-Overdose",
+        "AngelOS-Angel"
+      ]
     }
   ]
 }

@@ -1393,7 +1393,7 @@
         {
           "key": "dashStyle",
           "type": "enum",
-          "values": ["default", "dotmatrix", "vitreus", "pencils", "rumda", "surface", "bruteon", "unit3", "yami", "cozytile", "glyph", "space", "crt", "modern", "quest", "room", "handheld", "fantasy"],
+          "values": ["default", "dotmatrix", "vitreus", "pencils", "rumda", "surface", "bruteon", "unit3", "yami", "cozytile", "glyph", "space", "crt", "modern", "quest", "room", "handheld", "fantasy", "angelos"],
           "label": "Dashboard: style"
         },
         {
