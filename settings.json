@@ -1360,7 +1360,7 @@
         {
           "key": "soundPack",
           "type": "enum",
-          "values": ["theme", "dotmatrix", "classic", "flat", "glass", "fluent", "paper", "neumorph", "brutal", "retro", "neon"],
+          "values": ["theme", "dotmatrix", "classic", "flat", "glass", "fluent", "paper", "neumorph", "brutal", "retro", "neon", "angelos"],
           "label": "Sounds: pack"
         },
         {

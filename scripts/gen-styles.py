@@ -319,6 +319,16 @@ styles = {
         picker="handheld", dash_anim="fade", sound_pack="retro", window_sounds=True, fonts="handheld",
         attach="floating",
         look={"elevation": 0, "motion": 1.0, "material": "solid", "cornerScale": 0, "typeface": "shell"}),
+    "angelos": plain(
+        "AngelOS", "AngelOS",
+        "Port of angelOS by MixaDoDs (MIT) — a pixel pink shell after NEEDY GIRL OVERDOSE, on its own code: a Win98 taskbar with Start, heart workspaces and window buttons, .exe desktop windows (clock, sysmon, music), the angel in the corner who talks and can be thrown down into Hell — then the demon of one of nine circles rules, with the circle's colours, paintings and pranks; Pixeloid Sans and Pixeloid Mono.",
+        "Порт angelOS (MixaDoDs, MIT) — розовая пиксельная оболочка в духе NEEDY GIRL OVERDOSE на его же коде: таскбар Win98 с «Пуском», сердечками-столами и кнопками окон, .exe-окна на столе (часы, sysmon, музыка), в углу ангел, который болтает и которого можно сбросить в Ад — тогда правит демоница одного из девяти кругов со своими цветами, картинами и пакостями; Pixeloid Sans и Pixeloid Mono.",
+        geom={"gapsIn": 5, "gapsOut": 15, "borderSize": 2, "rounding": 0, "shadow": False},
+        bar="angelos", opacity="solid", blur="off", anims="angelos", lock="angelos", launcher="angelos",
+        radius=0, alpha=0.96, cards="angelos", fx={"type": "pixelize", "duration": 750, "easing": "Linear"},
+        picker="angelos", dash_anim="fade", sound_pack="angelos", window_sounds=True, fonts="angelos",
+        attach="floating", osd_side="bottom",
+        look={"elevation": 0, "motion": 1.0, "material": "solid", "cornerScale": 0, "typeface": "shell"}),
     "fantasy": plain(
         "Fantasy", "Fantasy",
         "Own pixel rice — the desktop is a made-up 16-colour fantasy console with its built-in editor: a red editor strip for a bar with numbered tabs for workspaces, Super+M is the sprite editor of settings (tiles, sprite flags for levels, a CODE tab for sections), the dashboard is the editor with SPRITE / MAP / SFX / MUSIC / CARTS tabs, speech bubbles for notifications, a cartridge load for the lock; Press Start 2P titles and Departure Mono; 12 Lospec palettes and your own 16 colours.",
@@ -416,6 +426,11 @@ styles["fantasy"]["widgets"].update(dashStyle="fantasy", dashFollowBar=False, da
 styles["fantasy"]["osd"].update(osdStyle="fantasy", osdSide="bottom")
 styles["fantasy"]["notifications"].update(notifyStyle="stock", notifyCards="fantasy", notifyRadius=0, notifyWidth=400,
                                           notifyCorner="top-right")
+styles["angelos"]["barLayout"] = "angelos"
+styles["angelos"]["widgets"].update(dashStyle="angelos", dashFollowBar=False, dashBackground="background", dashAlpha=0.96)
+styles["angelos"]["osd"].update(osdStyle="angelos", osdSide="bottom")
+styles["angelos"]["notifications"].update(notifyStyle="stock", notifyCards="angelos", notifyRadius=0, notifyWidth=360,
+                                          notifyCorner="top-right")
 styles["quest"]["barLayout"] = "quest"
 styles["quest"]["widgets"].update(dashStyle="quest", dashFollowBar=False, dashBackground="background", dashAlpha=0.96)
 styles["quest"]["osd"].update(osdStyle="quest", osdSide="bottom")
@@ -431,7 +446,7 @@ THEMES = {"dotmatrix": ("nothing-steel-mono", "nothing-ashlight-mono"), "glyph":
           "glass": ("catppuccin", "catppuccin-latte"), "liquid": ("catppuccin", "catppuccin-latte"), "fluent": ("tokyo-night", "rose-pine"),
           "paper": ("kanagawa", "kanagawa-lotus"), "neumorph": ("nord", "bliss"),
           "brutal": ("gruvbox-material", "flexoki-light"), "retro": ("ibm", "bliss"), "neon": ("cyber-aura", ""),
-          "yami": ("yami-ash", ""), "rumda": ("rumda-dark", "rumda-light"), "surface": ("surface-dark", "surface-light"), "cozytile": ("cozytile-cozy", "cozytile-carbon"), "bruteon": ("bruteon-dark", "bruteon-light"), "unit3": ("unit3-dark", "unit3-paper"), "space": ("space-dusk", ""), "crt": ("crt-phosphor", ""), "modern": ("modern-default", ""), "quest": ("quest-classic", "quest-parchment"), "room": ("room-evening", "room-sakura"), "handheld": ("handheld-dmg", "handheld-dmg"), "fantasy": ("fantasy-sweetie16", "fantasy-sweetie16")}
+          "yami": ("yami-ash", ""), "rumda": ("rumda-dark", "rumda-light"), "surface": ("surface-dark", "surface-light"), "cozytile": ("cozytile-cozy", "cozytile-carbon"), "bruteon": ("bruteon-dark", "bruteon-light"), "unit3": ("unit3-dark", "unit3-paper"), "space": ("space-dusk", ""), "crt": ("crt-phosphor", ""), "modern": ("modern-default", ""), "quest": ("quest-classic", "quest-parchment"), "room": ("room-evening", "room-sakura"), "handheld": ("handheld-dmg", "handheld-dmg"), "fantasy": ("fantasy-sweetie16", "fantasy-sweetie16"), "angelos": ("angelos-overdose", "angelos-angel")}
 for name, st in styles.items():
     dark, light = THEMES[name]
     st["theme"] = {"dark": dark, "light": light or dark}

@@ -1,0 +1,126 @@
+{
+  "name": "AngelOS",
+  "name_ru": "AngelOS",
+  "note": "Port of angelOS by MixaDoDs (MIT) — a pixel pink shell after NEEDY GIRL OVERDOSE, on its own code: a Win98 taskbar with Start, heart workspaces and window buttons, .exe desktop windows (clock, sysmon, music), the angel in the corner who talks and can be thrown down into Hell — then the demon of one of nine circles rules, with the circle's colours, paintings and pranks; Pixeloid Sans and Pixeloid Mono.",
+  "note_ru": "Порт angelOS (MixaDoDs, MIT) — розовая пиксельная оболочка в духе NEEDY GIRL OVERDOSE на его же коде: таскбар Win98 с «Пуском», сердечками-столами и кнопками окон, .exe-окна на столе (часы, sysmon, музыка), в углу ангел, который болтает и которого можно сбросить в Ад — тогда правит демоница одного из девяти кругов со своими цветами, картинами и пакостями; Pixeloid Sans и Pixeloid Mono.",
+  "anims": "angelos",
+  "opacity": "solid",
+  "blur": "off",
+  "shader": "off",
+  "hyprGeometry": {
+    "gapsIn": 5,
+    "gapsOut": 15,
+    "borderSize": 2,
+    "rounding": 0,
+    "shadow": false,
+    "noGaps": false
+  },
+  "barSkin": "angelos",
+  "barLayout": "angelos",
+  "barTransparent": false,
+  "lock": {
+    "design": "angelos",
+    "wallpaperBlur": 0,
+    "wallpaperDim": 0.35
+  },
+  "launcher": {
+    "skin": "angelos",
+    "backdrop": 0.75
+  },
+  "wallpaperFx": {
+    "type": "pixelize",
+    "duration": 750,
+    "easing": "Linear"
+  },
+  "imagePicker": {
+    "style": "angelos",
+    "cardRadius": 0,
+    "selectedBorder": 1,
+    "dim": 0.5
+  },
+  "widgets": {
+    "widgetStyle": "style",
+    "clockStyle": "big",
+    "network": false,
+    "networkAnchor": "top-left",
+    "media": true,
+    "mediaAnchor": "bottom-left",
+    "dashStyle": "angelos",
+    "dashFollowBar": false,
+    "dashAttach": "floating",
+    "dashBackground": "background",
+    "dashAlpha": 0.96,
+    "dashRadius": 0,
+    "dashBorder": true,
+    "dashAnimation": "fade",
+    "dashDuration": 475,
+    "home": false,
+    "deck": false,
+    "homeLayout": "auto",
+    "homeCards": "auto",
+    "homeHideWidgets": true,
+    "deckLayout": "auto",
+    "deckCards": "auto",
+    "deckTrigger": "dwell",
+    "settingsPanel": "auto",
+    "powerStyle": "auto",
+    "clipboardPanel": "auto",
+    "term": false,
+    "termAnchor": "top-left",
+    "sysinfoStyle": "rings",
+    "mediaStyle": "default",
+    "weather": false,
+    "overviewStyle": "auto"
+  },
+  "osd": {
+    "osdStyle": "angelos",
+    "osdFollowBar": true,
+    "osdAttach": "floating",
+    "osdBackground": "background",
+    "osdAlpha": 0.96,
+    "osdRadius": 0,
+    "osdSide": "bottom",
+    "osdAlign": "center"
+  },
+  "notifications": {
+    "notifyStyle": "stock",
+    "notifyFollowBar": true,
+    "notifyAttach": "floating",
+    "notifyBackground": "background",
+    "notifyAlpha": 0.96,
+    "notifyRadius": 0,
+    "notifyCards": "angelos",
+    "notifyCorner": "top-right",
+    "notifyWidth": 360
+  },
+  "sounds": {
+    "soundPack": "angelos",
+    "windowSounds": true
+  },
+  "glyph": {
+    "glyphEnabled": false,
+    "glyphColor": "foreground",
+    "glyphCriticalColor": "urgent",
+    "glyphDuration": 1100,
+    "glyphThickness": 2.5,
+    "glyphInsetMode": "auto"
+  },
+  "fonts": "angelos",
+  "look": {
+    "texture": "",
+    "elevation": 0,
+    "motion": 1.0,
+    "material": "solid",
+    "cornerScale": 0,
+    "typeface": "shell"
+  },
+  "wallpaperLook": {
+    "look": "color",
+    "pitch": 10,
+    "bright": 100
+  },
+  "theme": {
+    "dark": "angelos-overdose",
+    "light": "angelos-angel"
+  }
+}
