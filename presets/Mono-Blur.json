@@ -1,0 +1,13 @@
+{
+  "name": "Mono Blur",
+  "name_ru": "Mono Размытие",
+  "note": "Mono like his «Main Blur» Panel Colorizer preset: see-through windows and bar islands over a desaturated blur.",
+  "note_ru": "Mono как его пресет Panel Colorizer «Main Blur»: полупрозрачные окна и острова бара над обесцвеченным размытием.",
+  "style": "mono",
+  "theme": "mono-dark",
+  "wallpaper": "~/.config/omarchy/themes/mono-dark/backgrounds/0-original.mp4",
+  "fonts": "mono",
+  "barLayout": "mono",
+  "opacity": "mono-blur",
+  "barTransparent": true
+}

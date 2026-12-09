@@ -1,0 +1,126 @@
+{
+  "name": "Mono",
+  "name_ru": "Mono",
+  "note": "After agridyne/dotfiles-dt (a KDE Plasma desktop on Monochrome KDE): pure greyscale with no colour at all, two bars of dark «islands» split by light inserts — CPU graph and ring gauges, a running cat, a two-line clock on top, pinned apps and the tray at the bottom —, a block audio visualizer and a dot clock on the left, a YoRHa-style system HUD on the right, Breeze-like square windows with a thin grey border, desaturated blur, KWin Scale / Slide motion, JetBrains Mono everywhere, a black-and-white video wallpaper.",
+  "note_ru": "По мотивам agridyne/dotfiles-dt (KDE Plasma на Monochrome KDE): чистый серый без единого цвета, два бара из тёмных «островов» со светлыми вставками — график CPU и кольца-датчики, бегущий кот, часы в две строки сверху, закреплённые приложения и трей снизу, — блочный визуализатор и часы из точек слева, системный HUD в духе YoRHa справа, квадратные окна как Breeze с тонкой серой рамкой, обесцвеченное размытие, анимации KWin Scale / Slide, JetBrains Mono везде, чёрно-белые видео-обои.",
+  "anims": "mono",
+  "opacity": "mono",
+  "blur": "mono",
+  "shader": "off",
+  "hyprGeometry": {
+    "gapsIn": 5,
+    "gapsOut": 10,
+    "borderSize": 1,
+    "rounding": 0,
+    "shadow": true,
+    "noGaps": false
+  },
+  "barSkin": "mono",
+  "barLayout": "mono",
+  "barTransparent": false,
+  "lock": {
+    "design": "mono",
+    "wallpaperBlur": 0,
+    "wallpaperDim": 0.35
+  },
+  "launcher": {
+    "skin": "mono",
+    "backdrop": 0.6
+  },
+  "wallpaperFx": {
+    "type": "fade",
+    "duration": 300,
+    "easing": "OutCubic"
+  },
+  "imagePicker": {
+    "style": "mono",
+    "cardRadius": 2,
+    "selectedBorder": 1,
+    "dim": 0.5
+  },
+  "widgets": {
+    "widgetStyle": "style",
+    "clockStyle": "big",
+    "network": false,
+    "networkAnchor": "top-left",
+    "media": true,
+    "mediaAnchor": "bottom-left",
+    "dashStyle": "mono",
+    "dashFollowBar": false,
+    "dashAttach": "floating",
+    "dashBackground": "background",
+    "dashAlpha": 0.92,
+    "dashRadius": 2,
+    "dashBorder": true,
+    "dashAnimation": "fade",
+    "dashDuration": 250,
+    "home": false,
+    "deck": false,
+    "homeLayout": "auto",
+    "homeCards": "auto",
+    "homeHideWidgets": true,
+    "deckLayout": "auto",
+    "deckCards": "auto",
+    "deckTrigger": "dwell",
+    "settingsPanel": "auto",
+    "powerStyle": "auto",
+    "clipboardPanel": "auto",
+    "term": false,
+    "termAnchor": "top-left",
+    "mediaStyle": "default",
+    "sysinfoStyle": "rings",
+    "weather": false,
+    "overviewStyle": "auto"
+  },
+  "osd": {
+    "osdStyle": "mono",
+    "osdFollowBar": true,
+    "osdAttach": "floating",
+    "osdBackground": "background",
+    "osdAlpha": 0.92,
+    "osdRadius": 2,
+    "osdSide": "bottom",
+    "osdAlign": "center"
+  },
+  "notifications": {
+    "notifyStyle": "stock",
+    "notifyFollowBar": true,
+    "notifyAttach": "floating",
+    "notifyBackground": "background",
+    "notifyAlpha": 0.92,
+    "notifyRadius": 2,
+    "notifyCards": "mono",
+    "notifyCorner": "top-right",
+    "notifyWidth": 380
+  },
+  "sounds": {
+    "soundPack": "flat",
+    "windowSounds": false
+  },
+  "glyph": {
+    "glyphEnabled": false,
+    "glyphColor": "foreground",
+    "glyphCriticalColor": "urgent",
+    "glyphDuration": 1100,
+    "glyphThickness": 2.5,
+    "glyphInsetMode": "auto"
+  },
+  "fonts": "mono",
+  "look": {
+    "texture": "",
+    "elevation": 1,
+    "motion": 0.9,
+    "material": "solid",
+    "cornerScale": 0.15,
+    "typeface": "shell"
+  },
+  "wallpaperLook": {
+    "look": "color",
+    "pitch": 10,
+    "bright": 100
+  },
+  "theme": {
+    "dark": "mono-dark",
+    "light": "mono-dark"
+  }
+}

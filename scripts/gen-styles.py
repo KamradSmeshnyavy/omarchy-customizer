@@ -259,6 +259,16 @@ styles = {
         picker="nier", dash_anim="fade", sound_pack="retro", window_sounds=True, fonts="unit3",
         attach="floating",
         look={"elevation": 0, "motion": 0.9, "material": "solid", "cornerScale": 0, "typeface": "shell"}),
+    "mono": plain(
+        "Mono", "Mono",
+        'After agridyne/dotfiles-dt (a KDE Plasma desktop on Monochrome KDE): pure greyscale with no colour at all, two bars of dark «islands» split by light inserts — CPU graph and ring gauges, a running cat, a two-line clock on top, pinned apps and the tray at the bottom —, a block audio visualizer and a dot clock on the left, a YoRHa-style system HUD on the right, Breeze-like square windows with a thin grey border, desaturated blur, KWin Scale / Slide motion, JetBrains Mono everywhere, a black-and-white video wallpaper.',
+        'По мотивам agridyne/dotfiles-dt (KDE Plasma на Monochrome KDE): чистый серый без единого цвета, два бара из тёмных «островов» со светлыми вставками — график CPU и кольца-датчики, бегущий кот, часы в две строки сверху, закреплённые приложения и трей снизу, — блочный визуализатор и часы из точек слева, системный HUD в духе YoRHa справа, квадратные окна как Breeze с тонкой серой рамкой, обесцвеченное размытие, анимации KWin Scale / Slide, JetBrains Mono везде, чёрно-белые видео-обои.',
+        geom={"gapsIn": 5, "gapsOut": 10, "borderSize": 1, "rounding": 0, "shadow": True},
+        bar="mono", opacity="mono", blur="mono", anims="mono", lock="mono", launcher="mono",
+        radius=2, alpha=0.92, cards="mono", fx={"type": "fade", "duration": 300, "easing": "OutCubic"},
+        picker="mono", dash_anim="fade", sound_pack="flat", window_sounds=False, fonts="mono",
+        attach="floating", osd_side="bottom",
+        look={"elevation": 1, "motion": 0.9, "material": "solid", "cornerScale": 0.15, "typeface": "shell"}),
     "space": plain(
         "Space", "Space",
         "After the Space style of elifouts/Dotfiles (GPL-3.0): a No Man's Sky HUD — the wallpaper is a live landscape that pans when you switch workspaces, a thin bar of corner-bracketed boxes whose stars are the workspaces, uppercase spaced-out JetBrains Mono, windows without a border with an accent glow, see-through 0.8 / 0.7 over a light blur, its spring motion.",
@@ -436,6 +446,12 @@ styles["quest"]["widgets"].update(dashStyle="quest", dashFollowBar=False, dashBa
 styles["quest"]["osd"].update(osdStyle="quest", osdSide="bottom")
 styles["quest"]["notifications"].update(notifyStyle="stock", notifyCards="quest", notifyRadius=6, notifyWidth=420,
                                         notifyCorner="top-right")
+# Mono (agridyne/dotfiles-dt): бар-острова, HUD-дашборд, OSD-полоса снизу, карточки уведомлений HUD
+styles["mono"]["barLayout"] = "mono"
+styles["mono"]["widgets"].update(dashStyle="mono", dashFollowBar=False, dashBackground="background", clockStyle="big")
+styles["mono"]["osd"].update(osdStyle="mono")
+styles["mono"]["notifications"].update(notifyStyle="stock", notifyCards="mono", notifyRadius=2, notifyWidth=380,
+                                       notifyCorner="top-right")
 for st in styles.values():
     st["widgets"].setdefault("sysinfoStyle", "rings")
     st["widgets"].setdefault("mediaStyle", "default")
@@ -446,7 +462,7 @@ THEMES = {"dotmatrix": ("nothing-steel-mono", "nothing-ashlight-mono"), "glyph":
           "glass": ("catppuccin", "catppuccin-latte"), "liquid": ("catppuccin", "catppuccin-latte"), "fluent": ("tokyo-night", "rose-pine"),
           "paper": ("kanagawa", "kanagawa-lotus"), "neumorph": ("nord", "bliss"),
           "brutal": ("gruvbox-material", "flexoki-light"), "retro": ("ibm", "bliss"), "neon": ("cyber-aura", ""),
-          "yami": ("yami-ash", ""), "rumda": ("rumda-dark", "rumda-light"), "surface": ("surface-dark", "surface-light"), "cozytile": ("cozytile-cozy", "cozytile-carbon"), "bruteon": ("bruteon-dark", "bruteon-light"), "unit3": ("unit3-dark", "unit3-paper"), "space": ("space-dusk", ""), "crt": ("crt-phosphor", ""), "modern": ("modern-default", ""), "quest": ("quest-classic", "quest-parchment"), "room": ("room-evening", "room-sakura"), "handheld": ("handheld-dmg", "handheld-dmg"), "fantasy": ("fantasy-sweetie16", "fantasy-sweetie16"), "angelos": ("angelos-overdose", "angelos-angel")}
+          "yami": ("yami-ash", ""), "rumda": ("rumda-dark", "rumda-light"), "surface": ("surface-dark", "surface-light"), "cozytile": ("cozytile-cozy", "cozytile-carbon"), "bruteon": ("bruteon-dark", "bruteon-light"), "unit3": ("unit3-dark", "unit3-paper"), "space": ("space-dusk", ""), "crt": ("crt-phosphor", ""), "modern": ("modern-default", ""), "quest": ("quest-classic", "quest-parchment"), "room": ("room-evening", "room-sakura"), "handheld": ("handheld-dmg", "handheld-dmg"), "fantasy": ("fantasy-sweetie16", "fantasy-sweetie16"), "angelos": ("angelos-overdose", "angelos-angel"), "mono": ("mono-dark", "")}
 for name, st in styles.items():
     dark, light = THEMES[name]
     st["theme"] = {"dark": dark, "light": light or dark}

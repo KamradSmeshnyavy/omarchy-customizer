@@ -423,6 +423,28 @@
         "AngelOS-Android",
         "AngelOS-Mermaid"
       ]
+    },
+    {
+      "id": "mono",
+      "name": "Mono",
+      "after": "agridyne/dotfiles-dt (no licence — look only)",
+      "note": "A monochrome KDE Plasma desktop on Hyprland: greyscale only, a top bar of dark islands with a CPU graph, ring gauges, a running cat and a two-line clock, a bottom dock of pinned apps and the tray, a block audio visualizer and a dot clock on the left, a YoRHa-style system HUD on the right, Breeze-square windows, desaturated blur, JetBrains Mono everywhere and his black-and-white video wallpaper. Profiles (Mono, Blur, Still) are chosen in the settings sheet (Super+Alt+I).",
+      "note_ru": "Монохромный стол KDE Plasma на Hyprland: только серый, верхний бар из тёмных островов с графиком CPU, кольцами-датчиками, бегущим котом и часами в две строки, нижний док с закреплёнными приложениями и треем, блочный визуализатор и часы из точек слева, системный HUD в духе YoRHa справа, квадратные окна как Breeze, обесцвеченное размытие, JetBrains Mono везде и его чёрно-белые видео-обои. Профили (Mono, Размытие, Кадр) выбираются в панели настроек (Super+Alt+I).",
+      "variants": [
+        {
+          "preset": "Mono",
+          "name": "Mono",
+          "name_ru": "Mono"
+        }
+      ],
+      "profiles": [
+        "Mono",
+        "Mono-Blur",
+        "Mono-Still"
+      ],
+      "dynamic": {
+        "wallhaven": "monochrome anime"
+      }
     }
   ]
 }

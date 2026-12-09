@@ -1,0 +1,11 @@
+{
+  "name": "Mono",
+  "name_ru": "Mono",
+  "note": "After agridyne/dotfiles-dt (KDE Plasma on Monochrome KDE, no licence — written from scratch): the Mono style on the greyscale mono-dark theme, his black-and-white video of the girl in a VR helmet as the wallpaper.",
+  "note_ru": "По мотивам agridyne/dotfiles-dt (KDE Plasma на Monochrome KDE, без лицензии — написано с нуля): стиль Mono на серой теме mono-dark, на обоях его чёрно-белое видео с девушкой в VR-шлеме.",
+  "style": "mono",
+  "theme": "mono-dark",
+  "wallpaper": "~/.config/omarchy/themes/mono-dark/backgrounds/0-original.mp4",
+  "fonts": "mono",
+  "barLayout": "mono"
+}

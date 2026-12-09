@@ -1,0 +1,11 @@
+{
+  "name": "Mono Still",
+  "name_ru": "Mono Кадр",
+  "note": "Mono with a still frame of his video instead of the playing one — no video decoding, the GPU stays idle.",
+  "note_ru": "Mono со стоп-кадром его видео вместо живого — без декодирования видео, видеокарта отдыхает.",
+  "style": "mono",
+  "theme": "mono-dark",
+  "wallpaper": "~/.config/omarchy/themes/mono-dark/backgrounds/0r-still.jpg",
+  "fonts": "mono",
+  "barLayout": "mono"
+}
