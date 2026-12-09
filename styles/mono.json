@@ -10,7 +10,7 @@
   "hyprGeometry": {
     "gapsIn": 5,
     "gapsOut": 10,
-    "borderSize": 1,
+    "borderSize": 0,
     "rounding": 0,
     "shadow": true,
     "noGaps": false
@@ -34,7 +34,7 @@
   },
   "imagePicker": {
     "style": "mono",
-    "cardRadius": 2,
+    "cardRadius": 8,
     "selectedBorder": 1,
     "dim": 0.5
   },
@@ -50,7 +50,7 @@
     "dashAttach": "floating",
     "dashBackground": "background",
     "dashAlpha": 0.92,
-    "dashRadius": 2,
+    "dashRadius": 8,
     "dashBorder": true,
     "dashAnimation": "fade",
     "dashDuration": 250,
@@ -78,7 +78,7 @@
     "osdAttach": "floating",
     "osdBackground": "background",
     "osdAlpha": 0.92,
-    "osdRadius": 2,
+    "osdRadius": 8,
     "osdSide": "bottom",
     "osdAlign": "center"
   },
@@ -88,7 +88,7 @@
     "notifyAttach": "floating",
     "notifyBackground": "background",
     "notifyAlpha": 0.92,
-    "notifyRadius": 2,
+    "notifyRadius": 8,
     "notifyCards": "mono",
     "notifyCorner": "top-right",
     "notifyWidth": 380
@@ -105,7 +105,7 @@
     "glyphThickness": 2.5,
     "glyphInsetMode": "auto"
   },
-  "fonts": "mono",
+  "fonts": "monochrome",
   "look": {
     "texture": "",
     "elevation": 1,

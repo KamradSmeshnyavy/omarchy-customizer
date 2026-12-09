@@ -6,7 +6,7 @@
   "style": "mono",
   "theme": "mono-dark",
   "wallpaper": "~/.config/omarchy/themes/mono-dark/backgrounds/0-original.mp4",
-  "fonts": "mono",
+  "fonts": "monochrome",
   "barLayout": "mono",
   "opacity": "mono-blur",
   "barTransparent": true

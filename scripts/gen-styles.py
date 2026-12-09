@@ -263,10 +263,10 @@ styles = {
         "Mono", "Mono",
         'After agridyne/dotfiles-dt (a KDE Plasma desktop on Monochrome KDE): pure greyscale with no colour at all, two bars of dark «islands» split by light inserts — CPU graph and ring gauges, a running cat, a two-line clock on top, pinned apps and the tray at the bottom —, a block audio visualizer and a dot clock on the left, a YoRHa-style system HUD on the right, Breeze-like square windows with a thin grey border, desaturated blur, KWin Scale / Slide motion, JetBrains Mono everywhere, a black-and-white video wallpaper.',
         'По мотивам agridyne/dotfiles-dt (KDE Plasma на Monochrome KDE): чистый серый без единого цвета, два бара из тёмных «островов» со светлыми вставками — график CPU и кольца-датчики, бегущий кот, часы в две строки сверху, закреплённые приложения и трей снизу, — блочный визуализатор и часы из точек слева, системный HUD в духе YoRHa справа, квадратные окна как Breeze с тонкой серой рамкой, обесцвеченное размытие, анимации KWin Scale / Slide, JetBrains Mono везде, чёрно-белые видео-обои.',
-        geom={"gapsIn": 5, "gapsOut": 10, "borderSize": 1, "rounding": 0, "shadow": True},
+        geom={"gapsIn": 5, "gapsOut": 10, "borderSize": 0, "rounding": 0, "shadow": True},
         bar="mono", opacity="mono", blur="mono", anims="mono", lock="mono", launcher="mono",
-        radius=2, alpha=0.92, cards="mono", fx={"type": "fade", "duration": 300, "easing": "OutCubic"},
-        picker="mono", dash_anim="fade", sound_pack="flat", window_sounds=False, fonts="mono",
+        radius=8, alpha=0.92, cards="mono", fx={"type": "fade", "duration": 300, "easing": "OutCubic"},
+        picker="mono", dash_anim="fade", sound_pack="flat", window_sounds=False, fonts="monochrome",
         attach="floating", osd_side="bottom",
         look={"elevation": 1, "motion": 0.9, "material": "solid", "cornerScale": 0.15, "typeface": "shell"}),
     "space": plain(
@@ -450,7 +450,7 @@ styles["quest"]["notifications"].update(notifyStyle="stock", notifyCards="quest"
 styles["mono"]["barLayout"] = "mono"
 styles["mono"]["widgets"].update(dashStyle="mono", dashFollowBar=False, dashBackground="background", clockStyle="big")
 styles["mono"]["osd"].update(osdStyle="mono")
-styles["mono"]["notifications"].update(notifyStyle="stock", notifyCards="mono", notifyRadius=2, notifyWidth=380,
+styles["mono"]["notifications"].update(notifyStyle="stock", notifyCards="mono", notifyRadius=8, notifyWidth=380,
                                        notifyCorner="top-right")
 for st in styles.values():
     st["widgets"].setdefault("sysinfoStyle", "rings")
