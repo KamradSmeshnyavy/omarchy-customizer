@@ -27,6 +27,7 @@ PRESETS=(
     "strong  10  4 0.20 0.015"
     "frosted 14  4 0.30 0.030"
     "liquid  12  3 0.45 0.008"
+    "vitreus-glass 2 1 0.00 0.000"
     "space    4  2 0.17 0.000"
     "crt      8  1 0.17 0.012"
     "crt-windows 12 4 0.17 0.012"
