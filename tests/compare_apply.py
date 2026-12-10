@@ -21,7 +21,7 @@ REAL = ct.REAL_HOME
 PLUGINS = os.path.join(REAL, ".config/omarchy/plugins")
 STUBS = ("pw-play", "paplay", "gio", "omarchy-menu", "setsid", "lutgen", "grim", "vipsthumbnail",
          "omarchy-theme-switcher", "omarchy-menu-images", "omarchy-wallpaper-theme", "omarchy-app-themes",
-         "omarchy-firefox-chrome",
+         "omarchy-firefox-chrome", "omarchy-zen-theme",
          # переход райса (scripts/rice-transition.sh) — настоящие окна qs на живом экране, в песочнице их быть не должно
          "qs", "quickshell")
 

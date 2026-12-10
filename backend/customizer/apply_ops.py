@@ -334,7 +334,7 @@ def apply_form_sections(path, cfg, prefix, is_backup, mode, keep_look=False):
 
 def refresh_app_looks():
     procs = []
-    for name in ("omarchy-app-themes", "omarchy-firefox-chrome"):
+    for name in ("omarchy-app-themes", "omarchy-firefox-chrome", "omarchy-zen-theme"):
         path = shutil.which(name) or str(paths.HOME / f"dotfiles/omarchy-themes/scripts/{name}")
         if os.access(path, os.X_OK):
             procs.append(subprocess.Popen([path], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL))

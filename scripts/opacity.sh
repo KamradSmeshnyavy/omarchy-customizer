@@ -77,6 +77,10 @@ apply() { # $1 = name
     set_opacity "$1" || { notify "$(t "No such preset")" "$1"; exit 1; }
     read -r a i < <(lookup "$1")
     echo "$1 $a $i" >"$STATE"
+    # Zen Browser следует прозрачности окон (omarchy-zen-theme из dotfiles, если он есть): прозрачен только при active < 1
+    local zen
+    zen=$(command -v omarchy-zen-theme 2>/dev/null || echo "$HOME/dotfiles/omarchy-themes/scripts/omarchy-zen-theme")
+    [[ -x $zen ]] && ("$zen" sync >/dev/null 2>&1 &)
     notify "$(t "Transparency: %s" "$1")" "$(t "active window %s · inactive %s" "$a" "$i")"
 }
 

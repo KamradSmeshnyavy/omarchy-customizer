@@ -1683,11 +1683,11 @@ apply_style_fonts() {
   omarchy-font-profile "$fonts" >/dev/null 2>&1 || true
 }
 
-# Вид приложений под стиль: GTK, терминалы (omarchy-app-themes) и Firefox (omarchy-firefox-chrome) читают
+# Вид приложений под стиль: GTK, терминалы (omarchy-app-themes), Firefox (omarchy-firefox-chrome) и Zen (omarchy-zen-theme) читают
 # ~/.config/omarchy/style.json. Скрипты — из dotfiles (omarchy-themes/scripts) или из PATH; нет — шаг пропускается.
 refresh_app_looks() {
   local name path
-  for name in omarchy-app-themes omarchy-firefox-chrome; do
+  for name in omarchy-app-themes omarchy-firefox-chrome omarchy-zen-theme; do
     path=$(command -v "$name" 2>/dev/null || true)
     [[ -n $path ]] || path="$HOME/dotfiles/omarchy-themes/scripts/$name"
     [[ -x $path ]] && "$path" >/dev/null 2>&1 &
