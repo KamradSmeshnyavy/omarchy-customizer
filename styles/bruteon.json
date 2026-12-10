@@ -1,8 +1,8 @@
 {
   "name": "Bruteon",
   "name_ru": "Bruteon",
-  "note": "After Bruteon by Darkkal44 (neo-brutalism, look from its screenshots): warm cream paper, everything outlined in thick dark ink with a hard shadow without blur, pastel tiles — three islands of a bar, a dashboard of cards, windows with a 3 px border and a 6 × 6 hard shadow, springy pop-ins, JetBrains Mono.",
-  "note_ru": "По мотивам Bruteon (Darkkal44, необрутализм, облик с его скриншотов): тёплая кремовая бумага, всё обведено толстым тёмным контуром с жёсткой тенью без размытия, пастельные плитки — три острова бара, дашборд из карточек, окна с рамкой 3 px и жёсткой тенью 6 × 6, упругие появления, JetBrains Mono.",
+  "note": "Bruteon by Darkkal44 on his own shell code (neo-brutalism): cream paper or his charcoal dark, everything outlined in thick dark ink with a hard shadow without blur, pastel tiles — three islands of a bar, a dashboard of cards, windows with a 3 px border and a 6 × 6 hard shadow, springy pop-ins, JetBrains Mono.",
+  "note_ru": "Bruteon (Darkkal44, необрутализм) на его же коде оболочки: кремовая бумага или его угольная тёмная, всё обведено толстым тёмным контуром с жёсткой тенью без размытия, пастельные плитки — три острова бара, дашборд из карточек, окна с рамкой 3 px и жёсткой тенью 6 × 6, упругие появления, JetBrains Mono.",
   "anims": "bruteon",
   "opacity": "solid",
   "blur": "off",
@@ -73,7 +73,7 @@
     "overviewStyle": "auto"
   },
   "osd": {
-    "osdStyle": "edge",
+    "osdStyle": "bruteon",
     "osdFollowBar": true,
     "osdAttach": "floating",
     "osdBackground": "background",

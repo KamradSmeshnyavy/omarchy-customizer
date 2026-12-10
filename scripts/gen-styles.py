@@ -221,8 +221,8 @@ styles = {
         look={"elevation": 1, "motion": 1.0, "material": "solid", "cornerScale": 0.4, "typeface": "hand"}),
     "bruteon": plain(
         "Bruteon", "Bruteon",
-        "After Bruteon by Darkkal44 (neo-brutalism, look from its screenshots): warm cream paper, everything outlined in thick dark ink with a hard shadow without blur, pastel tiles — three islands of a bar, a dashboard of cards, windows with a 3 px border and a 6 × 6 hard shadow, springy pop-ins, JetBrains Mono.",
-        "По мотивам Bruteon (Darkkal44, необрутализм, облик с его скриншотов): тёплая кремовая бумага, всё обведено толстым тёмным контуром с жёсткой тенью без размытия, пастельные плитки — три острова бара, дашборд из карточек, окна с рамкой 3 px и жёсткой тенью 6 × 6, упругие появления, JetBrains Mono.",
+        "Bruteon by Darkkal44 on his own shell code (neo-brutalism): cream paper or his charcoal dark, everything outlined in thick dark ink with a hard shadow without blur, pastel tiles — three islands of a bar, a dashboard of cards, windows with a 3 px border and a 6 × 6 hard shadow, springy pop-ins, JetBrains Mono.",
+        "Bruteon (Darkkal44, необрутализм) на его же коде оболочки: кремовая бумага или его угольная тёмная, всё обведено толстым тёмным контуром с жёсткой тенью без размытия, пастельные плитки — три острова бара, дашборд из карточек, окна с рамкой 3 px и жёсткой тенью 6 × 6, упругие появления, JetBrains Mono.",
         geom={"gapsIn": 8, "gapsOut": 18, "borderSize": 3, "rounding": 10, "shadow": True},
         bar="bruteon", opacity="solid", blur="off", anims="bruteon", lock="style-brutal", launcher="drawer-brutal",
         radius=10, alpha=1, cards="bordered", fx={"type": "fade", "duration": 300, "easing": "OutCubic"},
@@ -380,6 +380,7 @@ styles["rumda"]["barLayout"] = "rumda"
 styles["rumda"]["widgets"].update(dashStyle="rumda")
 styles["rumda"]["notifications"].update(notifyStyle="stock", notifyCards="rumda", notifyRadius=2, notifyWidth=300)
 styles["bruteon"]["barLayout"] = "bruteon"
+styles["bruteon"]["osd"].update(osdStyle="bruteon")  # шкалы — его «динамический остров» в его баре
 # стол как на его третьем скриншоте: часы с циферблатом и приветствием, плеер сверху по центру, карточка погоды
 styles["bruteon"]["widgets"].update(dashStyle="bruteon", dashFollowBar=False, dashBackground="background",
                                     clockStyle="bruteon", mediaStyle="bruteon", mediaAnchor="top",
