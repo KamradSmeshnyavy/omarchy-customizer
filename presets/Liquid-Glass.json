@@ -22,7 +22,7 @@
     "gapsOut": 16,
     "borderSize": 1,
     "rounding": 22,
-    "shadow": true,
+    "shadow": false,
     "noGaps": false
   }
 }
