@@ -221,10 +221,11 @@ styles = {
         look={"elevation": 1, "motion": 1.0, "material": "solid", "cornerScale": 0.4, "typeface": "hand"}),
     "bruteon": plain(
         "Bruteon", "Bruteon",
-        "Bruteon by Darkkal44 on his own shell code (neo-brutalism): cream paper or his charcoal dark, everything outlined in thick dark ink with a hard shadow without blur, pastel tiles — three islands of a bar, a dashboard of cards, windows with a 3 px border and a 6 × 6 hard shadow, springy pop-ins, JetBrains Mono.",
-        "Bruteon (Darkkal44, необрутализм) на его же коде оболочки: кремовая бумага или его угольная тёмная, всё обведено толстым тёмным контуром с жёсткой тенью без размытия, пастельные плитки — три острова бара, дашборд из карточек, окна с рамкой 3 px и жёсткой тенью 6 × 6, упругие появления, JetBrains Mono.",
-        geom={"gapsIn": 8, "gapsOut": 18, "borderSize": 3, "rounding": 10, "shadow": True},
-        bar="bruteon", opacity="solid", blur="off", anims="bruteon", lock="style-brutal", launcher="drawer-brutal",
+        "Bruteon by Darkkal44 on his own shell code (neo-brutalism): cream paper or his charcoal dark, everything outlined in thick dark ink with a hard shadow without blur, pastel tiles — three islands of a bar, a dashboard of cards, windows like his: a 2 px border, rounding 12, a hard 5 × 5 shadow, springy pop-ins, JetBrains Mono.",
+        "Bruteon (Darkkal44, необрутализм) на его же коде оболочки: кремовая бумага или его угольная тёмная, всё обведено толстым тёмным контуром с жёсткой тенью без размытия, пастельные плитки — три острова бара, дашборд из карточек, окна как у него: рамка 2 px, скругление 12, жёсткая тень 5 × 5, упругие появления, JetBrains Mono.",
+        geom={"gapsIn": 6, "gapsOut": 12, "borderSize": 2, "rounding": 12, "shadow": True,
+              "borderActive": "default", "roundingMode": "all"},  # его hyprland.lua: рамка темы, углы у всех окон
+        bar="bruteon", opacity="solid", blur="off", anims="bruteon", lock="bruteon", launcher="drawer-brutal",
         radius=10, alpha=1, cards="bordered", fx={"type": "fade", "duration": 300, "easing": "OutCubic"},
         picker="cards", dash_anim="fade", sound_pack="brutal", window_sounds=True, fonts="cozytile",
         attach="floating",

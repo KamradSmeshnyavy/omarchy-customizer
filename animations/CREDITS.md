@@ -15,7 +15,7 @@ projects licensed under GPL-3.0:
 | `rumda` | after [Rumda](https://github.com/hexonide/rumda): the durations and curves of its hyprland.conf animations |
 | `surface` | from [surface-dots](https://github.com/snes19xx/surface-dots) by snes19xx (its README allows reuse with credit): the Material 3 curves and the window springs of its hyprland.lua |
 | `cozytile` | after [Cozytile](https://github.com/Darkkal44/Cozytile) (no licence — the feel only): its picom fades, ≈ 165 ms, windows appear and vanish in place |
-| `bruteon` | after [Bruteon](https://github.com/Darkkal44/Bruteon) (screenshots only — own feel): quick springy pop-ins of windows and layers |
+| `bruteon` | [Bruteon](https://github.com/Darkkal44/Bruteon) (GPL-3.0) — his `hypr/hyprland.lua` as is: `brutal_bounce` pop-in from 80 %, `md3_accel` out, `md3_decel` workspace slide, layers off |
 | `unit3` | from [Unit-3](https://github.com/samyns/Unit-3) by samyns (MIT): its `niercurve` bezier — windows slide in / out, workspaces slide vertically |
 | `space` | from the Space style of [elifouts/Dotfiles](https://github.com/elifouts/Dotfiles) (GPL-3.0): its `style.lua` — windows pop in on the `easy` spring, quick fades, layers and workspaces on `easeOutQuint` |
 | `crt` | from the Retro style of [elifouts/Dotfiles](https://github.com/elifouts/Dotfiles) (GPL-3.0): its `style.lua` — everything on the sharp `snap` curve, windows pop in at 96 % and close on a `step`, workspaces slide-fade 8 % |

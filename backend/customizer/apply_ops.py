@@ -278,6 +278,15 @@ def apply_form_sections(path, cfg, prefix, is_backup, mode, keep_look=False):
                 win["windowRadius"] = vals[3]
                 if win.get("windowRounding") == "off":
                     win["windowRounding"] = "float"
+            # цвет рамок и режим углов, если стиль их задаёт (Bruteon: рамка — как в теме, углы у всех окон)
+            for key, cfg in (("borderActive", "windowBorderActive"), ("borderInactive", "windowBorderInactive")):
+                if key in g:
+                    if g[key] in (None, "default"):
+                        win.pop(cfg, None)
+                    else:
+                        win[cfg] = g[key]
+            if g.get("roundingMode") in ("all", "float", "off"):
+                win["windowRounding"] = g["roundingMode"]
             write(WINDOW_CFG, win)
             set_no_gaps(jq_str(alt(g.get("noGaps"), False)))
         elif mode == "replace" and "hyprGeometry" in d:
