@@ -1,8 +1,8 @@
 {
   "name": "Bruteon",
   "name_ru": "Bruteon",
-  "note": "After Bruteon by Darkkal44 (neo-brutalism, his colour engine): the Bruteon style on the bruteon-light theme — one-colour terminal and apps, his main.jpg wallpaper, three islands of a bar, the dashboard of cards.",
-  "note_ru": "По мотивам Bruteon (Darkkal44, необрутализм, его движок цветов): стиль Bruteon на теме bruteon-light — одноцветные терминал и приложения, его обои main.jpg, три острова бара, дашборд из карточек.",
+  "note": "Bruteon by Darkkal44 on his own shell code (neo-brutalism): his light mode on main.jpg — cream keycaps, dark ink, hard shadows; his bar with the dynamic island, dashboard, Wi-Fi, lock screen, launcher and notification cards.",
+  "note_ru": "Bruteon (Darkkal44, необрутализм) на его же коде оболочки: его светлый режим на main.jpg — кремовые клавиши, тёмные чернила, жёсткие тени; его бар с «динамическим островом», дашборд, Wi-Fi, экран блокировки, лаунчер и карточки уведомлений.",
   "style": "bruteon",
   "theme": "bruteon-light",
   "wallpaper": "~/.config/omarchy/themes/bruteon-light/backgrounds/0-original.jpg",

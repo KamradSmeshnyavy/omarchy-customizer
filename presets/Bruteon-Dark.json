@@ -1,8 +1,8 @@
 {
   "name": "Bruteon Dark",
   "name_ru": "Bruteon тёмный",
-  "note": "His charcoal dark mode: graphite cards tinted by the wallpaper, a near-black outline and hard shadow, brighter pastel tiles, his moon wallpaper.",
-  "note_ru": "Его тёмный режим «уголь»: графитовые карточки в оттенке обоев, почти чёрные контур и жёсткая тень, яркие пастельные плитки, его обои с луной.",
+  "note": "His charcoal dark mode on his own shell code: graphite cards tinted by the wallpaper, a near-black outline and hard shadow, brighter pastel keys, his moon wallpaper; his bar with the dynamic island, dashboard, lock screen and launcher.",
+  "note_ru": "Его тёмный режим «уголь» на его же коде оболочки: графитовые карточки в оттенке обоев, почти чёрные контур и жёсткая тень, яркие пастельные клавиши, его обои с луной; его бар с «динамическим островом», дашборд, экран блокировки и лаунчер.",
   "style": "bruteon",
   "theme": "bruteon-dark",
   "wallpaper": "~/.config/omarchy/themes/bruteon-dark/backgrounds/0-original.png",
