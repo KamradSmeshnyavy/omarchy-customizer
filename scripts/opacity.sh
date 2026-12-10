@@ -25,6 +25,7 @@ PRESETS=(
     "soft    0.95 0.85"
     "glass   0.90 0.80"
     "frosted 0.85 0.70"
+    "vitreus-glass 0.82 0.72"
     "space   0.80 0.70"
     "crt-car 0.75 0.58"
     "crt-windows 0.73 0.73"
