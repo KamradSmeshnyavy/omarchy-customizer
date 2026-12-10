@@ -382,6 +382,9 @@ styles["rumda"]["widgets"].update(dashStyle="rumda")
 styles["rumda"]["notifications"].update(notifyStyle="stock", notifyCards="rumda", notifyRadius=2, notifyWidth=300)
 styles["bruteon"]["barLayout"] = "bruteon"
 styles["bruteon"]["osd"].update(osdStyle="bruteon")  # шкалы — его «динамический остров» в его баре
+# его всплывашки: карточка-клавиша 360 px с жёсткой тенью сверху справа (адаптер BruteCard.qml его оболочки)
+styles["bruteon"]["notifications"].update(notifyStyle="stock", notifyCards="bruteon", notifyRadius=10, notifyWidth=360,
+                                          notifyCorner="top-right")
 # стол как на его третьем скриншоте: часы с циферблатом и приветствием, плеер сверху по центру, карточка погоды
 styles["bruteon"]["widgets"].update(dashStyle="bruteon", dashFollowBar=False, dashBackground="background",
                                     clockStyle="bruteon", mediaStyle="bruteon", mediaAnchor="top",

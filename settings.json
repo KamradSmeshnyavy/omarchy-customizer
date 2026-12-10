@@ -1309,7 +1309,7 @@
         {
           "key": "notifyCards",
           "type": "enum",
-          "values": ["flat", "bordered", "dotmatrix", "rumda", "nier", "space", "crt", "modern", "quest", "room", "handheld", "fantasy", "angelos", "mono"],
+          "values": ["flat", "bordered", "dotmatrix", "rumda", "nier", "space", "crt", "modern", "quest", "room", "handheld", "fantasy", "angelos", "mono", "bruteon"],
           "label": "Cards"
         },
         {

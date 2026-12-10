@@ -85,15 +85,15 @@
     "osdAlign": "center"
   },
   "notifications": {
-    "notifyStyle": "drawer",
+    "notifyStyle": "stock",
     "notifyFollowBar": true,
     "notifyAttach": "floating",
     "notifyBackground": "background",
     "notifyAlpha": 1,
     "notifyRadius": 10,
-    "notifyCards": "bordered",
+    "notifyCards": "bruteon",
     "notifyCorner": "top-right",
-    "notifyWidth": 380
+    "notifyWidth": 360
   },
   "sounds": {
     "soundPack": "brutal",
