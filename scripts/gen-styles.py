@@ -225,7 +225,7 @@ styles = {
         "Bruteon (Darkkal44, необрутализм) на его же коде оболочки: кремовая бумага или его угольная тёмная, всё обведено толстым тёмным контуром с жёсткой тенью без размытия, пастельные плитки — три острова бара, дашборд из карточек, окна как у него: рамка 2 px, скругление 12, жёсткая тень 5 × 5, упругие появления, JetBrains Mono.",
         geom={"gapsIn": 6, "gapsOut": 12, "borderSize": 2, "rounding": 12, "shadow": True,
               "borderActive": "default", "roundingMode": "all"},  # его hyprland.lua: рамка темы, углы у всех окон
-        bar="bruteon", opacity="solid", blur="off", anims="bruteon", lock="bruteon", launcher="drawer-brutal",
+        bar="bruteon", opacity="solid", blur="off", anims="bruteon", lock="bruteon", launcher="bruteon",
         radius=10, alpha=1, cards="bordered", fx={"type": "fade", "duration": 300, "easing": "OutCubic"},
         picker="cards", dash_anim="fade", sound_pack="brutal", window_sounds=True, fonts="cozytile",
         attach="floating",
