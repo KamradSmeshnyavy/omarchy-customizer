@@ -43,6 +43,7 @@ Item {
     { group: "desk", key: "theme-walls",  icon: "󰸉", title: "Wallpaper",    hint: "Categories as in SUPER+CTRL+SPACE",      image: true,  live: false },
     { group: "desk", key: "walls",        icon: "󰃣", title: "Recolor",      hint: "Lutgen · O folder · o image(s)",       image: true,  live: false },
     { group: "desk", key: "dotify",       icon: "󰇄", title: "Dotify",       hint: "LED dot-matrix · O folder · o image(s)", image: true, live: false },
+    { group: "desk", key: "ascii",        icon: "󰯂", title: "ASCII",        hint: "glyph wallpapers · live look · O folder · o image(s)", image: true, live: false },
     { group: "desk", key: "wallpaper-fx", icon: "󰗘", title: "Wallpaper FX", hint: "Wallpaper transitions · p — play",      image: false, live: false, fx: true },
     { group: "desk", key: "widgets",      icon: "󰖲", title: "Widgets",      hint: "Desktop widgets · h l change",           image: false, live: false, tweak: true },
     { group: "desk", key: "dashboard",    icon: "󰕮", title: "Dashboard",    hint: "Dashboard: player, calendar, weather, graphs", image: false, live: false, tweak: true },
@@ -1052,7 +1053,7 @@ Item {
     else if (!ctrl && t === "p" && key === "launcher") root.openLauncher()
     else if (!ctrl && t === "p" && key === "glyph") Quickshell.execDetached([root.script, "glyph-test", "false"])
     else if (!ctrl && t === "p" && key === "sounds") root.listenSound()
-    else if (ctrl && (key === "walls" || key === "dotify") && k === Qt.Key_O) root.run("pick-files")
+    else if (ctrl && (key === "walls" || key === "dotify" || key === "ascii") && k === Qt.Key_O) root.run("pick-files")
     else if (esc) { if (root.filterText) root.setFilter(""); else if (!root.wallUp()) root.toCategories() }
     else if (enter) root.activate()
     else if (down) root.move(1)
@@ -1066,8 +1067,8 @@ Item {
     else if (t === "D" && key === "theme-walls") root.askWallDelete()
     else if (t === "D") root.deletePreset()
     else if (t === "f" && (key === "themes" || key === "theme-walls")) root.toggleFavorite()
-    else if ((key === "walls" || key === "dotify") && t === "o") root.run("pick-files")
-    else if ((key === "walls" || key === "dotify") && t === "O") root.run("pick-dir")
+    else if ((key === "walls" || key === "dotify" || key === "ascii") && t === "o") root.run("pick-files")
+    else if ((key === "walls" || key === "dotify" || key === "ascii") && t === "O") root.run("pick-dir")
     else return false
     return true
   }
@@ -1334,7 +1335,7 @@ Item {
   }
 
   function randomPick() {
-    if (root.category.key === "walls" || root.category.key === "dotify" || root.category.key === "presets" || root.category.key === "rices" || root.category.key === "styles" || root.category.key === "fonts" || root.category.key === "sounds" || root.category.key === "glyph" || root.category.key === "dynamic") return
+    if (root.category.key === "walls" || root.category.key === "dotify" || root.category.key === "ascii" || root.category.key === "presets" || root.category.key === "rices" || root.category.key === "styles" || root.category.key === "fonts" || root.category.key === "sounds" || root.category.key === "glyph" || root.category.key === "dynamic") return
     if (root.category.tweak) return
     if (root.pane === 0) { root.pane = 1 }
     var c = root.randomCandidates()
@@ -1517,7 +1518,7 @@ Item {
       if (root.category.key !== "theme-walls") g.push(["Tab", "next tab"])
       g.push(["/", "search"])
       if (root.category.key === "lock") g.push(["p", "preview live"], ["T", "refresh previews"])
-      else if (root.category.key === "walls" || root.category.key === "dotify") g.push(["o O", "pick"])
+      else if (root.category.key === "walls" || root.category.key === "dotify" || root.category.key === "ascii") g.push(["o O", "pick"])
       else g.push(["r", "random"])
       if (root.category.key === "themes" || root.category.key === "theme-walls") g.push(["f", "favorite"])
       if (root.isOwnWall(root.selectedRow)) g.push(["D", "to trash"])

@@ -1,0 +1,10 @@
+{
+  "name": "Wired",
+  "name_ru": "Wired",
+  "note": "The Wired style on the wired-rose-pine theme (Rosé Pine palette), the operator's room in ASCII as the wallpaper.",
+  "note_ru": "Стиль Wired на теме wired-rose-pine (палитра Rosé Pine), на обоях — комната оператора в ASCII.",
+  "style": "wired",
+  "theme": "wired-rose-pine",
+  "wallpaper": "~/.config/omarchy/themes/wired-rose-pine/backgrounds/1-room.png",
+  "fonts": "wired"
+}

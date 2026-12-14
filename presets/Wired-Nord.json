@@ -1,0 +1,10 @@
+{
+  "name": "Wired-Nord",
+  "name_ru": "Wired-Nord",
+  "note": "The Wired style on the wired-nord theme (Nord palette), the operator's room in ASCII as the wallpaper.",
+  "note_ru": "Стиль Wired на теме wired-nord (палитра Nord), на обоях — комната оператора в ASCII.",
+  "style": "wired",
+  "theme": "wired-nord",
+  "wallpaper": "~/.config/omarchy/themes/wired-nord/backgrounds/1-room.png",
+  "fonts": "wired"
+}

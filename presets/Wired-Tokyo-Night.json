@@ -1,0 +1,10 @@
+{
+  "name": "Wired-Tokyo-Night",
+  "name_ru": "Wired-Tokyo-Night",
+  "note": "The Wired style on the wired-tokyo-night theme (Tokyo Night palette), the operator's room in ASCII as the wallpaper.",
+  "note_ru": "Стиль Wired на теме wired-tokyo-night (палитра Tokyo Night), на обоях — комната оператора в ASCII.",
+  "style": "wired",
+  "theme": "wired-tokyo-night",
+  "wallpaper": "~/.config/omarchy/themes/wired-tokyo-night/backgrounds/1-room.png",
+  "fonts": "wired"
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Wired-Catppuccin-Mocha",
+  "name_ru": "Wired-Catppuccin-Mocha",
+  "note": "The Wired style on the wired-catppuccin-mocha theme (Catppuccin Mocha palette), the operator's room in ASCII as the wallpaper.",
+  "note_ru": "Стиль Wired на теме wired-catppuccin-mocha (палитра Catppuccin Mocha), на обоях — комната оператора в ASCII.",
+  "style": "wired",
+  "theme": "wired-catppuccin-mocha",
+  "wallpaper": "~/.config/omarchy/themes/wired-catppuccin-mocha/backgrounds/1-room.png",
+  "fonts": "wired"
+}

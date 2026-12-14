@@ -1,0 +1,10 @@
+{
+  "name": "Wired-Dracula",
+  "name_ru": "Wired-Dracula",
+  "note": "The Wired style on the wired-dracula theme (Dracula palette), the operator's room in ASCII as the wallpaper.",
+  "note_ru": "Стиль Wired на теме wired-dracula (палитра Dracula), на обоях — комната оператора в ASCII.",
+  "style": "wired",
+  "theme": "wired-dracula",
+  "wallpaper": "~/.config/omarchy/themes/wired-dracula/backgrounds/1-room.png",
+  "fonts": "wired"
+}

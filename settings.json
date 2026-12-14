@@ -15,7 +15,17 @@
         {
           "key": "shape",
           "type": "enum",
-          "values": ["full", "floating", "pill", "islands", "notches", "notch", "underline", "hug", "frame"],
+          "values": [
+            "full",
+            "floating",
+            "pill",
+            "islands",
+            "notches",
+            "notch",
+            "underline",
+            "hug",
+            "frame"
+          ],
           "label": "Shape"
         },
         {
@@ -156,7 +166,11 @@
         {
           "key": "moduleStyle",
           "type": "enum",
-          "values": ["plain", "pills", "hover"],
+          "values": [
+            "plain",
+            "pills",
+            "hover"
+          ],
           "label": "Module background"
         },
         {
@@ -227,7 +241,33 @@
         {
           "key": "wsLabelStyle",
           "type": "enum",
-          "values": ["omarchy", "numbers", "leds", "circled", "circled-filled", "circled-sans", "circled-sans-filled", "parens", "fullwidth", "superscript", "roman", "roman-small", "kanji", "greek", "cyrillic", "braille", "dots", "squares", "diamonds", "stars", "triangles", "hearts", "hexagons", "bars", "none"],
+          "values": [
+            "omarchy",
+            "numbers",
+            "leds",
+            "circled",
+            "circled-filled",
+            "circled-sans",
+            "circled-sans-filled",
+            "parens",
+            "fullwidth",
+            "superscript",
+            "roman",
+            "roman-small",
+            "kanji",
+            "greek",
+            "cyrillic",
+            "braille",
+            "dots",
+            "squares",
+            "diamonds",
+            "stars",
+            "triangles",
+            "hearts",
+            "hexagons",
+            "bars",
+            "none"
+          ],
           "label": "Workspaces: labels"
         },
         {
@@ -239,7 +279,18 @@
         {
           "key": "wsIconStyle",
           "type": "enum",
-          "values": ["color", "mono", "tinted", "accent", "bubble", "faded", "glyph", "letter", "dots", "count"],
+          "values": [
+            "color",
+            "mono",
+            "tinted",
+            "accent",
+            "bubble",
+            "faded",
+            "glyph",
+            "letter",
+            "dots",
+            "count"
+          ],
           "label": "Workspaces: window icon style"
         },
         {
@@ -290,7 +341,13 @@
         {
           "key": "compact",
           "type": "enum",
-          "values": ["off", "single", "fullscreen", "always", "empty"],
+          "values": [
+            "off",
+            "single",
+            "fullscreen",
+            "always",
+            "empty"
+          ],
           "label": "Compact: when to shrink"
         },
         {
@@ -305,13 +362,27 @@
         {
           "key": "compactModules",
           "type": "enum",
-          "values": ["essentials", "all", "center", "minimal", "taskbar"],
+          "values": [
+            "essentials",
+            "all",
+            "center",
+            "minimal",
+            "taskbar"
+          ],
           "label": "Compact: visible modules"
         },
         {
           "key": "compactShape",
           "type": "enum",
-          "values": ["full", "same", "floating", "pill", "notch", "underline", "hug"],
+          "values": [
+            "full",
+            "same",
+            "floating",
+            "pill",
+            "notch",
+            "underline",
+            "hug"
+          ],
           "label": "Compact: shape"
         },
         {
@@ -326,7 +397,10 @@
         {
           "key": "compactReserve",
           "type": "enum",
-          "values": ["keep", "shrink"],
+          "values": [
+            "keep",
+            "shrink"
+          ],
           "label": "Compact: space under the bar"
         },
         {
@@ -417,7 +491,22 @@
         {
           "key": "easing",
           "type": "enum",
-          "values": ["InOutCubic", "InOutQuad", "InOutQuart", "InOutSine", "InOutExpo", "OutCubic", "OutExpo", "OutQuint", "OutBack", "OutBounce", "OutElastic", "InCubic", "InExpo", "Linear"],
+          "values": [
+            "InOutCubic",
+            "InOutQuad",
+            "InOutQuart",
+            "InOutSine",
+            "InOutExpo",
+            "OutCubic",
+            "OutExpo",
+            "OutQuint",
+            "OutBack",
+            "OutBounce",
+            "OutElastic",
+            "InCubic",
+            "InExpo",
+            "Linear"
+          ],
           "label": "Easing"
         },
         {
@@ -432,7 +521,11 @@
         {
           "key": "origin",
           "type": "enum",
-          "values": ["center", "cursor", "random"],
+          "values": [
+            "center",
+            "cursor",
+            "random"
+          ],
           "label": "Where circles/drops start"
         },
         {
@@ -504,7 +597,11 @@
         {
           "key": "oweBattery",
           "type": "enum",
-          "values": ["play", "pause", "poster"],
+          "values": [
+            "play",
+            "pause",
+            "poster"
+          ],
           "label": "Live wallpaper on battery: play · pause on the current frame · still poster"
         },
         {
@@ -662,7 +759,12 @@
         {
           "key": "homeLayout",
           "type": "enum",
-          "values": ["auto", "glyph", "classic", "minimal"],
+          "values": [
+            "auto",
+            "glyph",
+            "classic",
+            "minimal"
+          ],
           "label": "Home: layout — auto (by the rice) · glyph (as in glyph-rice) · classic (tiles in the centre) · minimal"
         },
         {
@@ -682,7 +784,11 @@
         {
           "key": "homeCards",
           "type": "enum",
-          "values": ["auto", "glyph", "style"],
+          "values": [
+            "auto",
+            "glyph",
+            "style"
+          ],
           "label": "Home (glyph): cards — auto (by the rice) · flat as in glyph-rice · in the style material"
         },
         {
@@ -738,25 +844,43 @@
         {
           "key": "deckLayout",
           "type": "enum",
-          "values": ["auto", "panel", "compact", "full"],
+          "values": [
+            "auto",
+            "panel",
+            "compact",
+            "full"
+          ],
           "label": "Deck: layout — auto (by the rice) · panel (as in glyph-rice) · compact strip · full screen"
         },
         {
           "key": "deckTrigger",
           "type": "enum",
-          "values": ["dwell", "bump"],
+          "values": [
+            "dwell",
+            "bump"
+          ],
           "label": "Deck: open — dwell (rest at the edge) · bump (touch the edge, back off a little, hit it again)"
         },
         {
           "key": "powerStyle",
           "type": "enum",
-          "values": ["auto", "edge", "glyph", "cassini", "cozytile", "dial"],
+          "values": [
+            "auto",
+            "edge",
+            "glyph",
+            "cassini",
+            "cozytile",
+            "dial"
+          ],
           "label": "Power menu — auto (by the rice) · edge (strip at the screen edge) · glyph (column of Doto words and an uptime ring, from glyph-rice) · cassini (serif list next to a Cassini photo of Saturn, from surface-dots) · cozytile (five big icons on the wallpaper, after Cozytile) · dial (actions on a ring, hold to confirm the dangerous ones; Modern's default)"
         },
         {
           "key": "starmapNav",
           "type": "enum",
-          "values": ["route", "free"],
+          "values": [
+            "route",
+            "free"
+          ],
           "label": "Star map (Space): controls it opens with — route (h/l along the workspace route, k/j to the uncharted belt, arrows show where a key leads) · free (WASD flight like the original); F switches"
         },
         {
@@ -767,13 +891,40 @@
         {
           "key": "settingsSkin",
           "type": "enum",
-          "values": ["auto", "space", "vitreus", "crt", "modern", "rumda", "yami", "bruteon", "cozytile", "surface", "unit3", "dotmatrix", "glyph", "quest", "room", "handheld", "fantasy", "mono"],
+          "values": [
+            "auto",
+            "space",
+            "vitreus",
+            "crt",
+            "modern",
+            "rumda",
+            "yami",
+            "bruteon",
+            "cozytile",
+            "surface",
+            "unit3",
+            "dotmatrix",
+            "glyph",
+            "quest",
+            "room",
+            "handheld",
+            "fantasy",
+            "mono",
+            "wired"
+          ],
           "label": "Settings sheet skin (Super+Alt+I): auto — the rice's own"
         },
         {
           "key": "overviewStyle",
           "type": "enum",
-          "values": ["auto", "grid", "starmap", "voyage", "table", "modern"],
+          "values": [
+            "auto",
+            "grid",
+            "starmap",
+            "voyage",
+            "table",
+            "modern"
+          ],
           "label": "Workspace overview — auto (by the rice) · grid (workspaces with live windows, drag to move) · starmap (3D star map: a galaxy of your workspaces and an uncharted belt, windows are planets; route or free flight) · voyage (the star map of elifouts as it is: take off from the land, fly freely with the mouse and WASD, land on a planet; Space's default)"
         },
         {
@@ -784,13 +935,39 @@
         {
           "key": "clipboardPanel",
           "type": "enum",
-          "values": ["auto", "stock", "glyph"],
+          "values": [
+            "auto",
+            "stock",
+            "glyph"
+          ],
           "label": "Super+Ctrl+V clipboard — auto (by the rice) · stock (Omarchy) · glyph (Clip from glyph-rice: filters, pins, preview card)"
         },
         {
           "key": "settingsPanel",
           "type": "enum",
-          "values": ["auto", "drawer", "quick", "surface", "unit3", "bruteon", "yami", "cozytile", "rumda", "glassring", "instrument", "space", "crt", "modern", "quest", "room", "handheld", "fantasy", "angelos", "mono"],
+          "values": [
+            "auto",
+            "drawer",
+            "quick",
+            "surface",
+            "unit3",
+            "bruteon",
+            "yami",
+            "cozytile",
+            "rumda",
+            "glassring",
+            "instrument",
+            "space",
+            "crt",
+            "modern",
+            "quest",
+            "room",
+            "handheld",
+            "fantasy",
+            "angelos",
+            "mono",
+            "wired"
+          ],
           "label": "Super+M panel — auto (by the rice) · drawer (DOT-MATRIX settings drawer) · quick (Quick from glyph-rice: Wi-Fi / Bluetooth lists, tiles, recording) · surface (the Hub of surface-dots: toggles, sliders, Wi-Fi / Bluetooth / sound lists, player, calendar, notifications) · unit3 (the NieR radial control center of Unit-3: Wi-Fi / Bluetooth, sound, file sharing, notifications; WASD / arrows) · bruteon (sticker board) · yami (pixel terminal) · cozytile (shelf of tabs) · rumda (caramel capsule) · glassring (Vitreus glass ring) · instrument (DOT-MATRIX instrument panel)"
         },
         {
@@ -810,7 +987,11 @@
         {
           "key": "deckCards",
           "type": "enum",
-          "values": ["auto", "glyph", "style"],
+          "values": [
+            "auto",
+            "glyph",
+            "style"
+          ],
           "label": "Deck: card — auto (by the rice) · flat as in glyph-rice · in the style material"
         },
         {
@@ -837,7 +1018,11 @@
         {
           "key": "widgetStyle",
           "type": "enum",
-          "values": ["style", "default", "dotmatrix"],
+          "values": [
+            "style",
+            "default",
+            "dotmatrix"
+          ],
           "label": "Widgets: look (style — follows the Customizer style)"
         },
         {
@@ -870,7 +1055,10 @@
         {
           "key": "screens",
           "type": "enum",
-          "values": ["all", "primary"],
+          "values": [
+            "all",
+            "primary"
+          ],
           "label": "Screens"
         },
         {
@@ -885,13 +1073,25 @@
         {
           "key": "clockStyle",
           "type": "enum",
-          "values": ["big", "stacked", "terminal", "minimal", "vitreus", "yami", "bruteon"],
+          "values": [
+            "big",
+            "stacked",
+            "terminal",
+            "minimal",
+            "vitreus",
+            "yami",
+            "bruteon"
+          ],
           "label": "Clock: style"
         },
         {
           "key": "clockVitreusLayout",
           "type": "enum",
-          "values": ["rule", "pipe", "digital"],
+          "values": [
+            "rule",
+            "pipe",
+            "digital"
+          ],
           "label": "Clock (vitreus): layout — rule (hours over minutes) · pipe (12 | 34) · digital (12:34)"
         },
         {
@@ -906,7 +1106,18 @@
         {
           "key": "clockAnchor",
           "type": "enum",
-          "values": ["top-left", "top", "top-right", "left", "center", "right", "bottom-left", "bottom", "bottom-right", "free"],
+          "values": [
+            "top-left",
+            "top",
+            "top-right",
+            "left",
+            "center",
+            "right",
+            "bottom-left",
+            "bottom",
+            "bottom-right",
+            "free"
+          ],
           "label": "Clock: position"
         },
         {
@@ -933,13 +1144,29 @@
         {
           "key": "mediaStyle",
           "type": "enum",
-          "values": ["default", "yami", "bruteon", "vitreus"],
+          "values": [
+            "default",
+            "yami",
+            "bruteon",
+            "vitreus"
+          ],
           "label": "Player: look — default (cover and buttons) · yami (a wide card with the visualizer, shown without a player too) · vitreus (Vitreus's card: cover, visualizer bars, seek bar; a grip and a pin when it floats)"
         },
         {
           "key": "mediaAnchor",
           "type": "enum",
-          "values": ["bottom-left", "bottom", "bottom-right", "top-left", "top", "top-right", "left", "center", "right", "free"],
+          "values": [
+            "bottom-left",
+            "bottom",
+            "bottom-right",
+            "top-left",
+            "top",
+            "top-right",
+            "left",
+            "center",
+            "right",
+            "free"
+          ],
           "label": "Now playing: position"
         },
         {
@@ -954,7 +1181,11 @@
         {
           "key": "visualizerStyle",
           "type": "enum",
-          "values": ["bars", "mirror", "wave"],
+          "values": [
+            "bars",
+            "mirror",
+            "wave"
+          ],
           "label": "Visualizer: style"
         },
         {
@@ -1002,13 +1233,28 @@
         {
           "key": "sysinfoStyle",
           "type": "enum",
-          "values": ["rings", "vitreus", "yami"],
+          "values": [
+            "rings",
+            "vitreus",
+            "yami"
+          ],
           "label": "System: style — rings · vitreus (monitor card: rings and network graph)"
         },
         {
           "key": "sysinfoAnchor",
           "type": "enum",
-          "values": ["top-right", "left", "center", "right", "bottom-left", "bottom", "bottom-right", "top-left", "top", "free"],
+          "values": [
+            "top-right",
+            "left",
+            "center",
+            "right",
+            "bottom-left",
+            "bottom",
+            "bottom-right",
+            "top-left",
+            "top",
+            "free"
+          ],
           "label": "System rings: position"
         },
         {
@@ -1020,7 +1266,18 @@
         {
           "key": "networkAnchor",
           "type": "enum",
-          "values": ["top-left", "top", "top-right", "left", "center", "right", "bottom-left", "bottom", "bottom-right", "free"],
+          "values": [
+            "top-left",
+            "top",
+            "top-right",
+            "left",
+            "center",
+            "right",
+            "bottom-left",
+            "bottom",
+            "bottom-right",
+            "free"
+          ],
           "label": "Network: position"
         },
         {
@@ -1035,7 +1292,18 @@
         {
           "key": "todoAnchor",
           "type": "enum",
-          "values": ["right", "top-right", "top-left", "top", "left", "center", "bottom-left", "bottom", "bottom-right", "free"],
+          "values": [
+            "right",
+            "top-right",
+            "top-left",
+            "top",
+            "left",
+            "center",
+            "bottom-left",
+            "bottom",
+            "bottom-right",
+            "free"
+          ],
           "label": "Todo: position"
         },
         {
@@ -1059,7 +1327,18 @@
         {
           "key": "termAnchor",
           "type": "enum",
-          "values": ["top-left", "top", "top-right", "left", "center", "right", "bottom-left", "bottom", "bottom-right", "free"],
+          "values": [
+            "top-left",
+            "top",
+            "top-right",
+            "left",
+            "center",
+            "right",
+            "bottom-left",
+            "bottom",
+            "bottom-right",
+            "free"
+          ],
           "label": "Terminal: position"
         },
         {
@@ -1071,7 +1350,18 @@
         {
           "key": "quoteAnchor",
           "type": "enum",
-          "values": ["bottom-right", "bottom", "bottom-left", "right", "left", "center", "top-right", "top", "top-left", "free"],
+          "values": [
+            "bottom-right",
+            "bottom",
+            "bottom-left",
+            "right",
+            "left",
+            "center",
+            "top-right",
+            "top",
+            "top-left",
+            "free"
+          ],
           "label": "Quote: position"
         },
         {
@@ -1086,7 +1376,18 @@
         {
           "key": "weatherAnchor",
           "type": "enum",
-          "values": ["right", "top-right", "top", "top-left", "left", "center", "bottom-right", "bottom", "bottom-left", "free"],
+          "values": [
+            "right",
+            "top-right",
+            "top",
+            "top-left",
+            "left",
+            "center",
+            "bottom-right",
+            "bottom",
+            "bottom-left",
+            "free"
+          ],
           "label": "Weather: position"
         },
         {
@@ -1101,7 +1402,18 @@
         {
           "key": "calendarAnchor",
           "type": "enum",
-          "values": ["top-left", "left", "bottom-left", "top", "center", "bottom", "top-right", "right", "bottom-right", "free"],
+          "values": [
+            "top-left",
+            "left",
+            "bottom-left",
+            "top",
+            "center",
+            "bottom",
+            "top-right",
+            "right",
+            "bottom-right",
+            "free"
+          ],
           "label": "Calendar: position"
         },
         {
@@ -1116,7 +1428,18 @@
         {
           "key": "photoAnchor",
           "type": "enum",
-          "values": ["left", "right", "center", "top-left", "top", "top-right", "bottom-left", "bottom", "bottom-right", "free"],
+          "values": [
+            "left",
+            "right",
+            "center",
+            "top-left",
+            "top",
+            "top-right",
+            "bottom-left",
+            "bottom",
+            "bottom-right",
+            "free"
+          ],
           "label": "Photo: position"
         },
         {
@@ -1147,7 +1470,18 @@
         {
           "key": "contribAnchor",
           "type": "enum",
-          "values": ["bottom-right", "bottom", "bottom-left", "right", "left", "center", "top-right", "top", "top-left", "free"],
+          "values": [
+            "bottom-right",
+            "bottom",
+            "bottom-left",
+            "right",
+            "left",
+            "center",
+            "top-right",
+            "top",
+            "top-left",
+            "free"
+          ],
           "label": "GitHub: position"
         },
         {
@@ -1174,7 +1508,23 @@
         {
           "key": "osdStyle",
           "type": "enum",
-          "values": ["edge", "dotmatrix", "space", "crt", "modern", "quest", "vitreus", "stock", "room", "handheld", "fantasy", "angelos", "mono", "bruteon"],
+          "values": [
+            "edge",
+            "dotmatrix",
+            "space",
+            "crt",
+            "modern",
+            "quest",
+            "vitreus",
+            "stock",
+            "room",
+            "handheld",
+            "fantasy",
+            "angelos",
+            "mono",
+            "bruteon",
+            "wired"
+          ],
           "label": "OSD: style (edge — slides out of the screen edge / frame · space — square HUD plate at the bottom, from the Space rice · vitreus — a drop out of the right frame edge with a pencil slider)"
         },
         {
@@ -1186,7 +1536,11 @@
         {
           "key": "osdAttach",
           "type": "enum",
-          "values": ["auto", "attached", "floating"],
+          "values": [
+            "auto",
+            "attached",
+            "floating"
+          ],
           "label": "Attach to the edge (auto — only to a solid bar / frame)"
         },
         {
@@ -1219,19 +1573,30 @@
         {
           "key": "osdSide",
           "type": "enum",
-          "values": ["right", "left"],
+          "values": [
+            "right",
+            "left"
+          ],
           "label": "OSD: screen edge"
         },
         {
           "key": "osdAlign",
           "type": "enum",
-          "values": ["center", "top", "bottom"],
+          "values": [
+            "center",
+            "top",
+            "bottom"
+          ],
           "label": "Position along the edge"
         },
         {
           "key": "osdSize",
           "type": "enum",
-          "values": ["normal", "compact", "large"],
+          "values": [
+            "normal",
+            "compact",
+            "large"
+          ],
           "label": "Size"
         },
         {
@@ -1267,7 +1632,10 @@
         {
           "key": "notifyStyle",
           "type": "enum",
-          "values": ["drawer", "stock"],
+          "values": [
+            "drawer",
+            "stock"
+          ],
           "label": "Notifications: style (drawer — one panel glued to the bar and the edge)"
         },
         {
@@ -1279,7 +1647,11 @@
         {
           "key": "notifyAttach",
           "type": "enum",
-          "values": ["auto", "attached", "floating"],
+          "values": [
+            "auto",
+            "attached",
+            "floating"
+          ],
           "label": "Attach to the bar (auto — only to a solid bar at the edge)"
         },
         {
@@ -1309,7 +1681,24 @@
         {
           "key": "notifyCards",
           "type": "enum",
-          "values": ["flat", "bordered", "dotmatrix", "rumda", "nier", "space", "crt", "modern", "quest", "room", "handheld", "fantasy", "angelos", "mono", "bruteon"],
+          "values": [
+            "flat",
+            "bordered",
+            "dotmatrix",
+            "rumda",
+            "nier",
+            "space",
+            "crt",
+            "modern",
+            "quest",
+            "room",
+            "handheld",
+            "fantasy",
+            "angelos",
+            "mono",
+            "bruteon",
+            "wired"
+          ],
           "label": "Cards"
         },
         {
@@ -1318,7 +1707,11 @@
         {
           "key": "notifyCorner",
           "type": "enum",
-          "values": ["top-right", "top-left", "top-center"],
+          "values": [
+            "top-right",
+            "top-left",
+            "top-center"
+          ],
           "label": "Corner"
         },
         {
@@ -1360,7 +1753,20 @@
         {
           "key": "soundPack",
           "type": "enum",
-          "values": ["theme", "dotmatrix", "classic", "flat", "glass", "fluent", "paper", "neumorph", "brutal", "retro", "neon", "angelos"],
+          "values": [
+            "theme",
+            "dotmatrix",
+            "classic",
+            "flat",
+            "glass",
+            "fluent",
+            "paper",
+            "neumorph",
+            "brutal",
+            "retro",
+            "neon",
+            "angelos"
+          ],
           "label": "Sounds: pack"
         },
         {
@@ -1393,7 +1799,29 @@
         {
           "key": "dashStyle",
           "type": "enum",
-          "values": ["default", "dotmatrix", "vitreus", "pencils", "rumda", "surface", "bruteon", "unit3", "yami", "cozytile", "glyph", "space", "crt", "modern", "quest", "room", "handheld", "fantasy", "angelos", "mono"],
+          "values": [
+            "default",
+            "dotmatrix",
+            "vitreus",
+            "pencils",
+            "rumda",
+            "surface",
+            "bruteon",
+            "unit3",
+            "yami",
+            "cozytile",
+            "glyph",
+            "space",
+            "crt",
+            "modern",
+            "quest",
+            "room",
+            "handheld",
+            "fantasy",
+            "angelos",
+            "mono",
+            "wired"
+          ],
           "label": "Dashboard: style"
         },
         {
@@ -1410,7 +1838,11 @@
         {
           "key": "dashAttach",
           "type": "enum",
-          "values": ["auto", "attached", "floating"],
+          "values": [
+            "auto",
+            "attached",
+            "floating"
+          ],
           "label": "Attach to the bar (auto — only to a solid bar at the edge)"
         },
         {
@@ -1481,7 +1913,10 @@
         {
           "key": "weatherUnits",
           "type": "enum",
-          "values": ["celsius", "fahrenheit"],
+          "values": [
+            "celsius",
+            "fahrenheit"
+          ],
           "label": "Temperature units"
         },
         {
@@ -1490,7 +1925,12 @@
         {
           "key": "dashAnimation",
           "type": "enum",
-          "values": ["grow", "slide", "fade", "liquid"],
+          "values": [
+            "grow",
+            "slide",
+            "fade",
+            "liquid"
+          ],
           "label": "Animation"
         },
         {
@@ -1535,7 +1975,11 @@
         {
           "key": "glyphInsetMode",
           "type": "enum",
-          "values": ["auto", "frame", "edge"],
+          "values": [
+            "auto",
+            "frame",
+            "edge"
+          ],
           "label": "Glyph: path around the screen"
         },
         {
@@ -1586,19 +2030,33 @@
         {
           "key": "readingTone",
           "type": "enum",
-          "values": ["light", "dark", "auto"],
+          "values": [
+            "light",
+            "dark",
+            "auto"
+          ],
           "label": "Page: light · dark · auto (follow the theme)"
         },
         {
           "key": "readingInvert",
           "type": "enum",
-          "values": ["smart", "never", "always"],
+          "values": [
+            "smart",
+            "never",
+            "always"
+          ],
           "label": "Invert: smart (only areas of the other tone) · never · always"
         },
         {
           "key": "readingShader",
           "type": "enum",
-          "values": ["reading", "paper", "film", "gameboy", "none"],
+          "values": [
+            "reading",
+            "paper",
+            "film",
+            "gameboy",
+            "none"
+          ],
           "label": "Page shader"
         },
         {
@@ -1690,6 +2148,48 @@
       ]
     },
     {
+      "id": "ASCII_TWEAKS",
+      "category": "ascii",
+      "valuePrefix": "tweak:",
+      "file": "~/.config/omarchy/ascii.json",
+      "comment": "ASCII-обои (scripts/asciify.py) — ascii.json: цвета, способ, размер клетки; для всех конвертаций категории ASCII.",
+      "items": [
+        {
+          "section": "ASCII"
+        },
+        {
+          "key": "mode",
+          "type": "enum",
+          "default": "color",
+          "label": "Colours (color · tone · recolor to the palette)",
+          "values": [
+            "color",
+            "tone",
+            "recolor"
+          ]
+        },
+        {
+          "key": "style",
+          "type": "enum",
+          "default": "shaded",
+          "label": "Method (shaded — by shape · density)",
+          "values": [
+            "shaded",
+            "density"
+          ]
+        },
+        {
+          "key": "cell",
+          "type": "num",
+          "min": 5,
+          "max": 16,
+          "step": 1,
+          "default": 8,
+          "label": "Cell width, px"
+        }
+      ]
+    },
+    {
       "id": "LAUNCHER_TWEAKS",
       "category": "launcher",
       "valuePrefix": "tweak:",
@@ -1720,7 +2220,11 @@
         {
           "key": "panelShadow",
           "type": "enum",
-          "values": ["style", "hard", "off"],
+          "values": [
+            "style",
+            "hard",
+            "off"
+          ],
           "label": "Shadow of the bar, dashboard, panels and widget cards: style (as the style sets it) · hard (offset, no blur) · off"
         },
         {
@@ -1744,7 +2248,11 @@
         {
           "key": "panelAppear",
           "type": "enum",
-          "values": ["auto", "drip", "classic"],
+          "values": [
+            "auto",
+            "drip",
+            "classic"
+          ],
           "label": "Panels appear: auto (as the style sets it) · drip (flow out of the bar like a drop, the bar ripples — Vitreus) · classic"
         }
       ]
@@ -1762,7 +2270,10 @@
         {
           "key": "palette",
           "type": "enum",
-          "values": ["theme", "mono"],
+          "values": [
+            "theme",
+            "mono"
+          ],
           "label": "DOT-MATRIX: palette (theme — omarchy colours, mono — original black & white)"
         },
         {
@@ -2047,7 +2558,12 @@
         {
           "key": "styleTheme",
           "type": "enum",
-          "values": ["current", "off", "dark", "light"],
+          "values": [
+            "current",
+            "off",
+            "dark",
+            "light"
+          ],
           "label": "Styles: theme (current — same brightness as the theme now · off · dark · light)"
         }
       ]
@@ -2137,7 +2653,11 @@
         {
           "key": "windowShadowHard",
           "type": "enum",
-          "values": ["theme", "hard", "soft"],
+          "values": [
+            "theme",
+            "hard",
+            "soft"
+          ],
           "label": "Shadow kind: theme (as the theme sets it) · hard (offset, no blur, like Bruteon) · soft"
         },
         {
@@ -2176,7 +2696,10 @@
         {
           "key": "windowLayout",
           "type": "enum",
-          "values": ["dwindle", "master"],
+          "values": [
+            "dwindle",
+            "master"
+          ],
           "label": "Tiling layout: dwindle (spiral) · master (one big window)"
         }
       ]
@@ -2193,7 +2716,11 @@
         {
           "key": "windowRounding",
           "type": "enum",
-          "values": ["float", "all", "off"],
+          "values": [
+            "float",
+            "all",
+            "off"
+          ],
           "label": "Rounded windows: floating only · all · off"
         },
         {

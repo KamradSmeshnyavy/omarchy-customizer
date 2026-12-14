@@ -34,6 +34,8 @@ PLAY_SOUND = paths.PLUGIN / "scripts/play-sound.sh"
 RICE_TRANSITION = paths.PLUGIN / "scripts/rice-transition.sh"
 RECOLOR = paths.PLUGIN / "scripts/recolor-wallpapers"
 DOTIFY = paths.PLUGIN / "scripts/dotify.py"
+ASCIIFY = paths.PLUGIN / "scripts/asciify.py"
+ASCII_CFG = P / "ascii.json"   # mode: color | tone, style: shaded | density — для всех ASCII-конвертаций
 THUMB_DIR = paths.CACHE / "omarchy-customizer/thumbs"
 LOCK_THUMBS = paths.CACHE / "omarchy-customizer/lock"
 WINDOW_GEOM_KEYS = ["windowGapsIn", "windowGapsOut", "windowBorder", "windowDecoRounding", "windowShadow", "windowNoGaps", "windowRadius"]
@@ -775,6 +777,77 @@ def dotify_files(files):
         notify("-t", "5000", "Dotify", t("Added %s dot-matrix wallpapers to %s. Pick one in Wallpaper.", count, state.theme_name()))
 
 
+def ascii_cfg():
+    d = read_or_empty(ASCII_CFG)
+    d = d if isinstance(d, dict) else {}
+    try:
+        cell = max(5, min(16, int(float(d.get("cell", 8)))))
+    except (TypeError, ValueError):
+        cell = 8
+    return {"mode": d.get("mode") if d.get("mode") in ("color", "tone", "recolor") else "color",
+            "style": d.get("style") if d.get("style") in ("shaded", "density") else "shaded", "cell": cell}
+
+
+def theme_palette():
+    """Все цвета текущей темы (colors.toml: фон, текст, акцент, red, green… — без повторов) — палитра для recolor."""
+    out = []
+    if paths.THEME_COLORS.is_file():
+        for line in open(paths.THEME_COLORS, encoding="utf-8", errors="replace"):
+            m = re.match(r'^\s*([a-z_0-9]+)\s*=\s*"(#[0-9A-Fa-f]{6})"', line)
+            if m and m.group(2).lower() not in out:
+                out.append(m.group(2).lower())
+    return out
+
+
+def _ascii_opts(mode):
+    cfg = ascii_cfg()
+    pal = ["--palette", ",".join(theme_palette())] if mode == "recolor" else []
+    return ["--mode", mode, "--style", cfg["style"], "--cell", str(cfg["cell"]), *pal, "--fg", resolve_hex("foreground", "#e0def4"), "--bg", resolve_hex("background", "#191724"),
+            "--accent", resolve_hex("accent", "#ebbcba")]
+
+
+def asciify_files(files, mode=None):
+    """Картинки → ASCII-обои (scripts/asciify.py) в цветах темы, в обои текущей темы; одна — сразу применить."""
+    py = _dotify_python()
+    if not py:
+        notify("-u", "critical", "ASCII", t("ASCII needs python3 with numpy and Pillow"))
+        raise Exit(1)
+    if not files:
+        notify("ASCII", t("No images selected"))
+        raise Exit(1)
+    mode = mode or ascii_cfg()["mode"]
+    dest = _dest_dir()
+    notify("-t", "3000", "ASCII", t("Rendering %s ASCII wallpaper(s)…", len(files)))
+    count, last = 0, ""
+    for src in files:
+        if not os.path.isfile(src):
+            continue
+        base = os.path.basename(src)
+        stem = base.rsplit(".", 1)[0] if "." in base else base
+        stem = stem if stem.startswith("ascii-") else "ascii-" + stem
+        out = f"{dest}/{stem}.png"
+        if sh([py, "-I", str(ASCIIFY), src, out, *_ascii_opts(mode)])[0] != 0:
+            notify("-u", "critical", "ASCII", t("ASCII failed on %s", base))
+            raise Exit(1)
+        last, count = out, count + 1
+    if count == 1 and last:
+        sh(["omarchy", "theme", "bg", "set", last], quiet=False)
+        notify("-t", "3000", "ASCII", t("Applied %s", os.path.basename(last)))
+    elif count > 1:
+        notify("-t", "5000", "ASCII", t("Added %s ASCII wallpapers to %s. Pick one in Wallpaper.", count, state.theme_name()))
+
+
+def wallpaper_look(look):
+    """Живой вид обоев (wallpaper-look.json → kamradsmeshnyavy.background): ascii / ascii-mono / color."""
+    d = read_or_empty(state.WALL_LOOK_CFG) if state.WALL_LOOK_CFG.is_file() else {}
+    d = d if isinstance(d, dict) else {}
+    d["look"] = look
+    d.setdefault("pitch", 10)
+    d.setdefault("bright", 100)
+    write(state.WALL_LOOK_CFG, d)
+    notify("-t", "2500", "ASCII", t("Wallpaper look: %s", look))
+
+
 def dotify_glyph(glyph="󰣇", slug="arch"):
     py = _dotify_python()
     if not py:
@@ -995,6 +1068,23 @@ def apply(category, value):
             tweak_pick(value)
         else:
             apply_style(value)
+    elif category == "ascii":
+        if value.startswith("look:"):
+            wallpaper_look(value[5:])
+        elif value.startswith("tweak:"):
+            tweak_pick(value)
+        elif value in ("current", "current-tone"):
+            picked = state.current_bg()
+            if not os.path.isfile(picked):
+                notify("-u", "critical", "ASCII", t("No active wallpaper found"))
+                raise Exit(1)
+            asciify_files([picked], "tone" if value == "current-tone" else None)
+        elif value == "pick-dir":
+            asciify_files(fsutil.images_in(_pick_dir(t("Folder to convert to ASCII")), 1))
+        elif value == "pick-files":
+            asciify_files(_pick_images(t("Image(s) to convert to ASCII")))
+        elif os.path.isfile(value):
+            asciify_files([value])
     elif category == "dotify":
         if value.startswith("tweak:"):
             tweak_pick(value)
@@ -1140,7 +1230,13 @@ def apply(category, value):
         out = sh(["omarchy", "theme", "bg", "set", value], quiet=False)[1]
         notify("-t", "3000", "Wallpaper", t("Applied %s", os.path.basename(value)))
     elif category == "walls":
-        if value == "pick-dir":
+        if value == "current":
+            picked = state.current_bg()
+            if not os.path.isfile(picked):
+                notify("-u", "critical", "Wallpaper", t("No active wallpaper found"))
+                raise Exit(1)
+            recolor_files([picked])
+        elif value == "pick-dir":
             recolor(_pick_dir(t("Folder to recolor")))
         elif value == "pick-files":
             recolor_files(_pick_images(t("Image(s) to recolor")))

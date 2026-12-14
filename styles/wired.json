@@ -1,0 +1,128 @@
+{
+  "name": "Wired",
+  "name_ru": "Wired",
+  "note": "After erdajt/hyprdots (no licence — written from scratch, own art): a dark desktop drawn in ASCII — an operator girl of our own and her room as animated text wallpapers, recoloured live in seven palettes (Rosé Pine, Catppuccin Mocha, Dracula, Everforest, Nord, Tokyo Night, Tokyo Dracula), monospaced CaskaydiaCove everywhere, cards with «[ node NN ]» tags, 3 px gradient borders, 7 px corners, quick popin motion.",
+  "note_ru": "По мотивам erdajt/hyprdots (без лицензии — написано с нуля, арт свой): тёмный стол, нарисованный ASCII, — своя девушка-оператор и её комната как анимированные текстовые обои, перекрашиваемые на лету в семь палитр (Rosé Pine, Catppuccin Mocha, Dracula, Everforest, Nord, Tokyo Night, Tokyo Dracula), моноширинный CaskaydiaCove везде, карточки с метками «[ node NN ]», градиентные рамки 3 px, скругление 7 px, быстрый popin.",
+  "anims": "wired",
+  "opacity": "wired",
+  "blur": "wired",
+  "shader": "off",
+  "hyprGeometry": {
+    "gapsIn": 4,
+    "gapsOut": 10,
+    "borderSize": 3,
+    "rounding": 7,
+    "shadow": true,
+    "noGaps": false,
+    "borderActive": "default",
+    "roundingMode": "all"
+  },
+  "barSkin": "wired",
+  "barLayout": "wired",
+  "barTransparent": false,
+  "lock": {
+    "design": "wired",
+    "wallpaperBlur": 0,
+    "wallpaperDim": 0
+  },
+  "launcher": {
+    "skin": "wired",
+    "backdrop": 0.35
+  },
+  "wallpaperFx": {
+    "type": "fade",
+    "duration": 300,
+    "easing": "OutCubic"
+  },
+  "imagePicker": {
+    "style": "wired",
+    "cardRadius": 6,
+    "selectedBorder": 1,
+    "dim": 0.5
+  },
+  "widgets": {
+    "widgetStyle": "style",
+    "clockStyle": "big",
+    "network": false,
+    "networkAnchor": "top-left",
+    "media": true,
+    "mediaAnchor": "bottom-left",
+    "dashStyle": "wired",
+    "dashFollowBar": false,
+    "dashAttach": "floating",
+    "dashBackground": "background",
+    "dashAlpha": 0.92,
+    "dashRadius": 8,
+    "dashBorder": true,
+    "dashAnimation": "fade",
+    "dashDuration": 250,
+    "home": false,
+    "deck": false,
+    "homeLayout": "auto",
+    "homeCards": "auto",
+    "homeHideWidgets": true,
+    "deckLayout": "auto",
+    "deckCards": "auto",
+    "deckTrigger": "dwell",
+    "settingsPanel": "wired",
+    "powerStyle": "auto",
+    "clipboardPanel": "auto",
+    "term": false,
+    "termAnchor": "top-left",
+    "mediaStyle": "default",
+    "sysinfoStyle": "rings",
+    "weather": false,
+    "overviewStyle": "auto"
+  },
+  "osd": {
+    "osdStyle": "wired",
+    "osdFollowBar": true,
+    "osdAttach": "floating",
+    "osdBackground": "background",
+    "osdAlpha": 0.92,
+    "osdRadius": 8,
+    "osdSide": "bottom",
+    "osdAlign": "center"
+  },
+  "notifications": {
+    "notifyStyle": "stock",
+    "notifyFollowBar": true,
+    "notifyAttach": "floating",
+    "notifyBackground": "background",
+    "notifyAlpha": 0.92,
+    "notifyRadius": 8,
+    "notifyCards": "wired",
+    "notifyCorner": "top-right",
+    "notifyWidth": 380
+  },
+  "sounds": {
+    "soundPack": "flat",
+    "windowSounds": false
+  },
+  "glyph": {
+    "glyphEnabled": false,
+    "glyphColor": "foreground",
+    "glyphCriticalColor": "urgent",
+    "glyphDuration": 1100,
+    "glyphThickness": 2.5,
+    "glyphInsetMode": "auto"
+  },
+  "fonts": "wired",
+  "look": {
+    "texture": "",
+    "elevation": 1,
+    "motion": 0.9,
+    "material": "solid",
+    "cornerScale": 0.4,
+    "typeface": "shell"
+  },
+  "wallpaperLook": {
+    "look": "color",
+    "pitch": 10,
+    "bright": 100
+  },
+  "theme": {
+    "dark": "wired-rose-pine",
+    "light": "wired-rose-pine"
+  }
+}

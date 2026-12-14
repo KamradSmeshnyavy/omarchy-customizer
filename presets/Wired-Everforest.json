@@ -1,0 +1,10 @@
+{
+  "name": "Wired-Everforest",
+  "name_ru": "Wired-Everforest",
+  "note": "The Wired style on the wired-everforest theme (Everforest palette), the operator's room in ASCII as the wallpaper.",
+  "note_ru": "Стиль Wired на теме wired-everforest (палитра Everforest), на обоях — комната оператора в ASCII.",
+  "style": "wired",
+  "theme": "wired-everforest",
+  "wallpaper": "~/.config/omarchy/themes/wired-everforest/backgrounds/1-room.png",
+  "fonts": "wired"
+}

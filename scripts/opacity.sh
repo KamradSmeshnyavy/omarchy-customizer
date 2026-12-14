@@ -34,6 +34,7 @@ PRESETS=(
     "modern-neon 0.88 0.75"
     "mono    0.88 0.80"
     "mono-blur 0.80 0.72"
+    "wired   0.92 0.85"
 )
 DEFAULT=subtle
 

@@ -191,6 +191,34 @@ def dotify():
     return out
 
 
+def ascii():
+    d = walls_dir()
+    cur_bg = state.current_bg()
+    out = [
+        f"{t('▤ ASCII current wallpaper')}\tcurrent\t{cur_bg}\t0\t"
+        + t("Redraw the active wallpaper in monospaced glyphs (colours and method above) at your monitor's resolution and apply it."),
+        f"{t('▥ ASCII current wallpaper, theme tone')}\tcurrent-tone\t{cur_bg}\t0\t"
+        + t("The same, but the glyphs are painted from the theme's background through the accent to the foreground."),
+        f"{t('📂 ASCII a whole folder…  (O)')}\tpick-dir\t\t0\t"
+        + t("Pick a folder; every image directly in it becomes an ASCII wallpaper of the current theme."),
+        f"{t('🖼 ASCII image(s) from anywhere…  (o)')}\tpick-files\t\t0\t"
+        + t("Pick one or more images (Ctrl/Shift-click) to convert into ASCII wallpapers."),
+    ]
+    out += tweaks.prefixed(tweaks.list_tweaks("ASCII_TWEAKS"))
+    out += [
+        f"{t('Live look (no new files)')}\tsection:Live look\t\t0\t\theader",
+        f"{t('ascii — glyphs in the wallpaper colours')}\tlook:ascii\t\t0\t"
+        + t("Draw any wallpaper in glyphs live (shader), keeping its colours; switching wallpapers keeps the look."),
+        f"{t('ascii-mono — glyphs in the theme tone')}\tlook:ascii-mono\t\t0\t"
+        + t("Draw any wallpaper in glyphs live, in the theme's tone."),
+        f"{t('color — wallpapers as they are')}\tlook:color\t\t0\t" + t("Turn the live look off."),
+        f"{t('Source images')}\tsection:Source images\t\t0\t\theader",
+    ]
+    for f in fsutil.images_in(d, 10):
+        out.append(f"{f[len(d) + 1:] if f.startswith(d + '/') else f}\t{f}\t{f}\t0")
+    return out
+
+
 LIVE_THUMBS = paths.HOME / ".cache/omarchy-customizer/live-thumbs"
 
 
@@ -223,6 +251,8 @@ def _wall_row(f, cur_bg, star=""):
 def walls():
     d = walls_dir()
     out = [
+        f"{t('🎨 Recolor current wallpaper')}\tcurrent\t{state.current_bg()}\t0\t"
+        + t("Recolor the active wallpaper into the current theme's palette (lutgen) and apply it."),
         f"{t('📂 Recolor a whole folder…  (O)')}\tpick-dir\t\t0\t"
         + t("Pick a folder; every image directly in it is recolored into the theme's backgrounds."),
         f"{t('🖼 Recolor image(s) from anywhere…  (o)')}\tpick-files\t\t0\t" + t("Pick one or more images (Ctrl/Shift-click) from any folder."),
@@ -903,6 +933,7 @@ def available():
         out.append("walls")
     if _dotify_python():
         out.append("dotify")
+        out.append("ascii")
     out += ["anims", "opacity", "blur", "glyph", "shaders"]
     if (state.BAR_DIR / "manifest.json").is_file():
         out += ["bar-skins", "bar-layouts", "bar-tweaks"]
