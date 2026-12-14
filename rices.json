@@ -450,8 +450,8 @@
       "id": "wired",
       "name": "Wired",
       "after": "erdajt/hyprdots (no licence — look only, own art)",
-      "note": "A dark desktop drawn in ASCII: an operator girl of our own and her room as text wallpapers in the theme's colours, seven palettes (Rosé Pine, Catppuccin Mocha, Dracula, Everforest, Nord, Tokyo Night, Tokyo Dracula), CaskaydiaCove everywhere, 3 px gradient borders, quick popin motion. Palettes are chosen in the settings sheet (Super+Alt+I).",
-      "note_ru": "Тёмный стол, нарисованный ASCII: своя девушка-оператор и её комната как текстовые обои в цветах темы, семь палитр (Rosé Pine, Catppuccin Mocha, Dracula, Everforest, Nord, Tokyo Night, Tokyo Dracula), CaskaydiaCove везде, градиентные рамки 3 px, быстрый popin. Палитра выбирается в панели настроек (Super+Alt+I).",
+      "note": "A dark desktop drawn in ASCII: an operator girl of our own and her room as text wallpapers in the theme's colours, seven palettes (Rosé Pine, Catppuccin Mocha, Dracula, Everforest, Nord, Tokyo Night, Tokyo Dracula) and a greyscale Mono, CaskaydiaCove everywhere, 3 px gradient borders, quick popin motion. Palettes are chosen in the settings sheet (Super+Alt+I).",
+      "note_ru": "Тёмный стол, нарисованный ASCII: своя девушка-оператор и её комната как текстовые обои в цветах темы, семь палитр (Rosé Pine, Catppuccin Mocha, Dracula, Everforest, Nord, Tokyo Night, Tokyo Dracula) и серый Mono, CaskaydiaCove везде, градиентные рамки 3 px, быстрый popin. Палитра выбирается в панели настроек (Super+Alt+I).",
       "variants": [
         {
           "preset": "Wired",
@@ -466,7 +466,8 @@
         "Wired-Everforest",
         "Wired-Nord",
         "Wired-Tokyo-Night",
-        "Wired-Tokyo-Dracula"
+        "Wired-Tokyo-Dracula",
+        "Wired-Mono"
       ]
     }
   ]

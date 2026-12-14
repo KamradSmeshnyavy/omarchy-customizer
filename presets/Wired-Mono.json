@@ -1,0 +1,10 @@
+{
+  "name": "Wired-Mono",
+  "name_ru": "Wired-Mono",
+  "note": "The Wired style on the wired-mono theme (greyscale only), the operator's room in ASCII as the wallpaper.",
+  "note_ru": "Стиль Wired на теме wired-mono (только серый), на обоях — комната оператора в ASCII.",
+  "style": "wired",
+  "theme": "wired-mono",
+  "wallpaper": "~/.config/omarchy/themes/wired-mono/backgrounds/1-room.png",
+  "fonts": "wired"
+}
