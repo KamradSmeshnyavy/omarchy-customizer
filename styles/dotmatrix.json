@@ -107,7 +107,7 @@
   },
   "launcher": {
     "skin": "dotmatrix",
-    "backdrop": 0.82
+    "backdrop": 0.7
   },
   "wallpaperFx": {
     "type": "fade",
@@ -187,7 +187,7 @@
     "glyphThickness": 2.5,
     "glyphInsetMode": "auto"
   },
-  "fonts": "pixel",
+  "fonts": "dot",
   "look": {
     "elevation": 0,
     "motion": 1,

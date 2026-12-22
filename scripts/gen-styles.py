@@ -27,7 +27,9 @@ for sec, keys in CONTENT.items():
         dotmatrix.get(sec, {}).pop(k, None)
 dotmatrix["hyprGeometry"]["noGaps"] = True
 dotmatrix["notifications"].setdefault("notifyAttach", "auto")
-dotmatrix["fonts"] = "pixel"
+dotmatrix["fonts"] = "dot"
+# Лёгкое затемнение за лаунчером: плотнее — и он выбивается из стиля.
+dotmatrix["launcher"]["backdrop"] = 0.7
 # Как рабочий стол NIHIL: часы, сеть и плеер одной колонкой карточек в левом верхнем углу.
 dotmatrix["widgets"].update(settingsPanel="drawer", powerStyle="edge", clipboardPanel="stock")
 dotmatrix["widgets"].update(network=True, networkAnchor="top-left", media=True, mediaAnchor="top-left", home=False, deck=False,
