@@ -24,7 +24,9 @@ Terminess — это Terminus: контуры, обведённые по бит�
 
     uv run --with fonttools scripts/dotmatrix-pixel.py <Terminess-Regular.ttf> <Terminess-Bold.ttf> <каталог вывода> [--term]
 
---term — семейство «DotMatrix Term»: те же буквы и курсив, но без лигатур. Прямая замена Terminess Nerd Font Mono
+--term — семейство «DotMatrix Term»: те же буквы, курсив круче (TERM_SLANT), а лигатуры — только те, что меняют смысл пары
+знаков (TERM_LIGATURES): стрелки и сравнения. «--», «//», «||» и прочие остаются как есть, чтобы не путать ключи команд и
+пути. Прямая замена Terminess Nerd Font Mono
 (исходники — его Regular и Bold) в терминале и оболочке райсов Retro CRT, HEX, yami, Rumda.
 
 Исходники Terminus скачиваются с SourceForge (sha256 сверяется) в ~/.cache/dotmatrix-fonts.
@@ -282,10 +284,21 @@ def fix_cyrillic(font, src, weight):
 
 # --- 2. курсив ------------------------------------------------------------------------
 
-def slant_rows(pixels, lo, hi, asc):
-    """Сдвиг строк вправо, ступенька ≈ треть высоты над базовой линией; сжимается до свободного места."""
-    step = max(2, round(asc * 0.35))
+# Term: ступенька курсива (доля высоты) — 1 px на 5 рядов из 32, около 11° против 6° у Pixel. Круче нельзя: прописная
+# (12 px из 16) сдвигается на 4 px и занимает ячейку целиком.
+TERM_SLANT = 0.19
+TERM_LIGATURES = {"!==", "===", "!=", "==", "->", "<-", "=>"}
+
+
+def slant_rows(pixels, lo, hi, asc, slant=0.35):
+    """Сдвиг строк вправо, ступенька ≈ slant высоты над базовой линией; сжимается до свободного места."""
+    step = max(2, round(asc * slant))
     raw = {(c, p): (p + round(asc * 0.08)) // step for c, p in pixels}
+    if slant < 0.3 and lo == 0:
+        # крутой курсив: сдвиг считается от середины прописной, одинаково у всех букв, — строка не «пляшет»;
+        # хвосты ниже базовой линии дальше не уезжают
+        mid = ((round(asc * 0.73) + round(asc * 0.08)) // step + 1) // 2
+        raw = {k: max(v, 0) - mid for k, v in raw.items()}
     span = max(raw.values()) - min(raw.values())
     cols = [c for c, _ in pixels]
     room = (hi - lo) - (max(cols) - min(cols))
@@ -307,14 +320,14 @@ def text_glyphs(font):
     return names | {n for n in font.getGlyphOrder() if n.endswith(".liga")}
 
 
-def italicize(font):
+def italicize(font, slant=0.35):
     names = text_glyphs(font)
     for name in sorted(names):
         pixels = raster(font, name)
         if not pixels:
             continue
         lo = -((len(name.split("_")) - 1) * 16) if name.endswith(".liga") else 0
-        moved = slant_rows(pixels, lo, 15, 26)
+        moved = slant_rows(pixels, lo, 15, 26, slant)
         if moved:
             set_outline(font, name, moved, advance=font["hmtx"][name][0])
     for ppem, w, h, asc, data in strikes(font):
@@ -326,7 +339,7 @@ def italicize(font):
             pixels = to_pixels(get_bits(obj, w, h), asc)
             if not pixels:
                 continue
-            moved = slant_rows(pixels, 0, w - 1, asc)
+            moved = slant_rows(pixels, 0, w - 1, asc, slant)
             if moved:
                 cell = [[0] * w for _ in range(h)]
                 for c, p in moved:
@@ -398,7 +411,7 @@ def ligature_pixels(font, chars, kind):
     raise ValueError(kind)
 
 
-def add_ligatures(font):
+def add_ligatures(font, only=None):
     cmap = font.getBestCmap()
     glyf, hmtx = font["glyf"], font["hmtx"]
     adv = hmtx[cmap[ord("a")]][0]
@@ -408,6 +421,8 @@ def add_ligatures(font):
         hmtx[spacer] = (adv, 0)
     rules = []
     for chars, kind in LIGATURES:
+        if only is not None and chars not in only:
+            continue
         names = [cmap[ord(c)] for c in chars]
         lig = "_".join(names) + ".liga"
         shift = (len(chars) - 1) * 16  # глиф стоит на месте последнего знака и рисует влево
@@ -440,7 +455,7 @@ def rename(font, style):
         names.setName(text, nid, 3, 1, 0x409)
         names.setName(text, nid, 1, 0, 0)
     names.setName(f"{FAMILY} is a modified version of Terminess Nerd Font / Terminus (OFL 1.1): Russian "
-                  "lowercase forms, cell-bound italics" + (" and pixel ligatures" if FAMILY == "DotMatrix Pixel" else "") +
+                  "lowercase forms, cell-bound italics" + " and pixel ligatures" +
                   " for Omarchy terminals and shell.",
                   10, 3, 1, 0x409)
     italic, bold = "Italic" in style, "Bold" in style
@@ -455,18 +470,17 @@ def rename(font, style):
             del font[tag]
 
 
-def build(path, src, weight, dst, ligatures=True):
+def build(path, src, weight, dst, term=False):
     base = TTFont(path)
     fix_cyrillic(base, src, weight)
-    if ligatures:
-        add_ligatures(base)
+    add_ligatures(base, TERM_LIGATURES if term else None)
     out = []
     for italic in (False, True):
         font = copy.deepcopy(base) if italic else base
         style = ("Bold " if weight == "Bold" else "") + ("Italic" if italic else "")
         style = style.strip() or "Regular"
         if italic:
-            italicize(font)
+            italicize(font, TERM_SLANT if term else 0.35)
         rename(font, style)
         target = os.path.join(dst, f"{FAMILY.replace(' ', '')}-{style.replace(' ', '')}.ttf")
         font.save(target)
@@ -482,7 +496,7 @@ def main():
         FAMILY = "DotMatrix Term"
     os.makedirs(dst, exist_ok=True)
     src = terminus_source()
-    for path in build(regular, src, "Regular", dst, not term) + build(bold, src, "Bold", dst, not term):
+    for path in build(regular, src, "Regular", dst, term) + build(bold, src, "Bold", dst, term):
         print(path)
 
 
