@@ -1,0 +1,22 @@
+{
+  "name": "HEX Minimal",
+  "name_ru": "HEX Minimal",
+  "note": "The calm HEX: one font (JetBrains Mono), a bar of a few icons, more air around windows; the console, dashboard and animations stay.",
+  "note_ru": "Спокойный HEX: один шрифт (JetBrains Mono), бар из нескольких значков, больше воздуха вокруг окон; консоль, дашборд и анимации остаются.",
+  "style": "hex",
+  "theme": "hex-minimal",
+  "wallpaper": "~/.config/omarchy/themes/hex-minimal/backgrounds/1-netmap.png",
+  "fonts": "space",
+  "barSkin": "hex-calm",
+  "barLayout": "hex-calm",
+  "hyprGeometry": {
+    "gapsIn": 5,
+    "gapsOut": 10,
+    "borderSize": 1,
+    "rounding": 6,
+    "shadow": false,
+    "noGaps": false,
+    "borderActive": "default",
+    "borderInactive": "default"
+  }
+}

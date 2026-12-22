@@ -487,6 +487,7 @@
         "wallhaven": "hacker terminal"
       },
       "profiles": [
+        "Hex-Minimal",
         "Hex-Pastel",
         "Hex-BlackArch",
         "Hex-BlackArch-Pastel",
