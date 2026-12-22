@@ -515,11 +515,21 @@ def geometry_reset():
 
 # ── Стили ──
 
+def font_profile_fresh(name):
+    """Применён ли профиль с нынешними шрифтами: после обновления профиля имя то же, а шрифт в нём другой."""
+    saved = read_or_empty(os.path.expanduser("~/.config/omarchy/fonts.json"))
+    for line in fsutil.run(["omarchy-font-profile", "list"]).split("\n"):
+        row = line.split("\t")
+        if row[0] == name and len(row) > 4:
+            return isinstance(saved, dict) and saved.get("mono") == row[4]
+    return True
+
+
 def apply_style_fonts(path):
     fonts = jq_str(alt(read_or_empty(path).get("fonts") if isinstance(read_or_empty(path), dict) else None, ""))
     if not fonts or not fsutil.which("omarchy-font-profile"):
         return
-    if fsutil.run(["omarchy-font-profile"]) == fonts:
+    if fsutil.run(["omarchy-font-profile"]) == fonts and font_profile_fresh(fonts):
         return
     sh(["omarchy-font-profile", fonts])
 

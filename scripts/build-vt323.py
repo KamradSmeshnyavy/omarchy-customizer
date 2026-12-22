@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
 """VT323 HEX — VT323 (Peter Hull, SIL OFL 1.1) для терминала: без лигатур и с кириллицей.
 
-  uv run --with fonttools python3 -I scripts/build-vt323.py VT323-Regular.ttf TerminessNerdFontMono-Bold.ttf fonts/hex/VT323HEX-Regular.ttf
+  uv run --with fonttools python3 -I scripts/build-vt323.py VT323-Regular.ttf DotMatrixTerm-Bold.ttf fonts/hex/VT323HEX-Regular.ttf
 
 В VT323 нет кириллицы, рамок и стрелок, а его лигатуры fi / ff рвут моноширинную строку («profi le»). Недостающие знаки
-берутся из Terminess (Terminus, OFL 1.1) и сжимаются до ячейки VT323: 0.4 кегля против 0.5; жирное начертание — его штрих
+берутся из DotMatrix Term (Terminess с русскими «в д и й»: dotmatrix-pixel.py --term, OFL 1.1) и сжимаются до ячейки VT323: 0.4 кегля против 0.5; жирное начертание — его штрих
 после сжатия равен штриху VT323. Рамки и блоки тянутся на всю ячейку, чтобы линии смыкались.
 """
 import sys

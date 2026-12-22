@@ -1,8 +1,8 @@
 {
   "name": "HEX",
   "name_ru": "HEX",
-  "note": "Own hacker rice: the operator's workstation — square windows, thin one-colour borders, no shadows, sharp motion without springs, pixel and terminal fonts. The bar, lock screen, launcher, dashboard, Super+M, OSD and notifications are borrowed from Retro CRT until HEX gets its own.",
-  "note_ru": "Свой хакерский райс — рабочее место оператора: прямые углы, тонкие одноцветные рамки, без теней, резкие движения без пружин, пиксельные и терминальные шрифты. Бар, блокировка, лаунчер, дашборд, Super+M, OSD и уведомления пока взяты у Retro CRT — свои появятся позже.",
+  "note": "Own hacker rice: the operator's workstation — square windows, thin one-colour borders, no shadows, sharp motion without springs, pixel and terminal fonts. The bar is a tmux status line. The lock screen, launcher, dashboard, Super+M, OSD and notifications are borrowed from Retro CRT until HEX gets its own.",
+  "note_ru": "Свой хакерский райс — рабочее место оператора: прямые углы, тонкие одноцветные рамки, без теней, резкие движения без пружин, пиксельные и терминальные шрифты. Бар — строка статуса tmux. Блокировка, лаунчер, дашборд, Super+M, OSD и уведомления пока взяты у Retro CRT — свои появятся позже.",
   "anims": "hex",
   "opacity": "hex",
   "blur": "hex",
@@ -17,8 +17,8 @@
     "borderActive": "default",
     "borderInactive": "default"
   },
-  "barSkin": "crt",
-  "barLayout": "crt",
+  "barSkin": "hex",
+  "barLayout": "hex",
   "barTransparent": false,
   "lock": {
     "design": "crt",

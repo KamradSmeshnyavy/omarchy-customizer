@@ -59,7 +59,7 @@ This project includes or is based on:
 
 - VT323 — https://fonts.google.com/specimen/VT323, SIL OFL 1.1, Copyright 2011 The VT323 Project Authors
   (fonts/hex/OFL-VT323.txt). Typeface of the CRT and Amber profiles of the HEX rice, modified (scripts/build-vt323.py):
-  renamed VT323 HEX, ligatures off, Cyrillic, box drawing and symbols added from Terminess Nerd Font
+  renamed VT323 HEX, ligatures off, Cyrillic (Russian в д и й in their Russian forms), box drawing and symbols added from Terminess Nerd Font
   (Terminus Font, Copyright (C) 2020 Dimitar Toshkov Zhekov; Copyright (C) 2023 Tilman Blumenbach; SIL OFL 1.1).
 
 - Vitreus — https://github.com/natepayn3/Vitreus

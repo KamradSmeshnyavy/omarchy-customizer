@@ -79,7 +79,7 @@ Item {
   readonly property color borderColor: alpha(col(val("border", "accent"), Color.accent), num("borderAlpha", 1))
   readonly property int borderWidth: num("borderWidth", 0)
   readonly property bool shadow: val("shadow", false) === true && shape !== "full" && shape !== "hug"
-  readonly property string barFont: String(val("font", "")) || fontFamily
+  readonly property string barFont: (String(val("font", "")).split(",").map(f => f.trim()).find(f => Qt.fontFamilies().indexOf(f) !== -1) || String(val("font", ""))) || fontFamily
 
   function entries(section) {
     var l = bar && bar.layout ? bar.layout[section] : null

@@ -22,7 +22,10 @@ Terminess — это Terminus: контуры, обведённые по бит�
 
 Изменённую версию нельзя называть Terminus/Terminess — семейство «DotMatrix Pixel».
 
-    uv run --with fonttools scripts/dotmatrix-pixel.py <Terminess-Regular.ttf> <Terminess-Bold.ttf> <каталог вывода>
+    uv run --with fonttools scripts/dotmatrix-pixel.py <Terminess-Regular.ttf> <Terminess-Bold.ttf> <каталог вывода> [--term]
+
+--term — семейство «DotMatrix Term»: те же буквы и курсив, но без лигатур. Прямая замена Terminess Nerd Font Mono
+(исходники — его Regular и Bold) в терминале и оболочке райсов Retro CRT, HEX, yami, Rumda.
 
 Исходники Terminus скачиваются с SourceForge (sha256 сверяется) в ~/.cache/dotmatrix-fonts.
 """
@@ -233,7 +236,8 @@ def strikes(font):
     """[(ppem, ширина, высота, ascent, {имя: объект битмапа})]."""
     out = []
     for s, data in zip(font["EBLC"].strikes, font["EBDT"].strikeData):
-        m = s.indexSubTables[0].metrics
+        # общие метрики — у подтаблиц формата 2; у Nerd Font Mono первой бывает подтаблица без них
+        m = next(t.metrics for t in s.indexSubTables if hasattr(t, "metrics"))
         out.append((s.bitmapSizeTable.ppemY, m.width, m.height, m.horiBearingY, data))
     return out
 
@@ -429,14 +433,15 @@ def add_ligatures(font):
 def rename(font, style):
     names = font["name"]
     full = FAMILY if style == "Regular" else f"{FAMILY} {style}"
-    ps = f"DotMatrixPixel-{style.replace(' ', '')}"
+    ps = f"{FAMILY.replace(' ', '')}-{style.replace(' ', '')}"
     for nid in (16, 17, 21, 22, 25):
         names.removeNames(nameID=nid)
     for nid, text in ((1, FAMILY), (2, style), (3, f"{ps};dotmatrix"), (4, full), (6, ps)):
         names.setName(text, nid, 3, 1, 0x409)
         names.setName(text, nid, 1, 0, 0)
-    names.setName("DotMatrix Pixel is a modified version of Terminess Nerd Font / Terminus (OFL 1.1): Russian "
-                  "lowercase forms, cell-bound italics and pixel ligatures for the DOT-MATRIX Omarchy style.",
+    names.setName(f"{FAMILY} is a modified version of Terminess Nerd Font / Terminus (OFL 1.1): Russian "
+                  "lowercase forms, cell-bound italics" + (" and pixel ligatures" if FAMILY == "DotMatrix Pixel" else "") +
+                  " for Omarchy terminals and shell.",
                   10, 3, 1, 0x409)
     italic, bold = "Italic" in style, "Bold" in style
     os2 = font["OS/2"]
@@ -450,10 +455,11 @@ def rename(font, style):
             del font[tag]
 
 
-def build(path, src, weight, dst):
+def build(path, src, weight, dst, ligatures=True):
     base = TTFont(path)
     fix_cyrillic(base, src, weight)
-    add_ligatures(base)
+    if ligatures:
+        add_ligatures(base)
     out = []
     for italic in (False, True):
         font = copy.deepcopy(base) if italic else base
@@ -462,17 +468,21 @@ def build(path, src, weight, dst):
         if italic:
             italicize(font)
         rename(font, style)
-        target = os.path.join(dst, f"DotMatrixPixel-{style.replace(' ', '')}.ttf")
+        target = os.path.join(dst, f"{FAMILY.replace(' ', '')}-{style.replace(' ', '')}.ttf")
         font.save(target)
         out.append(target)
     return out
 
 
 def main():
+    global FAMILY
     regular, bold, dst = sys.argv[1:4]
+    term = "--term" in sys.argv[4:]
+    if term:
+        FAMILY = "DotMatrix Term"
     os.makedirs(dst, exist_ok=True)
     src = terminus_source()
-    for path in build(regular, src, "Regular", dst) + build(bold, src, "Bold", dst):
+    for path in build(regular, src, "Regular", dst, not term) + build(bold, src, "Bold", dst, not term):
         print(path)
 
 
