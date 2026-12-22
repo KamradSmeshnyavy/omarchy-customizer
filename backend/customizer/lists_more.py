@@ -125,6 +125,7 @@ _PACK_DESC = {
     "fluent": "Fluent: soft marimba notes", "paper": "Paper: rustle of a sheet, pencil ticks and taps on the desk",
     "neumorph": "Neumorphism: muted soft thuds", "brutal": "Brutalism: hard clicks and low thumps",
     "retro": "Retro 9x: 8-bit square-wave chiptune motifs", "neon": "Neon: synth saw with a filter sweep",
+    "hex": "HEX: relay clicks, dial tones and a modem carrier",
 }
 
 
@@ -144,6 +145,7 @@ def sounds():
         d = sound_pack_desc(pack)
         out.append(f"{pack}\tpack:{pack}\t\t{_cur(pack == cur)}\t{d}{NL}{NL}{t('⏎ — use this pack · p — listen without switching')}\t{d}")
     out += tweaks.prefixed(tweaks.list_tweaks("SOUND_TWEAKS"), skip_key="soundPack")
+    out += tweaks.prefixed(tweaks.list_tweaks("HEX_TWEAKS"))
     out.append(f"{t('Test events')}\tsection:Test events\t\t0\t\theader")
     for ev in SOUND_EVENTS:
         out.append(f"▶ {ev}\ttest:{ev}\t\t0\t{t('⏎ or p — play «%s» with the current pack', ev)}")

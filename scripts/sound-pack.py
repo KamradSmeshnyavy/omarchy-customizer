@@ -9,6 +9,7 @@
 #   fluent   — мягкая маримба                             paper  — шорох листа, карандаш, постук
 #   neumorph — приглушённые мягкие «тук»                  brutal — жёсткие клики и низкие удары
 #   retro    — 8-битные квадраты, свои мотивы             neon   — синт-пила с проходом фильтра, хорус
+#   hex      — щелчки реле, тональный набор, модем
 import os
 import subprocess
 import sys
@@ -300,9 +301,37 @@ def neon(ev):
     }[ev]
 
 
+
+def hexa(ev):
+    """HEX: телетайп и модем — щелчки реле, короткие тоны набора, несущая."""
+    def relay(f=1700, d=0.035):
+        return (band(noise(d), f * 0.6, f * 2.2) * env(d, 0.0005, d * 0.2, 6) + 0.5 * sine(f / 9, d) * env(d, 0.0005, d * 0.5, 5)) * 0.9
+
+    def dial(a, b, d=0.055):                # два тона вместе, как кнопка телефона
+        return (sine(a, d) + sine(b, d)) * 0.35 * env(d, 0.002, d * 3, 2)
+
+    def carrier(f0, f1, d=0.16):            # модем: частота прыгает между двумя тонами
+        bits = np.repeat(RNG.integers(0, 2, int(d * 300) + 1), SR // 300)[:int(SR * d)]
+        return np.sin(2 * np.pi * np.cumsum(np.where(bits, f0, f1)) / SR) * 0.4 * env(d, 0.004, d * 2, 2)
+
+    return {
+        "open": seq(dial(941, 1336), (dial(852, 1477), 0.06), (relay(), 0.125)),
+        "close": seq(relay(1400), (dial(852, 1209), 0.03), (dial(697, 1209), 0.09)),
+        "switch": seq(relay(1900), (relay(1500), 0.045)),
+        "special": seq(dial(770, 1336), (carrier(1200, 2200, 0.1), 0.06)),
+        "fullscreen": seq(relay(1300), (carrier(1270, 1070, 0.18), 0.03)),
+        "lock": seq(relay(1200), (sine(420, 0.16, 180) * env(0.16, 0.002, 0.16, 3) * 0.6, 0.03), (relay(1000), 0.17)),
+        "power": seq(carrier(2100, 1300, 0.3), (sine(1100, 0.45, 60) * env(0.45, 0.004, 0.5, 3) * 0.6, 0.28)),
+        "menu": relay(2300, 0.028),
+        "notify": seq(dial(1209, 1477, 0.06), (dial(1336, 1633, 0.09), 0.085)),
+        "critical": seq(*[(square(f, 0.09, 0.4) * 0.35 * env(0.09, 0.001, 0.3, 2), i * 0.12) for i, f in enumerate((740, 520, 740, 520))]),
+        "volume": relay(2700, 0.018),
+    }[ev]
+
+
 PACKS = {"flat": flat, "glass": glass, "fluent": fluent, "paper": paper,
-         "neumorph": neumorph, "brutal": brutal, "retro": retro, "neon": neon}
-PEAK = {"brutal": 0.55, "neon": 0.5, "retro": 0.45}
+         "neumorph": neumorph, "brutal": brutal, "retro": retro, "neon": neon, "hex": hexa}
+PEAK = {"brutal": 0.55, "neon": 0.5, "retro": 0.45, "hex": 0.5}
 
 
 def write_ogg(x, path, tmp):

@@ -966,9 +966,10 @@
             "fantasy",
             "angelos",
             "mono",
-            "wired"
+            "wired",
+            "hex"
           ],
-          "label": "Super+M panel — auto (by the rice) · drawer (DOT-MATRIX settings drawer) · quick (Quick from glyph-rice: Wi-Fi / Bluetooth lists, tiles, recording) · surface (the Hub of surface-dots: toggles, sliders, Wi-Fi / Bluetooth / sound lists, player, calendar, notifications) · unit3 (the NieR radial control center of Unit-3: Wi-Fi / Bluetooth, sound, file sharing, notifications; WASD / arrows) · bruteon (sticker board) · yami (pixel terminal) · cozytile (shelf of tabs) · rumda (caramel capsule) · glassring (Vitreus glass ring) · instrument (DOT-MATRIX instrument panel)"
+          "label": "Super+M panel — auto (by the rice) · drawer (DOT-MATRIX settings drawer) · quick (Quick from glyph-rice: Wi-Fi / Bluetooth lists, tiles, recording) · surface (the Hub of surface-dots: toggles, sliders, Wi-Fi / Bluetooth / sound lists, player, calendar, notifications) · unit3 (the NieR radial control center of Unit-3: Wi-Fi / Bluetooth, sound, file sharing, notifications; WASD / arrows) · bruteon (sticker board) · yami (pixel terminal) · cozytile (shelf of tabs) · rumda (caramel capsule) · glassring (Vitreus glass ring) · instrument (DOT-MATRIX instrument panel) · hex (console of HEX: modules, options, typed commands)"
         },
         {
           "key": "deckDim",
@@ -1765,7 +1766,8 @@
             "brutal",
             "retro",
             "neon",
-            "angelos"
+            "angelos",
+            "hex"
           ],
           "label": "Sounds: pack"
         },
@@ -1783,6 +1785,40 @@
           "type": "bool",
           "default": false,
           "label": "Sounds: window & workspace events"
+        }
+      ]
+    },
+    {
+      "id": "HEX_TWEAKS",
+      "category": "sounds",
+      "valuePrefix": "tweak:",
+      "file": "~/.config/omarchy/hex.json",
+      "comment": "Райс HEX: звуки активности (omarchy-hex-sound) — hex.json; там же decode, wall, mask.",
+      "items": [
+        {
+          "section": "Activity (HEX)"
+        },
+        {
+          "key": "activity",
+          "type": "enum",
+          "values": [
+            "off",
+            "events",
+            "net",
+            "keys",
+            "all"
+          ],
+          "default": "off",
+          "label": "Activity sounds of HEX: off · events (windows, workspaces, commands) · net (clicks of the traffic) · keys (a click per key press) · all"
+        },
+        {
+          "key": "activityVolume",
+          "type": "num",
+          "min": 0,
+          "max": 100,
+          "step": 10,
+          "default": 30,
+          "label": "Activity sounds of HEX: volume"
         }
       ]
     },

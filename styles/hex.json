@@ -64,7 +64,7 @@
     "deckLayout": "auto",
     "deckCards": "auto",
     "deckTrigger": "dwell",
-    "settingsPanel": "crt",
+    "settingsPanel": "auto",
     "powerStyle": "auto",
     "clipboardPanel": "auto",
     "term": false,
@@ -96,7 +96,7 @@
     "notifyWidth": 380
   },
   "sounds": {
-    "soundPack": "flat",
+    "soundPack": "hex",
     "windowSounds": false
   },
   "glyph": {
