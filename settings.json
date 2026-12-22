@@ -1525,7 +1525,8 @@
             "angelos",
             "mono",
             "bruteon",
-            "wired"
+            "wired",
+            "hex"
           ],
           "label": "OSD: style (edge — slides out of the screen edge / frame · space — square HUD plate at the bottom, from the Space rice · vitreus — a drop out of the right frame edge with a pencil slider)"
         },
@@ -1699,7 +1700,8 @@
             "angelos",
             "mono",
             "bruteon",
-            "wired"
+            "wired",
+            "hex"
           ],
           "label": "Cards"
         },

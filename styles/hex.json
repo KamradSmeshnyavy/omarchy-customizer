@@ -75,7 +75,7 @@
     "overviewStyle": "auto"
   },
   "osd": {
-    "osdStyle": "crt",
+    "osdStyle": "hex",
     "osdFollowBar": true,
     "osdAttach": "floating",
     "osdBackground": "background",
@@ -91,9 +91,9 @@
     "notifyBackground": "background",
     "notifyAlpha": 0.86,
     "notifyRadius": 0,
-    "notifyCards": "crt",
+    "notifyCards": "hex",
     "notifyCorner": "top-right",
-    "notifyWidth": 380
+    "notifyWidth": 460
   },
   "sounds": {
     "soundPack": "hex",
