@@ -1,0 +1,10 @@
+{
+  "name": "HEX Netrunner",
+  "name_ru": "HEX Netrunner",
+  "note": "The HEX style on the hex-netrunner theme: yellow and cyan.",
+  "note_ru": "Стиль HEX на теме hex-netrunner: жёлтый и циан.",
+  "style": "hex",
+  "theme": "hex-netrunner",
+  "wallpaper": "~/.config/omarchy/themes/hex-netrunner/backgrounds/1-netmap.png",
+  "fonts": "hex-wire"
+}

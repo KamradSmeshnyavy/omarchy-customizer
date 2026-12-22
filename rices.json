@@ -469,6 +469,39 @@
         "Wired-Tokyo-Dracula",
         "Wired-Mono"
       ]
+    },
+    {
+      "id": "hex",
+      "name": "HEX",
+      "after": "own",
+      "note": "Own hacker rice: the operator's workstation. Thirteen profiles — Pastel, BlackArch, CRT, Amber, Mono, Matrix, Red Team, Blue Team, Netrunner and others — each with its own colours, multicolour code, font and wallpapers, plus your own colours. CRT and Amber add scanlines to the screen.",
+      "note_ru": "Свой хакерский райс — рабочее место оператора. Тринадцать профилей — Pastel, BlackArch, CRT, Amber, Mono, Matrix, Red Team, Blue Team, Netrunner и другие — у каждого свои цвета, многоцветный код, шрифт и обои, плюс свои цвета. CRT и Amber добавляют строки развёртки на экран.",
+      "variants": [
+        {
+          "preset": "Hex-BlackArch",
+          "name": "HEX",
+          "name_ru": "HEX"
+        }
+      ],
+      "dynamic": {
+        "wallhaven": "hacker terminal"
+      },
+      "profiles": [
+        "Hex-Pastel",
+        "Hex-BlackArch",
+        "Hex-BlackArch-Pastel",
+        "Hex-CRT",
+        "Hex-Amber",
+        "Hex-Mono",
+        "Hex-Matrix",
+        "Hex-Red-Team",
+        "Hex-Blue-Team",
+        "Hex-Netrunner",
+        "Hex-Synthwave",
+        "Hex-Ice",
+        "Hex-Paper",
+        "Hex-Custom"
+      ]
     }
   ]
 }

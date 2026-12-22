@@ -1,0 +1,20 @@
+{
+  "name": "HEX BlackArch Pastel",
+  "name_ru": "HEX BlackArch Pastel",
+  "note": "The HEX style on the hex-blackarch-pastel theme: BlackArch softened to pastel on graphite.",
+  "note_ru": "Стиль HEX на теме hex-blackarch-pastel: BlackArch в пастели на графите.",
+  "style": "hex",
+  "theme": "hex-blackarch-pastel",
+  "wallpaper": "~/.config/omarchy/themes/hex-blackarch-pastel/backgrounds/1-netmap.png",
+  "fonts": "hex",
+  "hyprGeometry": {
+    "gapsIn": 3,
+    "gapsOut": 6,
+    "borderSize": 1,
+    "rounding": 4,
+    "shadow": false,
+    "noGaps": false,
+    "borderActive": "default",
+    "borderInactive": "default"
+  }
+}

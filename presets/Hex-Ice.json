@@ -1,0 +1,10 @@
+{
+  "name": "HEX Ice",
+  "name_ru": "HEX Ice",
+  "note": "The HEX style on the hex-ice theme: cold cyan on near-black.",
+  "note_ru": "Стиль HEX на теме hex-ice: холодный голубой на почти чёрном.",
+  "style": "hex",
+  "theme": "hex-ice",
+  "wallpaper": "~/.config/omarchy/themes/hex-ice/backgrounds/1-netmap.png",
+  "fonts": "hex"
+}

@@ -1,0 +1,10 @@
+{
+  "name": "HEX Mono",
+  "name_ru": "HEX Mono",
+  "note": "The HEX style on the hex-mono theme: white on black, red only for alerts.",
+  "note_ru": "Стиль HEX на теме hex-mono: белое на чёрном, красный — только тревога.",
+  "style": "hex",
+  "theme": "hex-mono",
+  "wallpaper": "~/.config/omarchy/themes/hex-mono/backgrounds/1-netmap.png",
+  "fonts": "hex-wire"
+}

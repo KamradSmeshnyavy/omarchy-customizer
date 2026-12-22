@@ -1,0 +1,13 @@
+{
+  "name": "HEX — own colours",
+  "name_ru": "HEX — свои цвета",
+  "note": "The HEX style in your own colours: background, accent and alert (omarchy-hex-colors set … ).",
+  "note_ru": "Стиль HEX в ваших цветах: фон, акцент и тревога (omarchy-hex-colors set …).",
+  "style": "hex",
+  "theme": "hex-custom",
+  "build": [
+    "omarchy-hex-colors",
+    "apply"
+  ],
+  "fonts": "hex"
+}

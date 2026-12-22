@@ -1,0 +1,10 @@
+{
+  "name": "HEX Paper",
+  "name_ru": "HEX Paper",
+  "note": "The HEX style on the hex-paper theme: light: a hexdump printout.",
+  "note_ru": "Стиль HEX на теме hex-paper: светлый: распечатка hexdump.",
+  "style": "hex",
+  "theme": "hex-paper",
+  "wallpaper": "~/.config/omarchy/themes/hex-paper/backgrounds/2-hexdump.png",
+  "fonts": "hex"
+}

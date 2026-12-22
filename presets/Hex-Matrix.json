@@ -1,0 +1,10 @@
+{
+  "name": "HEX Matrix",
+  "name_ru": "HEX Matrix",
+  "note": "The HEX style on the hex-matrix theme: green code rain.",
+  "note_ru": "Стиль HEX на теме hex-matrix: зелёный дождь символов.",
+  "style": "hex",
+  "theme": "hex-matrix",
+  "wallpaper": "~/.config/omarchy/themes/hex-matrix/backgrounds/5-rain.png",
+  "fonts": "hex-wire"
+}

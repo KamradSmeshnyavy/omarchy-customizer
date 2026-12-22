@@ -1,0 +1,10 @@
+{
+  "name": "HEX Red Team",
+  "name_ru": "HEX Red Team",
+  "note": "The HEX style on the hex-redteam theme: attack: red and orange.",
+  "note_ru": "Стиль HEX на теме hex-redteam: атака: красный и оранжевый.",
+  "style": "hex",
+  "theme": "hex-redteam",
+  "wallpaper": "~/.config/omarchy/themes/hex-redteam/backgrounds/1-netmap.png",
+  "fonts": "hex"
+}

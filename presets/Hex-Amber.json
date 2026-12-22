@@ -1,0 +1,11 @@
+{
+  "name": "HEX Amber",
+  "name_ru": "HEX Amber",
+  "note": "The HEX style on the hex-amber theme: amber phosphor with scanlines on the screen.",
+  "note_ru": "Стиль HEX на теме hex-amber: янтарный люминофор и строки развёртки на экране.",
+  "style": "hex",
+  "theme": "hex-amber",
+  "wallpaper": "~/.config/omarchy/themes/hex-amber/backgrounds/1-netmap.png",
+  "fonts": "hex-crt",
+  "shader": "hex-crt"
+}

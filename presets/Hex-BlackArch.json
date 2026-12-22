@@ -1,0 +1,10 @@
+{
+  "name": "HEX BlackArch",
+  "name_ru": "HEX BlackArch",
+  "note": "The HEX style on the hex-blackarch theme: pure black with BlackArch blue.",
+  "note_ru": "Стиль HEX на теме hex-blackarch: чистый чёрный и синий BlackArch.",
+  "style": "hex",
+  "theme": "hex-blackarch",
+  "wallpaper": "~/.config/omarchy/themes/hex-blackarch/backgrounds/1-netmap.png",
+  "fonts": "hex"
+}

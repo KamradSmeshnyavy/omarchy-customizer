@@ -1,0 +1,20 @@
+{
+  "name": "HEX Pastel",
+  "name_ru": "HEX Pastel",
+  "note": "The HEX style on the hex-pastel theme: mint and lilac on ink.",
+  "note_ru": "Стиль HEX на теме hex-pastel: мята и сирень на чернилах.",
+  "style": "hex",
+  "theme": "hex-pastel",
+  "wallpaper": "~/.config/omarchy/themes/hex-pastel/backgrounds/1-netmap.png",
+  "fonts": "hex-pixel",
+  "hyprGeometry": {
+    "gapsIn": 3,
+    "gapsOut": 6,
+    "borderSize": 1,
+    "rounding": 8,
+    "shadow": false,
+    "noGaps": false,
+    "borderActive": "default",
+    "borderInactive": "default"
+  }
+}

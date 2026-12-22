@@ -1,0 +1,10 @@
+{
+  "name": "HEX Blue Team",
+  "name_ru": "HEX Blue Team",
+  "note": "The HEX style on the hex-blueteam theme: defence: blue and cyan.",
+  "note_ru": "Стиль HEX на теме hex-blueteam: защита: синий и голубой.",
+  "style": "hex",
+  "theme": "hex-blueteam",
+  "wallpaper": "~/.config/omarchy/themes/hex-blueteam/backgrounds/1-netmap.png",
+  "fonts": "hex"
+}

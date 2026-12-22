@@ -1,0 +1,20 @@
+{
+  "name": "HEX Synthwave",
+  "name_ru": "HEX Synthwave",
+  "note": "The HEX style on the hex-synthwave theme: pink and cyan on violet.",
+  "note_ru": "Стиль HEX на теме hex-synthwave: розовый и циан на фиолетовом.",
+  "style": "hex",
+  "theme": "hex-synthwave",
+  "wallpaper": "~/.config/omarchy/themes/hex-synthwave/backgrounds/1-netmap.png",
+  "fonts": "hex-pixel",
+  "hyprGeometry": {
+    "gapsIn": 3,
+    "gapsOut": 6,
+    "borderSize": 1,
+    "rounding": 4,
+    "shadow": false,
+    "noGaps": false,
+    "borderActive": "default",
+    "borderInactive": "default"
+  }
+}

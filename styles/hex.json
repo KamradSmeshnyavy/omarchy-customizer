@@ -1,0 +1,128 @@
+{
+  "name": "HEX",
+  "name_ru": "HEX",
+  "note": "Own hacker rice: the operator's workstation — square windows, thin one-colour borders, no shadows, sharp motion without springs, pixel and terminal fonts. The bar, lock screen, launcher, dashboard, Super+M, OSD and notifications are borrowed from Retro CRT until HEX gets its own.",
+  "note_ru": "Свой хакерский райс — рабочее место оператора: прямые углы, тонкие одноцветные рамки, без теней, резкие движения без пружин, пиксельные и терминальные шрифты. Бар, блокировка, лаунчер, дашборд, Super+M, OSD и уведомления пока взяты у Retro CRT — свои появятся позже.",
+  "anims": "hex",
+  "opacity": "hex",
+  "blur": "hex",
+  "shader": "off",
+  "hyprGeometry": {
+    "gapsIn": 3,
+    "gapsOut": 6,
+    "borderSize": 1,
+    "rounding": 0,
+    "shadow": false,
+    "noGaps": false,
+    "borderActive": "default",
+    "borderInactive": "default"
+  },
+  "barSkin": "crt",
+  "barLayout": "crt",
+  "barTransparent": false,
+  "lock": {
+    "design": "crt",
+    "wallpaperBlur": 0,
+    "wallpaperDim": 0.35
+  },
+  "launcher": {
+    "skin": "crt",
+    "backdrop": 0.6
+  },
+  "wallpaperFx": {
+    "type": "fade",
+    "duration": 200,
+    "easing": "Linear"
+  },
+  "imagePicker": {
+    "style": "crt",
+    "cardRadius": 0,
+    "selectedBorder": 1,
+    "dim": 0.5
+  },
+  "widgets": {
+    "widgetStyle": "style",
+    "clockStyle": "big",
+    "network": false,
+    "networkAnchor": "top-left",
+    "media": true,
+    "mediaAnchor": "bottom-left",
+    "dashStyle": "crt",
+    "dashFollowBar": false,
+    "dashAttach": "floating",
+    "dashBackground": "background",
+    "dashAlpha": 0.86,
+    "dashRadius": 0,
+    "dashBorder": true,
+    "dashAnimation": "fade",
+    "dashDuration": 300,
+    "home": false,
+    "deck": false,
+    "homeLayout": "auto",
+    "homeCards": "auto",
+    "homeHideWidgets": true,
+    "deckLayout": "auto",
+    "deckCards": "auto",
+    "deckTrigger": "dwell",
+    "settingsPanel": "crt",
+    "powerStyle": "auto",
+    "clipboardPanel": "auto",
+    "term": false,
+    "termAnchor": "top-left",
+    "sysinfoStyle": "rings",
+    "mediaStyle": "default",
+    "weather": false,
+    "overviewStyle": "auto"
+  },
+  "osd": {
+    "osdStyle": "crt",
+    "osdFollowBar": true,
+    "osdAttach": "floating",
+    "osdBackground": "background",
+    "osdAlpha": 0.86,
+    "osdRadius": 0,
+    "osdSide": "right",
+    "osdAlign": "center"
+  },
+  "notifications": {
+    "notifyStyle": "stock",
+    "notifyFollowBar": true,
+    "notifyAttach": "floating",
+    "notifyBackground": "background",
+    "notifyAlpha": 0.86,
+    "notifyRadius": 0,
+    "notifyCards": "crt",
+    "notifyCorner": "top-right",
+    "notifyWidth": 380
+  },
+  "sounds": {
+    "soundPack": "flat",
+    "windowSounds": false
+  },
+  "glyph": {
+    "glyphEnabled": false,
+    "glyphColor": "foreground",
+    "glyphCriticalColor": "urgent",
+    "glyphDuration": 1100,
+    "glyphThickness": 2.5,
+    "glyphInsetMode": "auto"
+  },
+  "fonts": "hex",
+  "look": {
+    "texture": "",
+    "elevation": 0,
+    "motion": 0.7,
+    "material": "solid",
+    "cornerScale": 0,
+    "typeface": "shell"
+  },
+  "wallpaperLook": {
+    "look": "color",
+    "pitch": 10,
+    "bright": 100
+  },
+  "theme": {
+    "dark": "hex-blackarch",
+    "light": "hex-paper"
+  }
+}

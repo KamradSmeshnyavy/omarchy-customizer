@@ -1,0 +1,11 @@
+{
+  "name": "HEX CRT",
+  "name_ru": "HEX CRT",
+  "note": "The HEX style on the hex-crt theme: green phosphor with scanlines on the screen.",
+  "note_ru": "Стиль HEX на теме hex-crt: зелёный люминофор и строки развёртки на экране.",
+  "style": "hex",
+  "theme": "hex-crt",
+  "wallpaper": "~/.config/omarchy/themes/hex-crt/backgrounds/1-netmap.png",
+  "fonts": "hex-crt",
+  "shader": "hex-crt"
+}

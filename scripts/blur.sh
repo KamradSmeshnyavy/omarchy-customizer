@@ -37,6 +37,7 @@ PRESETS=(
     "modern-zen 20 8 0.20 0.045"
     "mono     5  3 0.00 0.030"
     "wired    3  1 0.16 0.000"
+    "hex      4  2 0.00 0.000"
 )
 DEFAULT=medium
 
