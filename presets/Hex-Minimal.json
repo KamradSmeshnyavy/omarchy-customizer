@@ -13,7 +13,7 @@
     "gapsIn": 5,
     "gapsOut": 10,
     "borderSize": 1,
-    "rounding": 6,
+    "rounding": 0,
     "shadow": false,
     "noGaps": false,
     "borderActive": "default",
