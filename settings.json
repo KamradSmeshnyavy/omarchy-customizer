@@ -817,6 +817,27 @@
           "step": 50,
           "default": 250,
           "label": "Live wallpaper: fade of stills (battery poster), ms"
+        },
+        {
+          "key": "oweSound",
+          "type": "bool",
+          "default": false,
+          "label": "Live wallpaper: sound of the video"
+        },
+        {
+          "key": "oweVolume",
+          "type": "num",
+          "min": 0,
+          "max": 100,
+          "step": 5,
+          "default": 40,
+          "label": "Live wallpaper: sound volume, %"
+        },
+        {
+          "key": "oweSoundQuiet",
+          "type": "bool",
+          "default": true,
+          "label": "Live wallpaper: go silent while something else plays"
         }
       ]
     },

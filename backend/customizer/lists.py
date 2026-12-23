@@ -28,6 +28,37 @@ _FX_EFFECTS = [
     ("random", "A random effect every time"), ("none", "No animation"),
 ]
 
+# Переходы caelestia-dots/shell (GPL-3.0): shaders/caelestia плагина обоев, эффект cae-<имя>
+_FX_CAELESTIA = [
+    ("cae-random", "A random one of these every time"),
+    ("cae-chromatic-bloom", "Colours split and flare in the middle of the change"),
+    ("cae-colour-distance", "The most similar colours change first"),
+    ("cae-crosshatch", "Hatching from the centre"),
+    ("cae-crosswarp", "The picture stretches sideways into the new one"),
+    ("cae-directional", "The new one pushes the old one up"),
+    ("cae-directional-wipe", "A soft diagonal wipe"),
+    ("cae-fade-colour", "Through black"),
+    ("cae-glitch", "Digital noise"),
+    ("cae-glitch-displace", "Blocks slide apart with torn colours"),
+    ("cae-heat-melt", "The old one melts in the heat"),
+    ("cae-ink-splash", "An ink splash spreads over the picture"),
+    ("cae-inkwell-drop", "A drop of ink in the centre"),
+    ("cae-iris", "A lens opening from the centre"),
+    ("cae-morph", "The colours of one push the pixels of the other"),
+    ("cae-parametric-glitch", "Waves of glitches"),
+    ("cae-perlin", "Clouds of noise"),
+    ("cae-pixelate", "Large pixels and back"),
+    ("cae-pixelfade-wave", "A wave of pixels"),
+    ("cae-plasma-flow", "Flowing plasma"),
+    ("cae-polka-dots-curtain", "A curtain of dots"),
+    ("cae-puzzle-right", "Puzzle pieces from left to right"),
+    ("cae-random-squares", "Random squares"),
+    ("cae-smoke", "Smoke"),
+    ("cae-soft-warp-fade", "A soft warp and fade"),
+    ("cae-voronoi-shatter", "Shatters into pieces"),
+    ("cae-zoom-blur-pull", "A pull into the depth with blur"),
+]
+
 # Карты outline режет scripts/wallpaper-fx-outline плагина обоев (venv с BiRefNet, ставится по запросу).
 FX_OUTLINE_VENV = paths.HOME / ".local/share/wallpaper-fx/venv/bin/python"
 FX_OUTLINE_CACHE = paths.CACHE / "wallpaper-fx"
@@ -68,6 +99,9 @@ def _wallpaper_fx():
     out.append(hdr("Transitions", "transitions"))
     cur = jsonio.read_object(FX_CFG).get("type") or "slant"
     for e, desc in _FX_EFFECTS:
+        out.append(f"{e}\t{e}\t\t{1 if e == cur else 0}\t{t(desc)}\\n\\n{t('⏎ — select · p — play it on the desktop')}")
+    out.append(hdr("Transitions of Caelestia", "transitions-caelestia"))
+    for e, desc in _FX_CAELESTIA:
         out.append(f"{e}\t{e}\t\t{1 if e == cur else 0}\t{t(desc)}\\n\\n{t('⏎ — select · p — play it on the desktop')}")
     # Разовые действия — отдельным разделом и с ⚡ (как ⚡ Cache thumbnails), чтобы не путались с переходами.
     out.append(hdr("Actions", "actions"))

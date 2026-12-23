@@ -548,7 +548,10 @@
         "Caelestia-Zen-Light",
         "Caelestia-Slate",
         "Caelestia-Slate-Light"
-      ]
+      ],
+      "dynamic": {
+        "wallhaven": "minimalist anime landscape"
+      }
     }
   ]
 }
