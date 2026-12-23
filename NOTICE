@@ -81,3 +81,6 @@ This project includes or is based on:
       (fonts/angelos/OFL-Pixeloid.txt).
     CozetteVector — Ines (github.com/slavfox/Cozette), MIT (fonts/angelos/LICENSE-Cozette.txt).
 - sounds/angelos — angelOS's «pc2k» pack by MixaDoDs (MIT; recordings CC0, listed in sounds/angelos/SOURCES.md).
+
+- animations/caelestia.lua — window animations of caelestia-dots (https://github.com/caelestia-dots/caelestia,
+  hypr/hyprland/animations.lua), GPL-3.0.

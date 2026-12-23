@@ -412,6 +412,188 @@
       ]
     },
     {
+      "id": "CAELESTIA_TWEAKS",
+      "category": "bar-tweaks",
+      "valuePrefix": "",
+      "file": "~/.config/omarchy/caelestia/settings.json",
+      "comment": "Райс Caelestia: его settings.json (вложенные ключи — через точку). Список виден, только когда выбран этот райс.",
+      "items": [
+        {
+          "section": "Caelestia: frame and bar"
+        },
+        {
+          "key": "bar.position",
+          "type": "enum",
+          "values": [
+            "left",
+            "top",
+            "right",
+            "bottom"
+          ],
+          "label": "Caelestia: bar edge"
+        },
+        {
+          "key": "bar.persistent",
+          "type": "bool",
+          "default": true,
+          "label": "Caelestia: bar always visible (off — slides out on hover)"
+        },
+        {
+          "key": "border.thickness",
+          "type": "num",
+          "min": 0,
+          "max": 40,
+          "step": 1,
+          "default": 10,
+          "label": "Caelestia: frame thickness"
+        },
+        {
+          "key": "border.rounding",
+          "type": "num",
+          "min": 0,
+          "max": 60,
+          "step": 1,
+          "default": 25,
+          "label": "Caelestia: frame rounding"
+        },
+        {
+          "key": "border.smoothing",
+          "type": "num",
+          "min": 0,
+          "max": 60,
+          "step": 2,
+          "default": 20,
+          "label": "Caelestia: how far drawers melt into the frame"
+        },
+        {
+          "key": "appearance.transparency.enabled",
+          "type": "bool",
+          "default": false,
+          "label": "Caelestia: translucent panels"
+        },
+        {
+          "key": "glass.enabled",
+          "type": "bool",
+          "default": false,
+          "label": "Caelestia: glass frame and panels"
+        },
+        {
+          "key": "liquid.enabled",
+          "type": "bool",
+          "default": false,
+          "label": "Caelestia: liquid motion (springs and drops)"
+        },
+        {
+          "key": "appearance.animScale",
+          "type": "num",
+          "min": 0.2,
+          "max": 3,
+          "step": 0.1,
+          "default": 1,
+          "label": "Caelestia: animation length"
+        },
+        {
+          "section": "Caelestia: bar modules"
+        },
+        {
+          "key": "bar.workspaces.display",
+          "type": "enum",
+          "values": [
+            "shapes",
+            "numbers"
+          ],
+          "label": "Caelestia: workspaces"
+        },
+        {
+          "key": "bar.workspaces.shown",
+          "type": "num",
+          "min": 1,
+          "max": 10,
+          "step": 1,
+          "default": 5,
+          "label": "Caelestia: number of workspaces shown"
+        },
+        {
+          "key": "bar.workspaces.showWindows",
+          "type": "bool",
+          "default": true,
+          "label": "Caelestia: window icons on workspaces"
+        },
+        {
+          "key": "bar.activeWindow.enabled",
+          "type": "bool",
+          "default": true,
+          "label": "Caelestia: active window title"
+        },
+        {
+          "key": "bar.apps.enabled",
+          "type": "bool",
+          "default": false,
+          "label": "Caelestia: running apps (taskbar)"
+        },
+        {
+          "key": "bar.tray.enabled",
+          "type": "bool",
+          "default": true,
+          "label": "Caelestia: tray"
+        },
+        {
+          "key": "bar.clock.enabled",
+          "type": "bool",
+          "default": true,
+          "label": "Caelestia: clock"
+        },
+        {
+          "key": "bar.clock.showDate",
+          "type": "bool",
+          "default": false,
+          "label": "Caelestia: date under the clock"
+        },
+        {
+          "key": "bar.status.audio",
+          "type": "bool",
+          "default": false,
+          "label": "Caelestia: volume icon"
+        },
+        {
+          "key": "bar.status.battery",
+          "type": "bool",
+          "default": true,
+          "label": "Caelestia: battery icon"
+        },
+        {
+          "key": "bar.logo",
+          "type": "bool",
+          "default": true,
+          "label": "Caelestia: logo button"
+        },
+        {
+          "key": "bar.power",
+          "type": "bool",
+          "default": true,
+          "label": "Caelestia: power button"
+        },
+        {
+          "section": "Caelestia: desktop"
+        },
+        {
+          "key": "background.desktopClock.enabled",
+          "type": "bool",
+          "default": false,
+          "label": "Caelestia: clock on the desktop"
+        },
+        {
+          "key": "background.visualiser.enabled",
+          "type": "bool",
+          "default": false,
+          "label": "Caelestia: music visualiser on the desktop"
+        },
+        {
+          "section": "Omarchy bar (other rices)"
+        }
+      ]
+    },
+    {
       "id": "LOCK_TWEAKS",
       "category": "lock-tweaks",
       "valuePrefix": "",

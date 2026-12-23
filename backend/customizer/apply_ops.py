@@ -26,6 +26,7 @@ WIDGET_CFG = P / "widgets.json"
 OSD_CFG = P / "osd.json"
 NOTIFY_CFG = P / "notify-style.json"
 DOTIFY_CFG = P / "dotify.json"
+CAELESTIA_CFG = P / "caelestia/settings.json"   # настройки оболочки райса Caelestia
 ANIM_USER_DIR = P / "customizer/animations"
 ANIM_DIR = paths.PLUGIN / "animations"
 ANIM_BACKUP = paths.RUN / "active_animations.lua"
@@ -210,6 +211,8 @@ def snapshot(out, title="", note=""):
         "widgets": read_or_empty(WIDGET_CFG), "osd": read_or_empty(OSD_CFG), "notifications": read_or_empty(NOTIFY_CFG),
         "sounds": read_or_empty(state.SOUND_CFG), "glyph": read_or_empty(state.GLYPH_CFG), "look": read_or_empty(LOOK_CFG),
     })
+    if fsutil.nonempty(CAELESTIA_CFG):
+        doc["caelestia"] = read_or_empty(CAELESTIA_CFG)
     write(out, doc)
 
 
@@ -219,7 +222,8 @@ FORM_TARGETS = [("lock", "Lock", state.LOCK_CFG), ("launcher", "Launcher", state
                 ("wallpaperFx", "WallpaperFx", state.FX_CFG), ("imagePicker", "WallpaperFx", state.PICKER_CFG),
                 ("wallpaperLook", "WallpaperFx", state.WALL_LOOK_CFG),
                 ("widgets", "Widgets", WIDGET_CFG), ("osd", "Osd", OSD_CFG), ("notifications", "Notifications", NOTIFY_CFG),
-                ("sounds", "Sounds", state.SOUND_CFG), ("glyph", "Glyph", state.GLYPH_CFG)]
+                ("sounds", "Sounds", state.SOUND_CFG), ("glyph", "Glyph", state.GLYPH_CFG),
+                ("caelestia", "Bar", CAELESTIA_CFG)]
 
 
 def apply_form_sections(path, cfg, prefix, is_backup, mode, keep_look=False):

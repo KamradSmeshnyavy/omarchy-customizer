@@ -1,0 +1,10 @@
+{
+  "name": "Caelestia Light",
+  "name_ru": "Caelestia Light",
+  "note": "The Caelestia style as in the original: frame and bar on the left, the caelestia-light theme and its default wallpaper.",
+  "note_ru": "Стиль Caelestia как в оригинале: рамка и бар слева, тема caelestia-light и её стандартные обои.",
+  "style": "caelestia",
+  "theme": "caelestia-light",
+  "wallpaper": "~/.config/omarchy/themes/caelestia-light/backgrounds/0-original.jpg",
+  "fonts": "caelestia"
+}

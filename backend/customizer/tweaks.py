@@ -12,7 +12,17 @@ from .i18n import t
 
 def file_values(path) -> dict:
     """Значения файла настроек строками (null — как будто ключа нет)."""
-    return {k: jsonio.tostring(v) for k, v in jsonio.read_object(path).items() if v is not None}
+    out = {}
+
+    def walk(d, prefix):
+        for k, v in d.items():
+            if v is None:
+                continue
+            out[prefix + k] = jsonio.tostring(v)
+            if isinstance(v, dict):
+                walk(v, prefix + k + ".")   # вложенные — ключом с точкой (border.thickness у Caelestia)
+    walk(jsonio.read_object(path), "")
+    return out
 
 
 def default_label(key: str, value: str) -> str:

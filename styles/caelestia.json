@@ -1,0 +1,168 @@
+{
+  "name": "Caelestia",
+  "name_ru": "Caelestia",
+  "note": "After caelestia-dots (GPL-3.0; the shell is the omacale port of it): a 10 px frame around the screen with the bar on the left, and drawers that flow out of its edges — dashboard, launcher, session, sidebar, utilities — in Material 3 colours, Google Sans Flex and Rubik.",
+  "note_ru": "По caelestia-dots (GPL-3.0; оболочка — её порт omacale): рамка 10 px вокруг экрана с баром слева, из краёв которой вытекают панели — дашборд, лаунчер, питание, боковая и утилиты, — цвета Material 3, шрифты Google Sans Flex и Rubik.",
+  "anims": "caelestia",
+  "opacity": "soft",
+  "blur": "medium",
+  "shader": "off",
+  "hyprGeometry": {
+    "gapsIn": 5,
+    "gapsOut": 10,
+    "borderSize": 1,
+    "rounding": 15,
+    "shadow": true,
+    "noGaps": false,
+    "borderActive": "default",
+    "borderInactive": "default",
+    "roundingMode": "all"
+  },
+  "barSkin": "caelestia",
+  "barLayout": "caelestia",
+  "barTransparent": false,
+  "lock": {
+    "design": "style-fluent",
+    "wallpaperBlur": 0,
+    "wallpaperDim": 0.35
+  },
+  "launcher": {
+    "skin": "drawer-fluent",
+    "backdrop": 0.75
+  },
+  "wallpaperFx": {
+    "type": "fade",
+    "duration": 400,
+    "easing": "OutCubic"
+  },
+  "imagePicker": {
+    "style": "cards",
+    "cardRadius": 17,
+    "selectedBorder": 1,
+    "dim": 0.5
+  },
+  "widgets": {
+    "widgetStyle": "style",
+    "clockStyle": "big",
+    "network": false,
+    "networkAnchor": "top-left",
+    "media": false,
+    "mediaAnchor": "bottom-left",
+    "dashStyle": "default",
+    "dashFollowBar": true,
+    "dashAttach": "auto",
+    "dashBackground": "background",
+    "dashAlpha": 1,
+    "dashRadius": 25,
+    "dashBorder": false,
+    "dashAnimation": "slide",
+    "dashDuration": 325,
+    "home": false,
+    "deck": false,
+    "homeLayout": "auto",
+    "homeCards": "auto",
+    "homeHideWidgets": true,
+    "deckLayout": "auto",
+    "deckCards": "auto",
+    "deckTrigger": "dwell",
+    "settingsPanel": "auto",
+    "powerStyle": "auto",
+    "clipboardPanel": "auto",
+    "term": false,
+    "termAnchor": "top-left",
+    "sysinfoStyle": "rings",
+    "mediaStyle": "default",
+    "weather": false,
+    "overviewStyle": "auto"
+  },
+  "osd": {
+    "osdStyle": "edge",
+    "osdFollowBar": true,
+    "osdAttach": "auto",
+    "osdBackground": "background",
+    "osdAlpha": 1,
+    "osdRadius": 25,
+    "osdSide": "right",
+    "osdAlign": "center"
+  },
+  "notifications": {
+    "notifyStyle": "drawer",
+    "notifyFollowBar": true,
+    "notifyAttach": "auto",
+    "notifyBackground": "background",
+    "notifyAlpha": 1,
+    "notifyRadius": 25,
+    "notifyCards": "bordered",
+    "notifyCorner": "top-right",
+    "notifyWidth": 430
+  },
+  "sounds": {
+    "soundPack": "fluent",
+    "windowSounds": true
+  },
+  "glyph": {
+    "glyphEnabled": false,
+    "glyphColor": "foreground",
+    "glyphCriticalColor": "urgent",
+    "glyphDuration": 1100,
+    "glyphThickness": 2.5,
+    "glyphInsetMode": "auto"
+  },
+  "fonts": "caelestia",
+  "look": {
+    "texture": "",
+    "elevation": 1,
+    "motion": 1,
+    "material": "auto",
+    "cornerScale": 1.4,
+    "typeface": "shell"
+  },
+  "wallpaperLook": {
+    "look": "color",
+    "pitch": 10,
+    "bright": 100
+  },
+  "theme": {
+    "dark": "caelestia-dark",
+    "light": "caelestia-light"
+  },
+  "caelestia": {
+    "border": {
+      "thickness": 10,
+      "rounding": 25,
+      "smoothing": 20
+    },
+    "bar": {
+      "position": "left",
+      "persistent": true,
+      "showOnHover": true
+    },
+    "appearance": {
+      "transparency": {
+        "enabled": false
+      },
+      "scale": {
+        "rounding": 1.0
+      },
+      "animScale": 1.0,
+      "deformScale": 1.0
+    },
+    "glass": {
+      "enabled": false
+    },
+    "liquid": {
+      "enabled": false
+    },
+    "morph": {
+      "enabled": false
+    },
+    "background": {
+      "desktopClock": {
+        "enabled": false
+      },
+      "visualiser": {
+        "enabled": false
+      }
+    }
+  }
+}

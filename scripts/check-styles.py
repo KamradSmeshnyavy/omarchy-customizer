@@ -8,7 +8,8 @@ import json
 import os
 import sys
 
-META = {"name", "name_ru", "note", "note_ru"}
+# caelestia — настройки оболочки этого райса (caelestia/settings.json): другим стилям они не нужны.
+META = {"name", "name_ru", "note", "note_ru", "caelestia"}
 # Взаимозаменяемые пары: скин / раскладка бара по имени или целиком.
 ALT = {"barSkin": "barSkinData", "barSkinData": "barSkin", "barLayout": "barLayoutData", "barLayoutData": "barLayout"}
 

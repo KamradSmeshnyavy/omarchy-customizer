@@ -503,6 +503,24 @@
         "Hex-Paper",
         "Hex-Custom"
       ]
+    },
+    {
+      "id": "caelestia",
+      "name": "Caelestia",
+      "after": "caelestia-dots/shell (GPL-3.0), AyushKr2003/omacale (GPL-3.0)",
+      "note": "A frame around the screen that everything flows out of: bar on the left, dashboard from the top, launcher from the bottom, session and sidebar from the right. Material 3 colours of Caelestia itself (29 schemes, light and dark) or from any theme's accent.",
+      "note_ru": "Рамка вокруг экрана, из которой вытекает всё остальное: бар слева, дашборд сверху, лаунчер снизу, питание и боковая панель справа. Цвета Material 3 самой Caelestia (29 схем, светлые и тёмные) или от акцента любой темы.",
+      "variants": [
+        {
+          "preset": "Caelestia",
+          "name": "Classic",
+          "name_ru": "Классика"
+        }
+      ],
+      "profiles": [
+        "Caelestia",
+        "Caelestia-Light"
+      ]
     }
   ]
 }

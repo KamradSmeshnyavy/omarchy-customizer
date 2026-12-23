@@ -92,8 +92,12 @@ def _glyph():
     return [f"{a}\t{b}\t\t0\t{c}" for a, b, c in rows] + tweaks.prefixed(tweaks.list_tweaks("GLYPH_TWEAKS"))
 
 
+def _rice():
+    return _m.state.current_rice()
+
+
 LISTS = {
-    "bar-tweaks": lambda: tweaks.list_tweaks("TWEAKS"),
+    "bar-tweaks": lambda: (tweaks.list_tweaks("CAELESTIA_TWEAKS") if _rice() == "caelestia" else []) + tweaks.list_tweaks("TWEAKS"),
     "lock-tweaks": lambda: tweaks.list_tweaks("LOCK_TWEAKS"),
     "widgets": lambda: tweaks.list_tweaks("WIDGET_TWEAKS") + tweaks.list_tweaks("DOTMATRIX_TWEAKS"),
     "dashboard": lambda: tweaks.list_tweaks("DASH_TWEAKS"),

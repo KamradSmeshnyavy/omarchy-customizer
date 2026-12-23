@@ -46,7 +46,21 @@ def edit(path, fn) -> bool:
     return True
 
 
+def _nested(d, key, fn):
+    """Правка вложенного ключа («border.thickness»): копии словарей по пути, последний отдаётся в fn."""
+    head, _, rest = key.partition(".")
+    d = dict(d) if isinstance(d, dict) else {}
+    if rest:
+        d[head] = _nested(d.get(head), rest, fn)
+    else:
+        fn(d, head)
+    return d
+
+
 def set_key(path, key, value):
+    if "." in key:
+        return edit(path, lambda d: _nested(d, key, lambda o, k: o.__setitem__(k, value)))
+
     def fn(d):
         d = dict(d) if isinstance(d, dict) else d
         d[key] = value
@@ -55,6 +69,9 @@ def set_key(path, key, value):
 
 
 def del_key(path, key):
+    if "." in key:
+        return edit(path, lambda d: _nested(d, key, lambda o, k: o.pop(k, None)))
+
     def fn(d):
         if isinstance(d, dict):
             d = {k: v for k, v in d.items() if k != key}
@@ -79,7 +96,9 @@ def value_of(path, key, default) -> str:
     d = jsonio.read(path) if fsutil.nonempty(path) else {}
     if not isinstance(d, dict):
         return default
-    v = d.get(key)
+    v = d
+    for part in key.split("."):
+        v = v.get(part) if isinstance(v, dict) else None
     return default if v is None else jsonio.tostring(v)
 
 
