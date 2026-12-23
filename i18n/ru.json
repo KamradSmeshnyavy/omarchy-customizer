@@ -966,6 +966,7 @@
   "Add images or live wallpapers to the rice: locally (%s, not in git) or into the repo (omarchy-rices/<rice>/wallpapers).": "Добавить в райс картинки или живые обои: локально (%s, не в git) или в репо (omarchy-rices/<райс>/wallpapers).",
   "omarchy-rices/%s/wallpapers — mind the licence of the pictures: the repo is public": "omarchy-rices/%s/wallpapers — следи за лицензией картинок: репо публичный",
   "HEX terminal: ls -la of the wallpapers or themes, and a preview that turns from a two-colour dither into the real picture": "Терминал HEX: ls -la обоев или тем и превью, которое из двухцветного растра становится настоящей картинкой",
+  "Caelestia: the carousel of its launcher with a live preview on the desktop and search; rounded cards in other rices": "Caelestia: карусель его лаунчера с живым просмотром на рабочем столе и поиском; в других райсах — скруглённые карточки",
   "Retro CRT SCREENS: a double frame over the whole screen, square thumbnails in tube-coloured frames, Terminess captions and hints": "Экран SCREENS Retro CRT: двойная рамка во весь экран, прямые миниатюры в рамках цвета трубки, подписи и подсказки Terminess",
   "Terminal on the wallpaper (a real bash in a transparent kitty panel; click it and type)": "Терминал на обоях (настоящий bash в прозрачной панели kitty; щёлкни и пиши)",
   "Terminal: position": "Терминал: положение",

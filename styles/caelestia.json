@@ -36,7 +36,7 @@
     "easing": "OutCubic"
   },
   "imagePicker": {
-    "style": "cards",
+    "style": "caelestia",
     "cardRadius": 17,
     "selectedBorder": 1,
     "dim": 0.5

@@ -840,6 +840,7 @@ def theme_switcher():
                      ("space", "Space HUD: square cards over a dark veil, accent corner brackets around the selected one, uppercase service lines in the corners"),
                      ("crt", "Retro CRT SCREENS: a double frame over the whole screen, square thumbnails in tube-coloured frames, Terminess captions and hints"),
                      ("hex", "HEX terminal: ls -la of the wallpapers or themes, and a preview that turns from a two-colour dither into the real picture"),
+                     ("caelestia", "Caelestia: the carousel of its launcher with a live preview on the desktop and search; rounded cards in other rices"),
                      ("glyph", "glyph-rice's wallpaper switcher: the whole screen is the preview, assembling from dots in a wave; a strip of dotted circles below. Tab — dots / grey / colour, ↑↓ — dot size, Shift ↑↓ — light; the desktop wallpaper is drawn the same way")):
         out.append(f"{st}\tstyle:{st}\t\t{_cur(st == cur)}\t{t(desc)}{NL}{NL}{t('⏎ — select · p — open the theme switcher')}")
     return out
