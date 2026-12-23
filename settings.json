@@ -439,6 +439,15 @@
           "label": "Caelestia: bar always visible (off — slides out on hover)"
         },
         {
+          "key": "appearance.scale.ui",
+          "type": "num",
+          "min": 0.6,
+          "max": 1.4,
+          "step": 0.05,
+          "default": 0.85,
+          "label": "Caelestia: size of the bar and panels"
+        },
+        {
           "key": "border.thickness",
           "type": "num",
           "min": 0,

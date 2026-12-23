@@ -142,6 +142,8 @@
         "enabled": false
       },
       "scale": {
+        "source": "custom",
+        "ui": 0.85,
         "rounding": 1.0
       },
       "animScale": 1.0,
