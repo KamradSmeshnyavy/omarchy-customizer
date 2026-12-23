@@ -1,0 +1,55 @@
+{
+  "name": "Caelestia Slate Light",
+  "name_ru": "Caelestia Slate Light",
+  "note": "Straight corners, a dense bar at the top with numbered workspaces, open apps and the date, narrow gaps and short animations.",
+  "note_ru": "Прямые углы, плотный бар сверху с номерами столов, открытыми приложениями и датой, узкие отступы и короткие анимации.",
+  "style": "caelestia",
+  "theme": "caelestia-light",
+  "wallpaper": "~/.config/omarchy/themes/caelestia-light/backgrounds/0-original.jpg",
+  "fonts": "caelestia",
+  "hyprGeometry": {
+    "gapsIn": 2,
+    "gapsOut": 4,
+    "borderSize": 2,
+    "rounding": 0,
+    "shadow": false,
+    "noGaps": false,
+    "borderActive": "default",
+    "borderInactive": "default",
+    "roundingMode": "off"
+  },
+  "caelestia": {
+    "look": {
+      "variant": "slate"
+    },
+    "border": {
+      "thickness": 2,
+      "rounding": 0,
+      "smoothing": 2
+    },
+    "bar": {
+      "position": "top",
+      "size": 32,
+      "apps": {
+        "enabled": true
+      },
+      "clock": {
+        "showDate": true,
+        "showIcon": false
+      },
+      "workspaces": {
+        "display": "numbers",
+        "activeTrail": false
+      }
+    },
+    "appearance": {
+      "animScale": 0.45,
+      "deformScale": 0,
+      "scale": {
+        "rounding": 0,
+        "padding": 0.75,
+        "spacing": 0.75
+      }
+    }
+  }
+}

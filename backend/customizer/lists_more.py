@@ -77,7 +77,7 @@ def rices():
             _name, note = state.meta(f)
             s = state.preset_summary(f)
             # одна запись на райс: она отмечена, если на столе любой его профиль
-            on = v['preset'] == cur or (len(r["variants"]) == 1 and any(x["preset"] == cur for x in r["looks"]))
+            on = cur in (v['preset'], v['preset'] + "-Light") or (len(r["variants"]) == 1 and any(x["preset"] == cur for x in r["looks"]))
             out.append(f"{r['name']} · {v['name']}\t{f}\t{f}\t{_cur(on)}\t{r['note']}{NL}{NL}{note}{NL}{NL}{after}{NL}{NL}{s}\t{s}")
         if r["id"] in dyn:
             out += rice_dynamic.rows(r, dyn[r["id"]])

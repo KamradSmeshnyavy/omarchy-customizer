@@ -515,11 +515,39 @@
           "preset": "Caelestia",
           "name": "Classic",
           "name_ru": "Классика"
+        },
+        {
+          "preset": "Caelestia-Glass",
+          "name": "Glass",
+          "name_ru": "Glass"
+        },
+        {
+          "preset": "Caelestia-Notch",
+          "name": "Notch",
+          "name_ru": "Notch"
+        },
+        {
+          "preset": "Caelestia-Zen",
+          "name": "Zen",
+          "name_ru": "Zen"
+        },
+        {
+          "preset": "Caelestia-Slate",
+          "name": "Slate",
+          "name_ru": "Slate"
         }
       ],
       "profiles": [
         "Caelestia",
-        "Caelestia-Light"
+        "Caelestia-Light",
+        "Caelestia-Glass",
+        "Caelestia-Glass-Light",
+        "Caelestia-Notch",
+        "Caelestia-Notch-Light",
+        "Caelestia-Zen",
+        "Caelestia-Zen-Light",
+        "Caelestia-Slate",
+        "Caelestia-Slate-Light"
       ]
     }
   ]

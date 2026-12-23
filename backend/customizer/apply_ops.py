@@ -236,7 +236,9 @@ def apply_form_sections(path, cfg, prefix, is_backup, mode, keep_look=False):
     for key, flag, target in FORM_TARGETS:
         if not on(flag) or d.get(key) is None:
             continue
-        write(target, deep_merge(read_or_empty(target), d[key]) if mode == "merge" else d[key])
+        # настройки оболочки Caelestia пресет только дополняет: в том же файле — город погоды, избранное и раскладка бара
+        merge = mode == "merge" or (key == "caelestia" and not is_backup)
+        write(target, deep_merge(read_or_empty(target), d[key]) if merge else d[key])
 
     if on("Bar"):
         if isinstance(d.get("barSkinData"), dict):
@@ -476,6 +478,26 @@ def _apply_preset(path, theme=None, wallpaper=None):
         write(LOOK_CFG, look)
     state.ACTIVE_STYLE.write_text(style_ref + "\n" if style_ref else "")
     notify("-t", "3000", "Presets", t("Applied preset: %s", label))
+
+
+def apply_variant(stem):
+    """Вариант райса без смены темы, обоев и шрифтов (Super+M у Caelestia): из стиля и пресета — только оболочка райса и
+    геометрия окон, остальное на столе не трогаем."""
+    path = state.PRESET_DIR / f"{stem}.json"
+    d = jsonio.read(path)
+    if not isinstance(d, dict) or not isinstance(jsonio.read(CAELESTIA_CFG), dict):
+        raise Exit(1)
+    keep = ("caelestia", "hyprGeometry")
+    form = {}
+    style = state.style_file_of(jq_str(alt(d.get("style"), "")))
+    for src in (jsonio.read(style) if style else {}, d):
+        form = deep_merge(form, {k: src[k] for k in keep if isinstance(src.get(k), dict)})
+    tmp = paths.STATE / "variant.json"
+    write(tmp, form)
+    apply_form_sections(tmp, state.PRESET_CFG, "preset", False, "merge")
+    sh(["hyprctl", "reload"])
+    preview_ops.restore()
+    state.ACTIVE_PRESET.write_text(stem + "\n")
 
 
 def _slug(raw):
@@ -1043,6 +1065,8 @@ def apply(category, value):
             rice_dynamic.apply(value)
         elif not value.startswith("section:"):
             apply_preset(value)
+    elif category == "variant":
+        apply_variant(value)
     elif category == "presets":
         if value == "save":
             save_user_preset()

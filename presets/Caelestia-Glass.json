@@ -1,0 +1,42 @@
+{
+  "name": "Caelestia Glass",
+  "name_ru": "Caelestia Glass",
+  "note": "Frosted glass frame and panels: they flow out of it as drops, and their edges bend the wallpaper and the windows behind.",
+  "note_ru": "Рамка и панели — матовое стекло: панели вытекают каплями, а края преломляют обои и окна за ними.",
+  "style": "caelestia",
+  "theme": "caelestia-dark",
+  "wallpaper": "~/.config/omarchy/themes/caelestia-dark/backgrounds/0-original.jpg",
+  "fonts": "caelestia",
+  "hyprGeometry": {
+    "gapsIn": 5,
+    "gapsOut": 10,
+    "borderSize": 1,
+    "rounding": 17,
+    "shadow": true,
+    "noGaps": false,
+    "borderActive": "default",
+    "borderInactive": "default",
+    "roundingMode": "all"
+  },
+  "caelestia": {
+    "look": {
+      "variant": "glass"
+    },
+    "border": {
+      "smoothing": 26
+    },
+    "glass": {
+      "enabled": true,
+      "opacity": 0.5,
+      "toneAmount": 0.25,
+      "light": 1.1,
+      "lensFrost": 0.75,
+      "refraction": 1.2,
+      "dispersion": 0.45
+    },
+    "liquid": {
+      "enabled": true,
+      "style": "drop"
+    }
+  }
+}

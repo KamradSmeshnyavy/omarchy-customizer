@@ -1,0 +1,39 @@
+{
+  "name": "Caelestia Notch",
+  "name_ru": "Caelestia Notch",
+  "note": "No frame: a live island at the top (clock, music, timer, volume, notifications) that unfolds into the dashboard, and a dock with your apps at the bottom.",
+  "note_ru": "Без рамки: сверху живой остров (часы, музыка, таймер, громкость, уведомления), который разворачивается в дашборд, снизу док с приложениями.",
+  "style": "caelestia",
+  "theme": "caelestia-dark",
+  "wallpaper": "~/.config/omarchy/themes/caelestia-dark/backgrounds/0-original.jpg",
+  "fonts": "caelestia",
+  "hyprGeometry": {
+    "gapsIn": 5,
+    "gapsOut": 10,
+    "borderSize": 1,
+    "rounding": 17,
+    "shadow": true,
+    "noGaps": false,
+    "borderActive": "default",
+    "borderInactive": "default",
+    "roundingMode": "all"
+  },
+  "caelestia": {
+    "look": {
+      "variant": "notch"
+    },
+    "border": {
+      "thickness": 0
+    },
+    "bar": {
+      "position": "bottom",
+      "size": 44,
+      "apps": {
+        "enabled": true
+      },
+      "clock": {
+        "enabled": false
+      }
+    }
+  }
+}

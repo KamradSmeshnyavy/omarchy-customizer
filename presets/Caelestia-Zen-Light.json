@@ -1,0 +1,38 @@
+{
+  "name": "Caelestia Zen Light",
+  "name_ru": "Caelestia Zen Light",
+  "note": "Just the desktop: a huge clock that goes behind the subject of the wallpaper, the line of the song and a visualiser; the bar slides out at the left edge.",
+  "note_ru": "Только стол: огромные часы, которые заходят за объект обоев, строка песни и визуализатор; бар выезжает у левого края.",
+  "style": "caelestia",
+  "theme": "caelestia-light",
+  "wallpaper": "~/.config/omarchy/themes/caelestia-light/backgrounds/0-original.jpg",
+  "fonts": "caelestia",
+  "hyprGeometry": {
+    "gapsIn": 8,
+    "gapsOut": 18,
+    "borderSize": 1,
+    "rounding": 20,
+    "shadow": true,
+    "noGaps": false,
+    "borderActive": "default",
+    "borderInactive": "default",
+    "roundingMode": "all"
+  },
+  "caelestia": {
+    "look": {
+      "variant": "zen"
+    },
+    "border": {
+      "thickness": 0,
+      "smoothing": 24
+    },
+    "bar": {
+      "persistent": false
+    },
+    "background": {
+      "visualiser": {
+        "enabled": true
+      }
+    }
+  }
+}

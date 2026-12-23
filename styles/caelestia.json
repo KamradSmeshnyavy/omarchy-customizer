@@ -127,6 +127,9 @@
     "light": "caelestia-light"
   },
   "caelestia": {
+    "look": {
+      "variant": "classic"
+    },
     "border": {
       "thickness": 10,
       "rounding": 25,
@@ -135,7 +138,20 @@
     "bar": {
       "position": "left",
       "persistent": true,
-      "showOnHover": true
+      "showOnHover": true,
+      "size": 40,
+      "apps": {
+        "enabled": false
+      },
+      "clock": {
+        "enabled": true,
+        "showDate": false,
+        "showIcon": true
+      },
+      "workspaces": {
+        "display": "shapes",
+        "activeTrail": true
+      }
     },
     "appearance": {
       "transparency": {
@@ -144,16 +160,27 @@
       "scale": {
         "source": "custom",
         "ui": 0.85,
-        "rounding": 1.0
+        "rounding": 1.0,
+        "padding": 1.0,
+        "spacing": 1.0
       },
       "animScale": 1.0,
       "deformScale": 1.0
     },
     "glass": {
-      "enabled": false
+      "enabled": false,
+      "opacity": 0.36,
+      "tone": "milk",
+      "toneAmount": 0.35,
+      "light": 1.0,
+      "lensFrost": 0.3,
+      "refraction": 1.0,
+      "dispersion": 0.35
     },
     "liquid": {
-      "enabled": false
+      "enabled": false,
+      "style": "slide",
+      "preset": "balanced"
     },
     "morph": {
       "enabled": false
