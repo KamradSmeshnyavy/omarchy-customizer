@@ -22,7 +22,7 @@
   "barLayout": "caelestia",
   "barTransparent": false,
   "lock": {
-    "design": "style-fluent",
+    "design": "caelestia",
     "wallpaperBlur": 0,
     "wallpaperDim": 0.35
   },
