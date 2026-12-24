@@ -128,7 +128,18 @@
   },
   "caelestia": {
     "look": {
-      "variant": "classic"
+      "variant": "classic",
+      "island": {
+        "media": true,
+        "timer": true,
+        "notes": true
+      },
+      "zen": {
+        "clock": true,
+        "depth": true,
+        "scale": 1.0,
+        "lyrics": true
+      }
     },
     "border": {
       "thickness": 10,

@@ -165,6 +165,38 @@ def main():
     vals = [ln.split("\t")[1] for ln in out.splitlines() if "\t" in ln]
     check("owe: section listed before transitions", "owe-toggle" in vals and vals.index("owe-toggle") < vals.index("section:transitions"))
 
+    # ── варианты Caelestia: правки помнятся для каждого отдельно ──
+    with open(os.path.join(base, "stubs", "hyprctl"), "w") as f:
+        f.write("#!/bin/sh\nexit 0\n")
+    os.chmod(os.path.join(base, "stubs", "hyprctl"), 0o755)
+    ccfg = os.path.join(home, ".config/omarchy/caelestia/settings.json")
+    os.makedirs(os.path.dirname(ccfg), exist_ok=True)
+    os.makedirs(os.path.join(home, ".local/state/omarchy"), exist_ok=True)
+
+    def cae(change=None):
+        d = json.load(open(ccfg))
+        if change:
+            change(d)
+            json.dump(d, open(ccfg, "w"))
+        return d
+
+    json.dump({"look": {"variant": "classic"}, "general": {"weatherLocation": "X"}}, open(ccfg, "w"))
+    run(oenv, "apply", "variant-reset", "Caelestia")
+    check("variant: original look", cae()["bar"]["position"] == "left" and cae()["general"]["weatherLocation"] == "X")
+    cae(lambda d: d["bar"].update(position="right"))
+    run(oenv, "apply", "variant", "Caelestia-Slate")
+    check("variant: change stays with its variant", cae()["bar"]["position"] == "top" and cae()["look"]["variant"] == "slate")
+    cae(lambda d: d["bar"].update(size=50))
+    run(oenv, "apply", "variant", "Caelestia")
+    check("variant: change comes back", cae()["bar"]["position"] == "right" and cae()["bar"]["size"] == 40)
+    run(oenv, "apply", "variant", "Caelestia-Slate")
+    check("variant: the other one too", cae()["bar"]["size"] == 50)
+    run(oenv, "apply", "variant-reset", "Caelestia-Slate")
+    check("variant: reset", cae()["bar"]["size"] == 32 and cae()["bar"]["position"] == "top")
+    run(oenv, "apply", "variant", "Caelestia")
+    keep = json.load(open(os.path.join(home, ".config/omarchy/caelestia/variants.json")))
+    check("variant: only what differs is kept", keep == {"Caelestia": {"bar": {"position": "right"}}})
+
     print(f"{'OK' if not fails else 'FAIL'}; песочница: {base}")
     return 1 if fails else 0
 

@@ -480,18 +480,68 @@ def _apply_preset(path, theme=None, wallpaper=None):
     notify("-t", "3000", "Presets", t("Applied preset: %s", label))
 
 
-def apply_variant(stem):
-    """Вариант райса без смены темы, обоев и шрифтов (Super+M у Caelestia): из стиля и пресета — только оболочка райса и
-    геометрия окон, остальное на столе не трогаем."""
-    path = state.PRESET_DIR / f"{stem}.json"
-    d = jsonio.read(path)
-    if not isinstance(d, dict) or not isinstance(jsonio.read(CAELESTIA_CFG), dict):
-        raise Exit(1)
-    keep = ("caelestia", "hyprGeometry")
+# Правки поверх варианта: {пресет: {настройки, которые отличаются от его исходного вида}}
+VARIANT_KEEP = P / "caelestia/variants.json"
+
+
+def _variant_form(stem):
+    """Исходный вид варианта: стиль плюс пресет — оболочка райса и геометрия окон."""
+    d = jsonio.read(state.PRESET_DIR / f"{stem}.json")
+    if not isinstance(d, dict):
+        return None
     form = {}
     style = state.style_file_of(jq_str(alt(d.get("style"), "")))
     for src in (jsonio.read(style) if style else {}, d):
-        form = deep_merge(form, {k: src[k] for k in keep if isinstance(src.get(k), dict)})
+        form = deep_merge(form, {k: src[k] for k in ("caelestia", "hyprGeometry") if isinstance(src.get(k), dict)})
+    return form
+
+
+def _changed(now, base):
+    """То из now, что в base есть и отличается (чего в base нет, вариант не задаёт)."""
+    out = {}
+    for k, v in base.items():
+        if k not in now:
+            continue
+        if isinstance(v, dict) and isinstance(now[k], dict):
+            sub = _changed(now[k], v)
+            if sub:
+                out[k] = sub
+        elif now[k] != v:
+            out[k] = now[k]
+    return out
+
+
+def _variant_stem(cfg):
+    v = (cfg.get("look") or {}).get("variant") or "classic"
+    return "Caelestia" if v == "classic" else "Caelestia-" + v.capitalize()
+
+
+def apply_variant(stem, reset=False):
+    """Вариант райса без смены темы, обоев и шрифтов (Super+M у Caelestia): из стиля и пресета — только оболочка райса и
+    геометрия окон, остальное на столе не трогаем. Что поменяли в прежнем варианте, запоминается и возвращается вместе с
+    ним; reset — забыть это и вернуть исходный вид."""
+    form = _variant_form(stem)
+    cfg = jsonio.read(CAELESTIA_CFG)
+    if form is None or not isinstance(cfg, dict):
+        raise Exit(1)
+    keep = read_or_empty(VARIANT_KEEP)
+    if reset:
+        keep.pop(stem, None)
+    else:
+        old = _variant_stem(cfg)
+        base = _variant_form(old) if old != stem else None
+        if base:
+            mine = _changed(cfg, base.get("caelestia") or {})
+            mine.get("look", {}).pop("variant", None)
+            if not mine.get("look", True):
+                mine.pop("look")
+            if mine:
+                keep[old] = mine
+            else:
+                keep.pop(old, None)
+        if isinstance(keep.get(stem), dict):
+            form["caelestia"] = deep_merge(form.get("caelestia") or {}, keep[stem])
+    write(VARIANT_KEEP, keep)
     tmp = paths.STATE / "variant.json"
     write(tmp, form)
     apply_form_sections(tmp, state.PRESET_CFG, "preset", False, "merge")
@@ -1067,6 +1117,8 @@ def apply(category, value):
             apply_preset(value)
     elif category == "variant":
         apply_variant(value)
+    elif category == "variant-reset":
+        apply_variant(value, reset=True)
     elif category == "presets":
         if value == "save":
             save_user_preset()
