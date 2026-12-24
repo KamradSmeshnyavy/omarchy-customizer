@@ -176,7 +176,8 @@
       "clock": {
         "enabled": true,
         "showDate": false,
-        "showIcon": true
+        "showIcon": true,
+        "style": "plain"
       },
       "workspaces": {
         "display": "shapes",
