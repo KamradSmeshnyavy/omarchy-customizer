@@ -131,6 +131,7 @@
       "variant": "classic",
       "island": {
         "media": true,
+        "lyrics": true,
         "timer": true,
         "notes": true
       },
@@ -143,7 +144,8 @@
       "matrix": {
         "palette": "theme",
         "line": 1.5,
-        "dots": true
+        "dots": true,
+        "font": "system"
       },
       "floating": {
         "gap": 10

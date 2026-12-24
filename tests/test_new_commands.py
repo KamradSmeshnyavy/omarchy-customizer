@@ -202,6 +202,11 @@ def main():
     d = cae(); d["look"]["flush"] = True; json.dump(d, open(ccfg, "w"))
     run(oenv, "apply", "variant-windows", "sync")
     check("flush: on", win().get("windowFlush") is True)
+    # Переключатель в оболочке: команда приходит раньше, чем сохранён файл настроек
+    run(oenv, "apply", "variant-windows", "off")
+    check("flush: off before the file is saved", "windowFlush" not in win() and cae()["look"]["flush"] is True)
+    run(oenv, "apply", "variant-windows", "on")
+    check("flush: on again", win().get("windowFlush") is True)
     run(oenv, "apply", "variant", "Caelestia-Slate")
     check("flush: other variant has none", "windowFlush" not in win() and cae()["look"]["flush"] is False)
     run(oenv, "apply", "variant", "Caelestia-Matrix")

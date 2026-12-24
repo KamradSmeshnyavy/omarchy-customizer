@@ -4,6 +4,7 @@
 
 Файлы пишутся как jq (отступ 2, порядок ключей сохраняется) и на месте (inode тот же)."""
 import concurrent.futures
+import fcntl
 import hashlib
 import json
 import os
@@ -515,11 +516,12 @@ def _changed(now, base):
 FLUSH_VARIANTS = ("classic", "glass", "matrix")
 
 
-def sync_flush():
+def sync_flush(value="sync"):
     """Окна вплотную к бару (look.flush у Caelestia): переключатель Omarchy «без отступов», а windowFlush в windows.json
-    велит customizer.lua не скруглять плиточные окна, иначе между ними видны обои. Свои отступы и углы не трогаем."""
+    велит customizer.lua не скруглять плиточные окна, иначе между ними видны обои. Свои отступы и углы не трогаем.
+    value — on | off: оболочка зовёт раньше, чем сохранит свои настройки; sync — взять из них."""
     look = (read_or_empty(CAELESTIA_CFG).get("look") or {})
-    want = look.get("flush") is True and (look.get("variant") or "classic") in FLUSH_VARIANTS
+    want = value == "on" if value in ("on", "off") else look.get("flush") is True and (look.get("variant") or "classic") in FLUSH_VARIANTS
     win = read_or_empty(WINDOW_CFG)
     had = win.get("windowFlush") is True
     if want == had and (not want or NO_GAPS_FLAG.is_file()):
@@ -1138,12 +1140,14 @@ def apply(category, value):
             rice_dynamic.apply(value)
         elif not value.startswith("section:"):
             apply_preset(value)
-    elif category == "variant":
-        apply_variant(value)
-    elif category == "variant-windows":
-        sync_flush()
-    elif category == "variant-reset":
-        apply_variant(value, reset=True)
+    elif category in ("variant", "variant-reset", "variant-windows"):
+        # По очереди: смена варианта будит оболочку, и та зовёт variant-windows, пока эта ещё пишет windows.json
+        with open(paths.STATE / "variant.lock", "w") as lock:
+            fcntl.flock(lock, fcntl.LOCK_EX)
+            if category == "variant-windows":
+                sync_flush(value)
+            else:
+                apply_variant(value, reset=category == "variant-reset")
     elif category == "presets":
         if value == "save":
             save_user_preset()
