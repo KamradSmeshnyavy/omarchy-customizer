@@ -1,0 +1,37 @@
+{
+  "name": "Caelestia Solo",
+  "name_ru": "Caelestia Solo",
+  "note": "No bar and no frame, only one island. Under the pointer it opens into a bar, and every panel — dashboard, launcher, notifications, power, settings — grows out of it.",
+  "note_ru": "Ни бара, ни рамки — только один остров. Под курсором он раскрывается в бар, и из него же вырастает всё: дашборд, лаунчер, уведомления, питание, быстрые настройки.",
+  "style": "caelestia",
+  "theme": "caelestia-dark",
+  "wallpaper": "~/.config/omarchy/themes/caelestia-dark/backgrounds/0-original.jpg",
+  "fonts": "caelestia",
+  "hyprGeometry": {
+    "gapsIn": 5,
+    "gapsOut": 10,
+    "borderSize": 1,
+    "rounding": 18,
+    "shadow": true,
+    "noGaps": false,
+    "borderActive": "default",
+    "borderInactive": "default",
+    "roundingMode": "all"
+  },
+  "caelestia": {
+    "look": {
+      "variant": "solo"
+    },
+    "border": {
+      "thickness": 0
+    },
+    "bar": {
+      "position": "top",
+      "size": 38,
+      "clock": {
+        "showDate": true,
+        "showIcon": false
+      }
+    }
+  }
+}

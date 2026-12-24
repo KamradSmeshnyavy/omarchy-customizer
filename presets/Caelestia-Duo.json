@@ -1,0 +1,43 @@
+{
+  "name": "Caelestia Duo",
+  "name_ru": "Caelestia Duo",
+  "note": "The frame with a thin line at the top — the window title, the clock, status — and a dock at the bottom that magnifies under the pointer. The launcher grows out of the dock.",
+  "note_ru": "Рамка с тонкой строкой сверху — заголовок окна, часы, состояние — и доком внизу, который увеличивается под курсором. Лаунчер вырастает из дока.",
+  "style": "caelestia",
+  "theme": "caelestia-dark",
+  "wallpaper": "~/.config/omarchy/themes/caelestia-dark/backgrounds/0-original.jpg",
+  "fonts": "caelestia",
+  "hyprGeometry": {
+    "gapsIn": 5,
+    "gapsOut": 10,
+    "borderSize": 1,
+    "rounding": 16,
+    "shadow": true,
+    "noGaps": false,
+    "borderActive": "default",
+    "borderInactive": "default",
+    "roundingMode": "all"
+  },
+  "caelestia": {
+    "look": {
+      "variant": "duo"
+    },
+    "border": {
+      "thickness": 8
+    },
+    "bar": {
+      "position": "top",
+      "size": 24,
+      "apps": {
+        "enabled": true
+      },
+      "clock": {
+        "showDate": true,
+        "showIcon": false
+      },
+      "workspaces": {
+        "display": "leds"
+      }
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "name": "Caelestia Islands Light",
+  "name_ru": "Caelestia Islands Light",
+  "note": "No frame: three islands float over the wallpaper — workspaces, clock with music, status. The middle one grows into the dashboard or the launcher; every other panel floats too.",
+  "note_ru": "Без рамки: над обоями висят три острова — столы, часы с музыкой, состояние. Средний вырастает в дашборд или лаунчер, остальные панели тоже висят отдельно.",
+  "style": "caelestia",
+  "theme": "caelestia-light",
+  "wallpaper": "~/.config/omarchy/themes/caelestia-light/backgrounds/0-original.jpg",
+  "fonts": "caelestia",
+  "hyprGeometry": {
+    "gapsIn": 6,
+    "gapsOut": 10,
+    "borderSize": 2,
+    "rounding": 22,
+    "shadow": true,
+    "noGaps": false,
+    "borderActive": "default",
+    "borderInactive": "default",
+    "roundingMode": "all"
+  },
+  "caelestia": {
+    "look": {
+      "variant": "islands"
+    },
+    "border": {
+      "thickness": 0
+    },
+    "bar": {
+      "position": "top",
+      "size": 38,
+      "clock": {
+        "enabled": false
+      }
+    }
+  }
+}

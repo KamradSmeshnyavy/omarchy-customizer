@@ -196,6 +196,14 @@ def main():
     run(oenv, "apply", "variant", "Caelestia")
     keep = json.load(open(os.path.join(home, ".config/omarchy/caelestia/variants.json")))
     check("variant: only what differs is kept", keep == {"Caelestia": {"bar": {"position": "right"}}})
+    # Каждый вариант ставится целиком, и после него исходный Classic собирается без его следов
+    run(oenv, "apply", "variant-reset", "Caelestia")
+    classic = cae()
+    for v in ("Glass", "Notch", "Zen", "Slate", "Matrix", "Islands", "Solo", "Skew", "Duo"):
+        run(oenv, "apply", "variant", "Caelestia-" + v)
+        there = cae()["look"]["variant"] == v.lower()
+        run(oenv, "apply", "variant", "Caelestia")
+        check("variant: " + v + " and back", there and cae() == classic)
 
     print(f"{'OK' if not fails else 'FAIL'}; песочница: {base}")
     return 1 if fails else 0

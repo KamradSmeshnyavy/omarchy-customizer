@@ -535,6 +535,31 @@
           "preset": "Caelestia-Slate",
           "name": "Slate",
           "name_ru": "Slate"
+        },
+        {
+          "preset": "Caelestia-Matrix",
+          "name": "Matrix",
+          "name_ru": "Matrix"
+        },
+        {
+          "preset": "Caelestia-Islands",
+          "name": "Islands",
+          "name_ru": "Islands"
+        },
+        {
+          "preset": "Caelestia-Solo",
+          "name": "Solo",
+          "name_ru": "Solo"
+        },
+        {
+          "preset": "Caelestia-Skew",
+          "name": "Skew",
+          "name_ru": "Skew"
+        },
+        {
+          "preset": "Caelestia-Duo",
+          "name": "Duo",
+          "name_ru": "Duo"
         }
       ],
       "profiles": [
@@ -547,7 +572,15 @@
         "Caelestia-Zen",
         "Caelestia-Zen-Light",
         "Caelestia-Slate",
-        "Caelestia-Slate-Light"
+        "Caelestia-Slate-Light",
+        "Caelestia-Matrix",
+        "Caelestia-Matrix-Light",
+        "Caelestia-Islands",
+        "Caelestia-Islands-Light",
+        "Caelestia-Solo",
+        "Caelestia-Solo-Light",
+        "Caelestia-Duo",
+        "Caelestia-Duo-Light"
       ],
       "dynamic": {
         "wallhaven": "minimalist anime landscape"

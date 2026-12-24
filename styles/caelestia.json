@@ -139,6 +139,22 @@
         "depth": true,
         "scale": 1.0,
         "lyrics": true
+      },
+      "matrix": {
+        "palette": "theme",
+        "line": 1.5,
+        "dots": true
+      },
+      "floating": {
+        "gap": 10
+      },
+      "solo": {
+        "reserve": true
+      },
+      "duo": {
+        "persistent": true,
+        "reserve": true,
+        "magnify": 1.4
       }
     },
     "border": {
@@ -176,7 +192,8 @@
         "spacing": 1.0
       },
       "animScale": 1.0,
-      "deformScale": 1.0
+      "deformScale": 1.0,
+      "shadow": true
     },
     "glass": {
       "enabled": false,

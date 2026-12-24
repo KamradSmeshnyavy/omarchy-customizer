@@ -1,0 +1,45 @@
+{
+  "name": "Caelestia Matrix",
+  "name_ru": "Caelestia Matrix",
+  "note": "One hairline runs along the frame and around every open panel; workspaces, volume and sliders are made of dots, large text is in a dot font. Theme colours on near-black, or black and white with a red signal.",
+  "note_ru": "Одна тонкая линия идёт по рамке и огибает открытую панель; столы, громкость и ползунки — из точек, крупный текст — точечным шрифтом. Цвета темы на почти чёрном или чёрно-белый с красным сигналом.",
+  "style": "caelestia",
+  "theme": "caelestia-dark",
+  "wallpaper": "~/.config/omarchy/themes/caelestia-dark/backgrounds/0-original.jpg",
+  "fonts": "caelestia",
+  "hyprGeometry": {
+    "gapsIn": 4,
+    "gapsOut": 8,
+    "borderSize": 1,
+    "rounding": 12,
+    "shadow": false,
+    "noGaps": false,
+    "borderActive": "default",
+    "borderInactive": "default",
+    "roundingMode": "all"
+  },
+  "caelestia": {
+    "look": {
+      "variant": "matrix"
+    },
+    "border": {
+      "thickness": 8,
+      "rounding": 40,
+      "smoothing": 30
+    },
+    "bar": {
+      "position": "left",
+      "size": 36,
+      "workspaces": {
+        "display": "leds"
+      }
+    },
+    "appearance": {
+      "shadow": false,
+      "deformScale": 0.6,
+      "scale": {
+        "rounding": 0.6
+      }
+    }
+  }
+}

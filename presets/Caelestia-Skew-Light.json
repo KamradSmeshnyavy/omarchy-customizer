@@ -1,0 +1,48 @@
+{
+  "name": "Caelestia Skew Light",
+  "name_ru": "Caelestia Skew Light",
+  "note": "Everything at one angle: slanted bar pieces, a slanted dashboard, the launcher as a row of slices, volume as slanted ticks at the bottom.",
+  "note_ru": "Всё под одним углом: наклонные куски бара, наклонный дашборд, лаунчер — ряд полос, громкость — косые деления внизу.",
+  "style": "caelestia",
+  "theme": "caelestia-light",
+  "wallpaper": "~/.config/omarchy/themes/caelestia-light/backgrounds/0-original.jpg",
+  "fonts": "caelestia",
+  "hyprGeometry": {
+    "gapsIn": 5,
+    "gapsOut": 10,
+    "borderSize": 2,
+    "rounding": 0,
+    "shadow": true,
+    "noGaps": false,
+    "borderActive": "default",
+    "borderInactive": "default",
+    "roundingMode": "off"
+  },
+  "caelestia": {
+    "look": {
+      "variant": "skew"
+    },
+    "border": {
+      "thickness": 0,
+      "rounding": 0,
+      "smoothing": 2
+    },
+    "bar": {
+      "position": "top",
+      "size": 38,
+      "clock": {
+        "enabled": false
+      },
+      "workspaces": {
+        "display": "numbers",
+        "activeTrail": false
+      }
+    },
+    "appearance": {
+      "deformScale": 0,
+      "scale": {
+        "rounding": 0
+      }
+    }
+  }
+}
