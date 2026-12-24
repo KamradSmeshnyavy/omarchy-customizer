@@ -28,6 +28,10 @@ SCHEMES = [
     ("grey", "Grey, like Vitreus with the wallpaper colours off: neutral greys and red for errors; the wallpaper does not matter"),
     ("accent", "The palette of the look's variant as is; only the accent comes from the wallpaper"),
 ]
+# режимы, которые умеет build.py только этого райса (EXTRA_SCHEMES)
+EXTRA = {"caelestia": [
+    ("pywal", "As in Modern: the 16 most common colours by pywal, calm and close to the picture; the too dark ones are lifted until they read"),
+]}
 ALIASES = {"tonal-spot": "wallpaper", "content": "wallpaper", "fidelity": "wallpaper", "neutral": "soft",
            "vibrant": "vivid", "expressive": "vivid", "fruit-salad": "vivid", "rainbow": "vivid",
            "monochrome": "grey", "mono-tint": "mono"}
@@ -279,7 +283,7 @@ def tab() -> list:
     if len(r["looks"]) > 1:  # облик выбирать есть из чего
         out.append(f"{t('look: %s', _variant_name(r, look))}\tdynamic-look:{rid}\t{tl.get('look', '')}\t0\t"
                    + t("The variant whose form the theme wears: its style, bar, fonts and corners, in the wallpaper's colours. Retro with the wallpaper's colours is still Retro, as in Vitreus."))
-    note = t(dict(SCHEMES).get(scheme, scheme))
+    note = t(dict(SCHEMES + EXTRA.get(rid, [])).get(scheme, scheme))
     if scheme == "accent" and engine != "rice":
         note += NL + NL + t("With the colors engine the palette is the look's colors.toml as is, the accent from the wallpaper; dark / light turns it over.")
     if scheme == "vitreus" and engine != "rice":
@@ -374,7 +378,7 @@ def apply(value):
         if state.theme_name() == theme or state.current_rice() == rid:
             apply(f"dynamic:{rid}")  # облик меняется только применением пресета
     elif kind == "dynamic-scheme":
-        rows_ = [x for s, d in SCHEMES for x in (s, t(d))]
+        rows_ = [x for s, d in SCHEMES + EXTRA.get(rid, []) for x in (s, t(d))]
         pick = _zenity(["--list", f"--title={t('Colours from the wallpaper')}", "--width=720", "--height=560",
                         f"--column={t('Mode')}", f"--column={t('What it does')}", *rows_])
         if pick:
