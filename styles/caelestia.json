@@ -155,7 +155,8 @@
         "persistent": true,
         "reserve": true,
         "magnify": 1.4
-      }
+      },
+      "flush": false
     },
     "border": {
       "thickness": 10,

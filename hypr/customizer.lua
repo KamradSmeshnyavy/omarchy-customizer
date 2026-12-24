@@ -199,6 +199,10 @@ do
 	local mode = json:match('"windowRounding"%s*:%s*"(%a+)"') or "float"
 	local radius = tonumber(json:match('"windowRadius"%s*:%s*([%d.]+)')) or 16
 	local power = tonumber(json:match('"windowRoundingPower"%s*:%s*([%d.]+)')) or 2.5
+	-- Окна вплотную (Caelestia → Вариант): углы скругляет рамка, плиточным окнам круглые углы открыли бы обои.
+	if mode == "all" and json:match('"windowFlush"%s*:%s*true') then
+		mode = "float"
+	end
 	if mode ~= "off" then
 		hl.config({ decoration = { rounding_power = power } })
 		if mode == "all" then

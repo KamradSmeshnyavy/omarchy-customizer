@@ -295,6 +295,7 @@ def apply_form_sections(path, cfg, prefix, is_backup, mode, keep_look=False):
                         win[cfg] = g[key]
             if g.get("roundingMode") in ("all", "float", "off"):
                 win["windowRounding"] = g["roundingMode"]
+            win.pop("windowFlush", None)   # режим варианта Caelestia, вернёт sync_flush
             write(WINDOW_CFG, win)
             set_no_gaps(jq_str(alt(g.get("noGaps"), False)))
         elif mode == "replace" and "hyprGeometry" in d:
@@ -511,6 +512,27 @@ def _changed(now, base):
     return out
 
 
+FLUSH_VARIANTS = ("classic", "glass", "matrix")
+
+
+def sync_flush():
+    """Окна вплотную к бару (look.flush у Caelestia): переключатель Omarchy «без отступов», а windowFlush в windows.json
+    велит customizer.lua не скруглять плиточные окна, иначе между ними видны обои. Свои отступы и углы не трогаем."""
+    look = (read_or_empty(CAELESTIA_CFG).get("look") or {})
+    want = look.get("flush") is True and (look.get("variant") or "classic") in FLUSH_VARIANTS
+    win = read_or_empty(WINDOW_CFG)
+    had = win.get("windowFlush") is True
+    if want == had and (not want or NO_GAPS_FLAG.is_file()):
+        return
+    if want:
+        win["windowFlush"] = True
+    else:
+        win.pop("windowFlush", None)
+    write(WINDOW_CFG, win)
+    set_no_gaps("true" if want else "false")
+    sh(["hyprctl", "reload"])
+
+
 def _variant_stem(cfg):
     v = (cfg.get("look") or {}).get("variant") or "classic"
     return "Caelestia" if v == "classic" else "Caelestia-" + v.capitalize()
@@ -546,6 +568,7 @@ def apply_variant(stem, reset=False):
     write(tmp, form)
     apply_form_sections(tmp, state.PRESET_CFG, "preset", False, "merge")
     sh(["hyprctl", "reload"])
+    sync_flush()
     preview_ops.restore()
     state.ACTIVE_PRESET.write_text(stem + "\n")
 
@@ -1117,6 +1140,8 @@ def apply(category, value):
             apply_preset(value)
     elif category == "variant":
         apply_variant(value)
+    elif category == "variant-windows":
+        sync_flush()
     elif category == "variant-reset":
         apply_variant(value, reset=True)
     elif category == "presets":
