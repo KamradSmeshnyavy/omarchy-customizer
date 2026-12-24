@@ -62,7 +62,7 @@ o.bind("SUPER + SHIFT + T", "Omarchy Customizer", "omarchy-shell shell toggle ka
 
 ```sh
 less ~/.config/omarchy/plugins/kamradsmeshnyavy.customizer/install.sh
-bash ~/.config/omarchy/plugins/kamradsmeshnyavy.customizer/install.sh            # --all — все компаньоны, --with bar,lock — только эти, --none — только Customizer
+bash ~/.config/omarchy/plugins/kamradsmeshnyavy.customizer/install.sh            # --all — все компаньоны, --with bar,lock — только эти, --with caelestia — всё для райса Caelestia, --none — только Customizer
 ```
 
 ### Плагины-компаньоны

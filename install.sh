@@ -4,6 +4,7 @@
 #   bash install.sh                      # Customizer, then a question per companion
 #   bash install.sh --all                # Customizer + every companion
 #   bash install.sh --with bar,lock      # Customizer + the listed ones (rices — themes of the rices + Dynamic)
+#   bash install.sh --with caelestia     # everything the Caelestia rice needs, and only its themes
 #   bash install.sh --none               # Customizer only
 #
 # Each plugin is a separate repo added with `omarchy plugin add`, so `omarchy plugin update`
@@ -21,9 +22,13 @@ COMPANIONS=(
   "fx|omarchy-wallpaper-fx|kamradsmeshnyavy.background|24 wallpaper transitions"
   "picker|omarchy-image-picker-styles|kamradsmeshnyavy.image-picker|six theme/wallpaper picker styles"
   "launcher|omarchy-launcher-skins|kamradsmeshnyavy.menu|full-screen launcher skins"
+  "widgets|omarchy-desktop-widgets|kamradsmeshnyavy.widgets|desktop widgets, dashboard, settings panels, power menu, overview"
+  "osd|omarchy-edge-osd|kamradsmeshnyavy.osd|volume and brightness at the screen edge"
+  "notifications|omarchy-drawer-notifications|kamradsmeshnyavy.notifications|notifications as a drawer"
   "rices|omarchy-rices|-|themes of the rices (Rices tab) and the dynamic theme from the wallpaper (Dynamic tab)"
 )
 RICES_DIR="$HOME/.local/share/omarchy-rices"
+RICES_ARGS=()
 
 mode=ask
 with=""
@@ -33,11 +38,17 @@ while (($#)); do
   --none) mode=none ;;
   --with) mode=with with=${2:?--with needs a list, e.g. bar,lock}; shift ;;
   --with=*) mode=with with=${1#--with=} ;;
-  -h | --help) sed -n '2,10p' "$0" 2>/dev/null || true; exit 0 ;;
+  -h | --help) sed -n '2,11p' "$0" 2>/dev/null || true; exit 0 ;;
   *) echo "unknown option: $1" >&2; exit 1 ;;
   esac
   shift
 done
+
+# Caelestia draws the bar, panels, notifications, OSD and lock itself, through these plugins.
+if [[ ",$with," == *",caelestia,"* ]]; then
+  [[ ",$with," == *",rices,"* ]] || RICES_ARGS=(--only caelestia) # rices named too — all of them
+  with+=",bar,lock,fx,picker,widgets,osd,notifications,rices"
+fi
 
 command -v omarchy >/dev/null || { echo "Omarchy not found: this installs Omarchy shell plugins." >&2; exit 1; }
 
@@ -50,7 +61,7 @@ add() { # repo id
       echo "• adding omarchy-rices …"
       git clone -q "$BASE/omarchy-rices" "$RICES_DIR"
     fi
-    bash "$RICES_DIR/install.sh" || echo "  omarchy-rices: install.sh failed (see above)" >&2
+    bash "$RICES_DIR/install.sh" "${RICES_ARGS[@]}" || echo "  omarchy-rices: install.sh failed (see above)" >&2
     return
   fi
   if [[ -e $PLUGINS/$2/manifest.json ]]; then

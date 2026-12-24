@@ -62,7 +62,7 @@ restarts the shell. It ships with the plugin — read it, then run it:
 
 ```sh
 less ~/.config/omarchy/plugins/kamradsmeshnyavy.customizer/install.sh
-bash ~/.config/omarchy/plugins/kamradsmeshnyavy.customizer/install.sh            # --all: every companion, --with bar,lock: only these, --none: just the Customizer
+bash ~/.config/omarchy/plugins/kamradsmeshnyavy.customizer/install.sh            # --all: every companion, --with bar,lock: only these, --with caelestia: everything the Caelestia rice needs, --none: just the Customizer
 ```
 
 ### Companion plugins
