@@ -286,14 +286,32 @@ def rice_of(stem: str) -> str:
     for r in rices():
         if any(v["preset"] == stem for v in r["variants"]) or stem in (r.get("profiles") or []):
             return r["id"]
-    # свой профиль райса (сохранён из панели настроек): поле "rice" в самом пресете
+    # свой пресет: поле "rice" пишет сохранение (пусто — облик без райса)
     for d in (USER_PRESETS, PRESET_DIR):
         try:
-            r = json.loads((d / f"{stem}.json").read_text()).get("rice")
-        except (OSError, ValueError, AttributeError):
+            doc = json.loads((d / f"{stem}.json").read_text())
+        except (OSError, ValueError):
             continue
-        if r:
-            return str(r)
+        if not isinstance(doc, dict):
+            continue
+        if "rice" in doc:
+            return str(doc["rice"] or "")
+        # сохранён до появления поля: райс — из облика, а нет его и там — по стилю (стиль у каждого райса свой)
+        look = doc.get("look") if isinstance(doc.get("look"), dict) else {}
+        return str(look.get("rice") or _rice_of_style(str(doc.get("style") or "")))
+    return ""
+
+
+def _rice_of_style(style: str) -> str:
+    if not style:
+        return ""
+    for r in rices():
+        for v in r["variants"]:
+            try:
+                if json.loads((PRESET_DIR / f"{v['preset']}.json").read_text()).get("style") == style:
+                    return r["id"]
+            except (OSError, ValueError, AttributeError):
+                continue
     return ""
 
 

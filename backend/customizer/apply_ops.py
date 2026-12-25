@@ -478,6 +478,8 @@ def _apply_preset(path, theme=None, wallpaper=None):
         else:
             look.pop("rice", None)
         write(LOOK_CFG, look)
+    # окна вплотную — только у Caelestia: её настройки остаются в файле и при другом райсе
+    sync_flush("sync" if read_or_empty(LOOK_CFG).get("rice") == "caelestia" else "off")
     state.ACTIVE_STYLE.write_text(style_ref + "\n" if style_ref else "")
     notify("-t", "3000", "Presets", t("Applied preset: %s", label))
 
@@ -585,6 +587,30 @@ def _zenity(args):
     return out.rstrip("\n") if code == 0 else None
 
 
+# Темы, которые собираются из своих цветов: вместе с пресетом хранится их состояние и команда сборки
+LIVE_THEMES = {"crt-live": ("crtState", "omarchy-crt-colors", "--dump"),
+               "modern-live": ("modernState", "omarchy-modern-colors", "--dump"),
+               "-accent": ("accentState", "omarchy-rice-accent", "dump")}
+
+
+def tag_rice(path):
+    """Пометить сохранённый пресет райсом (пусто — облик без райса). Без этого при применении райс снимался и его части
+    (лаунчер, Super+N, дашборд) пропадали."""
+    d = jsonio.read(path)
+    if not isinstance(d, dict):
+        return
+    d["rice"] = state.current_rice()
+    theme = str(d.get("theme") or "")
+    key, cmd, dump = LIVE_THEMES.get("-accent" if theme.endswith("-accent") else theme, ("", "", ""))
+    if d["rice"] and key and fsutil.which(cmd):
+        try:
+            d[key] = json.loads(sh([cmd, dump], quiet=False)[1])
+        except ValueError:
+            d[key] = {}
+        d["build"] = [cmd, "--state", "{preset}"]
+    write(path, d)
+
+
 def save_user_preset():
     raw = _zenity(["--entry", f"--title={t('Save preset')}", f"--text={t('Preset name:')}", "--entry-text=My Preset"])
     if raw is None:
@@ -596,6 +622,7 @@ def save_user_preset():
     note = _zenity(["--entry", f"--title={t('Save preset')}", f"--text={t('Description (optional):')}"]) or ""
     os.makedirs(state.USER_PRESETS, exist_ok=True)
     snapshot(path, raw, note)
+    tag_rice(path)
     state.ACTIVE_PRESET.write_text(slug + "\n")
     notify("-t", "3000", "Presets", t("Saved %s", raw))
 

@@ -2675,7 +2675,7 @@ Item {
                       Image {
                         anchors.fill: parent
                         source: barStage.wallpaper
-                        sourceSize.width: Math.max(1, barCanvas.width * barCanvas.k * 2)
+                        sourceSize.width: Math.max(1, Math.round(barCanvas.width * barCanvas.k * 2))
                         fillMode: Image.PreserveAspectCrop
                         verticalAlignment: barStage.bar.position === "bottom" ? Image.AlignBottom : Image.AlignTop
                         horizontalAlignment: barStage.bar.position === "right" ? Image.AlignRight : Image.AlignLeft

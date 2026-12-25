@@ -223,6 +223,38 @@ def main():
         run(oenv, "apply", "variant", "Caelestia")
         check("variant: " + v + " and back", there and cae() == classic)
 
+    # ── свой пресет помнит райс ──
+    code = ("import sys, json; sys.path.insert(0, sys.argv[1])\n"
+            "from customizer import apply_ops, state, paths\n"
+            "import os\n"
+            "os.makedirs(state.USER_PRESETS, exist_ok=True)\n"
+            "sj = paths.CONFIG / 'style.json'\n"
+            "sj.write_text(json.dumps({'id': 'caelestia', 'rice': 'caelestia'}))\n"
+            "apply_ops.snapshot(state.USER_PRESETS / 'own.json', 'Own'); apply_ops.tag_rice(state.USER_PRESETS / 'own.json')\n"
+            "sj.write_text(json.dumps({'id': 'caelestia'}))\n"
+            "apply_ops.snapshot(state.USER_PRESETS / 'plain.json', 'Plain'); apply_ops.tag_rice(state.USER_PRESETS / 'plain.json')\n"
+            "def old(n, d): (state.USER_PRESETS / (n + '.json')).write_text(json.dumps(d))\n"
+            "old('byStyle', {'style': 'liquid', 'look': {}}); old('byLook', {'look': {'rice': 'yami'}}); old('none', {'barSkin': 'x'})\n"
+            "print(json.dumps([state.rice_of(n) for n in ('own', 'plain', 'byStyle', 'byLook', 'none', 'Caelestia-Glass')]))")
+    r = subprocess.run(["/usr/bin/python3", "-I", "-c", code, os.path.join(PLUGIN, "backend")], env=env, capture_output=True, text=True)
+    check("saved preset keeps its rice; old ones find it", r.stdout.strip() ==
+          json.dumps(["caelestia", "", "vitreus", "yami", "", "caelestia"]) or print(r.stdout, r.stderr[-800:]))
+
+    # ── применение своего пресета: райс остаётся, окна вплотную возвращаются, в другой райс не переходят ──
+    udir = os.path.join(home, ".config/omarchy/customizer/presets")
+    sj = os.path.join(home, ".config/omarchy/style.json")
+    geo = {"gapsIn": 4, "gapsOut": 8, "borderSize": 1, "rounding": 12, "shadow": False, "noGaps": True}
+    matrix = {"look": {"variant": "matrix", "flush": True}}
+    for n, d in {"mine": {"style": "caelestia", "look": {"id": "caelestia"}, "hyprGeometry": geo, "caelestia": matrix},
+                 "other": {"rice": "yami", "style": "yami", "look": {"id": "yami"}, "hyprGeometry": dict(geo, noGaps=False)}}.items():
+        json.dump(d, open(os.path.join(udir, n + ".json"), "w"))
+    json.dump({"id": "caelestia", "rice": "caelestia"}, open(sj, "w"))
+    run(oenv, "apply", "presets", os.path.join(udir, "mine.json"))
+    check("preset: rice stays", json.load(open(sj)).get("rice") == "caelestia")
+    check("preset: flush windows come back", win().get("windowFlush") is True)
+    run(oenv, "apply", "presets", os.path.join(udir, "other.json"))
+    check("preset: other rice, no flush", json.load(open(sj)).get("rice") == "yami" and "windowFlush" not in win())
+
     print(f"{'OK' if not fails else 'FAIL'}; песочница: {base}")
     return 1 if fails else 0
 
