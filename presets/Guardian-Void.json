@@ -1,0 +1,10 @@
+{
+  "name": "Guardian Void",
+  "name_ru": "Guardian Void",
+  "note": "The Guardian style on the guardian-void theme: violet.",
+  "note_ru": "Стиль Guardian на теме guardian-void: фиолетовый.",
+  "style": "guardian",
+  "theme": "guardian-void",
+  "wallpaper": "~/.config/omarchy/themes/guardian-void/backgrounds/1-orbit.jpg",
+  "fonts": "guardian"
+}

@@ -32,6 +32,14 @@ This project includes or is based on:
   SIL Open Font License 1.1, Copyright 2012 Carrois Type Design (fonts/unit3/OFL-ShareTechMono.txt).
   Typeface of the Unit-3 style (fonts/unit3/ShareTechMono-Regular.ttf), unmodified.
 
+- Inter — https://github.com/rsms/inter
+  SIL Open Font License 1.1, Copyright 2020 The Inter Project Authors (fonts/guardian/OFL-Inter.txt).
+  Interface typeface of the Guardian style (fonts/guardian/Inter[opsz,wght].ttf), unmodified.
+
+- Forum — https://fonts.google.com/specimen/Forum
+  SIL Open Font License 1.1, Copyright 2011 Denis Masharov (fonts/guardian/OFL-Forum.txt).
+  Display typeface of the Guardian style (fonts/guardian/Forum-Regular.ttf), unmodified.
+
 - Caveat — https://github.com/googlefonts/caveat
   SIL Open Font License 1.1, Copyright 2014 The Caveat Project Authors (fonts/OFL.txt).
   Handwritten typeface of the Paper style (fonts/Caveat.ttf), unmodified.

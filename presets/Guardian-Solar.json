@@ -1,0 +1,10 @@
+{
+  "name": "Guardian Solar",
+  "name_ru": "Guardian Solar",
+  "note": "The Guardian style on the guardian-solar theme: orange, a hot planet.",
+  "note_ru": "Стиль Guardian на теме guardian-solar: оранжевый, раскалённая планета.",
+  "style": "guardian",
+  "theme": "guardian-solar",
+  "wallpaper": "~/.config/omarchy/themes/guardian-solar/backgrounds/1-orbit.jpg",
+  "fonts": "guardian"
+}

@@ -225,7 +225,7 @@ omarchy-drawer-notifications.
 
 **Neumorphism, Brutalism, Retro 9x, Neon** — panels drawn with their own material (soft relief, thick border
 with a hard shadow, 3D bevel, accent glow), matching bar skins (`soft`, `brutal`, `bevel`, `neon`), theme pairs, sound packs,
-GTK / Firefox looks; Neon adds the `neon` scanline shader, Retro the `retro` pixel font profile. The `hex` sound pack (relay clicks, dial tones, a modem) belongs to the HEX rice.
+GTK / Firefox looks; Neon adds the `neon` scanline shader, Retro the `retro` pixel font profile. The `hex` sound pack (relay clicks, dial tones, a modem) belongs to the HEX rice. Guardian (after the menus of Destiny 2) has eight presets, `Guardian-*`, one per element plus a light one; each brings its own animated cursor theme and the `guardian` font profile (Inter).
 
 **Paper** — sheets of paper instead of panels (torn bottom edge, grain, a strip of tape in the accent colour),
 handwritten [Caveat](https://github.com/googlefonts/caveat) (OFL, bundled in `fonts/`), the `paper` bar skin and the

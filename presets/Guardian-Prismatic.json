@@ -1,0 +1,10 @@
+{
+  "name": "Guardian Prismatic",
+  "name_ru": "Guardian Prismatic",
+  "note": "The Guardian style on the guardian-prismatic theme: pink and blue.",
+  "note_ru": "Стиль Guardian на теме guardian-prismatic: розовый с голубым.",
+  "style": "guardian",
+  "theme": "guardian-prismatic",
+  "wallpaper": "~/.config/omarchy/themes/guardian-prismatic/backgrounds/1-orbit.jpg",
+  "fonts": "guardian"
+}

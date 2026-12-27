@@ -1,0 +1,10 @@
+{
+  "name": "Guardian Neutral",
+  "name_ru": "Guardian Neutral",
+  "note": "The Guardian style on the guardian-neutral theme: white on graphite.",
+  "note_ru": "Стиль Guardian на теме guardian-neutral: белый на графите.",
+  "style": "guardian",
+  "theme": "guardian-neutral",
+  "wallpaper": "~/.config/omarchy/themes/guardian-neutral/backgrounds/1-orbit.jpg",
+  "fonts": "guardian"
+}

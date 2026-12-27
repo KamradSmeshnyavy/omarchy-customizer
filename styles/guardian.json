@@ -1,0 +1,128 @@
+{
+  "name": "Guardian",
+  "name_ru": "Guardian",
+  "note": "Own rice after the menus and HUD of Destiny 2: square tiles, thin white lines with a short thick middle, a wide type, one colour of the element. The bar is the top navigation of the game menu.",
+  "note_ru": "Свой райс по мотивам меню и HUD Destiny 2: прямоугольные плитки, тонкие белые линии с коротким утолщением, крупный гротеск, один цвет стихии. Бар — верхняя навигация меню игры.",
+  "anims": "guardian",
+  "opacity": "guardian",
+  "blur": "guardian",
+  "shader": "off",
+  "hyprGeometry": {
+    "gapsIn": 4,
+    "gapsOut": 10,
+    "borderSize": 1,
+    "rounding": 0,
+    "shadow": false,
+    "noGaps": false,
+    "borderActive": "default",
+    "borderInactive": "default"
+  },
+  "barSkin": "guardian",
+  "barLayout": "guardian",
+  "barTransparent": false,
+  "lock": {
+    "design": "space",
+    "wallpaperBlur": 0,
+    "wallpaperDim": 0.35
+  },
+  "launcher": {
+    "skin": "space",
+    "backdrop": 0.6
+  },
+  "wallpaperFx": {
+    "type": "fade",
+    "duration": 600,
+    "easing": "OutCubic"
+  },
+  "imagePicker": {
+    "style": "space",
+    "cardRadius": 0,
+    "selectedBorder": 1,
+    "dim": 0.5
+  },
+  "widgets": {
+    "widgetStyle": "style",
+    "clockStyle": "big",
+    "network": false,
+    "networkAnchor": "top-left",
+    "media": false,
+    "mediaAnchor": "bottom-left",
+    "dashStyle": "space",
+    "dashFollowBar": false,
+    "dashAttach": "floating",
+    "dashBackground": "background",
+    "dashAlpha": 0.4,
+    "dashRadius": 0,
+    "dashBorder": true,
+    "dashAnimation": "fade",
+    "dashDuration": 550,
+    "home": false,
+    "deck": false,
+    "homeLayout": "auto",
+    "homeCards": "auto",
+    "homeHideWidgets": true,
+    "deckLayout": "auto",
+    "deckCards": "auto",
+    "deckTrigger": "dwell",
+    "settingsPanel": "auto",
+    "powerStyle": "auto",
+    "clipboardPanel": "auto",
+    "term": false,
+    "termAnchor": "top-left",
+    "sysinfoStyle": "rings",
+    "mediaStyle": "default",
+    "weather": false,
+    "overviewStyle": "auto"
+  },
+  "osd": {
+    "osdStyle": "space",
+    "osdFollowBar": true,
+    "osdAttach": "floating",
+    "osdBackground": "background",
+    "osdAlpha": 0.82,
+    "osdRadius": 0,
+    "osdSide": "right",
+    "osdAlign": "center"
+  },
+  "notifications": {
+    "notifyStyle": "stock",
+    "notifyFollowBar": true,
+    "notifyAttach": "floating",
+    "notifyBackground": "background",
+    "notifyAlpha": 0.82,
+    "notifyRadius": 0,
+    "notifyCards": "space",
+    "notifyCorner": "top-right",
+    "notifyWidth": 380
+  },
+  "sounds": {
+    "soundPack": "neon",
+    "windowSounds": false
+  },
+  "glyph": {
+    "glyphEnabled": false,
+    "glyphColor": "foreground",
+    "glyphCriticalColor": "urgent",
+    "glyphDuration": 1100,
+    "glyphThickness": 2.5,
+    "glyphInsetMode": "auto"
+  },
+  "fonts": "guardian",
+  "look": {
+    "texture": "",
+    "elevation": 0,
+    "motion": 1.0,
+    "material": "solid",
+    "cornerScale": 0,
+    "typeface": "shell"
+  },
+  "wallpaperLook": {
+    "look": "color",
+    "pitch": 10,
+    "bright": 100
+  },
+  "theme": {
+    "dark": "guardian-void",
+    "light": "guardian-light"
+  }
+}

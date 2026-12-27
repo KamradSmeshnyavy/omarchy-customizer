@@ -1,0 +1,10 @@
+{
+  "name": "Guardian Strand",
+  "name_ru": "Guardian Strand",
+  "note": "The Guardian style on the guardian-strand theme: green.",
+  "note_ru": "Стиль Guardian на теме guardian-strand: зелёный.",
+  "style": "guardian",
+  "theme": "guardian-strand",
+  "wallpaper": "~/.config/omarchy/themes/guardian-strand/backgrounds/1-orbit.jpg",
+  "fonts": "guardian"
+}

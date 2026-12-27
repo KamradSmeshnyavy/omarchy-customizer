@@ -505,6 +505,33 @@
       ]
     },
     {
+      "id": "guardian",
+      "name": "Guardian",
+      "after": "own",
+      "note": "Own rice after the menus, HUD and cursors of Destiny 2 (unofficial, no game files). Seven elements — Neutral, Solar, Arc, Void, Stasis, Strand, Prismatic — and a light one, each with its own colours, emblem, wallpapers and cursors.",
+      "note_ru": "Свой райс по мотивам меню, HUD и курсоров Destiny 2 (неофициальный, без файлов игры). Семь стихий — Neutral, Solar, Arc, Void, Stasis, Strand, Prismatic — и светлая, у каждой свои цвета, эмблема, обои и курсоры.",
+      "variants": [
+        {
+          "preset": "Guardian-Void",
+          "name": "Guardian",
+          "name_ru": "Guardian"
+        }
+      ],
+      "dynamic": {
+        "wallhaven": "destiny 2 landscape"
+      },
+      "profiles": [
+        "Guardian-Void",
+        "Guardian-Solar",
+        "Guardian-Arc",
+        "Guardian-Stasis",
+        "Guardian-Strand",
+        "Guardian-Prismatic",
+        "Guardian-Neutral",
+        "Guardian-Light"
+      ]
+    },
+    {
       "id": "caelestia",
       "name": "Caelestia",
       "after": "caelestia-dots/shell (GPL-3.0), AyushKr2003/omacale (GPL-3.0)",

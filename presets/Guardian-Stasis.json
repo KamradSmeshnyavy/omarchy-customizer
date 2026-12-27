@@ -1,0 +1,10 @@
+{
+  "name": "Guardian Stasis",
+  "name_ru": "Guardian Stasis",
+  "note": "The Guardian style on the guardian-stasis theme: cold blue, ice.",
+  "note_ru": "Стиль Guardian на теме guardian-stasis: холодный синий, лёд.",
+  "style": "guardian",
+  "theme": "guardian-stasis",
+  "wallpaper": "~/.config/omarchy/themes/guardian-stasis/backgrounds/1-orbit.jpg",
+  "fonts": "guardian"
+}

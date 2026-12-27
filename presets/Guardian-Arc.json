@@ -1,0 +1,10 @@
+{
+  "name": "Guardian Arc",
+  "name_ru": "Guardian Arc",
+  "note": "The Guardian style on the guardian-arc theme: cyan, a planet in a storm.",
+  "note_ru": "Стиль Guardian на теме guardian-arc: голубой, планета в грозе.",
+  "style": "guardian",
+  "theme": "guardian-arc",
+  "wallpaper": "~/.config/omarchy/themes/guardian-arc/backgrounds/1-orbit.jpg",
+  "fonts": "guardian"
+}

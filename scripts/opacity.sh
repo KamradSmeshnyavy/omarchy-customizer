@@ -36,6 +36,7 @@ PRESETS=(
     "mono-blur 0.80 0.72"
     "wired   0.92 0.85"
     "hex     0.95 0.88"
+    "guardian 0.94 0.88"
 )
 DEFAULT=subtle
 
