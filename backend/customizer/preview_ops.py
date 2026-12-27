@@ -246,7 +246,8 @@ def window_overrides_lua():
 def restore():
     out = []
     if fsutil.nonempty(state.ANIM_ACTIVE):
-        sh(["hyprctl", "eval", fsutil.read_text(state.ANIM_ACTIVE) or ""])
+        # перевод строки впереди: код, который начинается с «-- комментарий», hyprctl принимает за ключ и печатает справку
+        sh(["hyprctl", "eval", "\n" + (fsutil.read_text(state.ANIM_ACTIVE) or "")])
     if fsutil.nonempty(HYPR_STATE / "opacity"):
         out.append(sh([str(state.OPACITY), "restore"], quiet=False)[1])
     if fsutil.nonempty(HYPR_STATE / "blur"):
