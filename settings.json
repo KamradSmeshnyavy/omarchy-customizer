@@ -1137,9 +1137,10 @@
             "voyage",
             "table",
             "modern",
-            "tree"
+            "tree",
+            "loadouts"
           ],
-          "label": "Workspace overview — auto (by the rice) · grid (workspaces with live windows, drag to move) · starmap (3D star map: a galaxy of your workspaces and an uncharted belt, windows are planets; route or free flight) · voyage (the star map of elifouts as it is: take off from the land, fly freely with the mouse and WASD, land on a planet; Space's default) · tree (tmux choose-tree: workspaces, windows and tmux windows with a preview; default of HEX)"
+          "label": "Workspace overview — auto (by the rice) · grid (workspaces with live windows, drag to move) · starmap (3D star map: a galaxy of your workspaces and an uncharted belt, windows are planets; route or free flight) · voyage (the star map of elifouts as it is: take off from the land, fly freely with the mouse and WASD, land on a planet; Space's default) · tree (tmux choose-tree: workspaces, windows and tmux windows with a preview; default of HEX) · loadouts (Destiny 2 loadouts: a tile per workspace, live preview, its windows; default of Guardian)"
         },
         {
           "key": "bootIntro",
@@ -1181,9 +1182,30 @@
             "angelos",
             "mono",
             "wired",
-            "hex"
+            "hex",
+            "guardian"
           ],
-          "label": "Super+M panel — auto (by the rice) · drawer (DOT-MATRIX settings drawer) · quick (Quick from glyph-rice: Wi-Fi / Bluetooth lists, tiles, recording) · surface (the Hub of surface-dots: toggles, sliders, Wi-Fi / Bluetooth / sound lists, player, calendar, notifications) · unit3 (the NieR radial control center of Unit-3: Wi-Fi / Bluetooth, sound, file sharing, notifications; WASD / arrows) · bruteon (sticker board) · yami (pixel terminal) · cozytile (shelf of tabs) · rumda (caramel capsule) · glassring (Vitreus glass ring) · instrument (DOT-MATRIX instrument panel) · hex (console of HEX: modules, options, typed commands)"
+          "label": "Super+M panel — auto (by the rice) · drawer (DOT-MATRIX settings drawer) · quick (Quick from glyph-rice: Wi-Fi / Bluetooth lists, tiles, recording) · surface (the Hub of surface-dots: toggles, sliders, Wi-Fi / Bluetooth / sound lists, player, calendar, notifications) · unit3 (the NieR radial control center of Unit-3: Wi-Fi / Bluetooth, sound, file sharing, notifications; WASD / arrows) · bruteon (sticker board) · yami (pixel terminal) · cozytile (shelf of tabs) · rumda (caramel capsule) · glassring (Vitreus glass ring) · instrument (DOT-MATRIX instrument panel) · hex (console of HEX: modules, options, typed commands) · guardian (the character screen of Destiny 2: tiles with item tooltips)"
+        },
+        {
+          "key": "gdFigure",
+          "type": "enum",
+          "values": [
+            "core",
+            "emblem",
+            "laptop"
+          ],
+          "label": "Guardian: figure in the middle of Super+M — core (faceted core) · emblem (sign of the element) · laptop; the S key there switches it too"
+        },
+        {
+          "key": "gdHud",
+          "type": "enum",
+          "values": [
+            "empty",
+            "always",
+            "off"
+          ],
+          "label": "Guardian: HUD on the desktop — empty (only on an empty workspace) · always (under the windows too) · off. While it is on, the corner widgets are hidden"
         },
         {
           "key": "deckDim",
@@ -2073,7 +2095,8 @@
             "angelos",
             "mono",
             "wired",
-            "hex"
+            "hex",
+            "guardian"
           ],
           "label": "Dashboard: style"
         },
