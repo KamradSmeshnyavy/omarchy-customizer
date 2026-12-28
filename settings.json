@@ -1178,9 +1178,10 @@
             "glyph",
             "cassini",
             "cozytile",
-            "dial"
+            "dial",
+            "nodes"
           ],
-          "label": "Power menu — auto (by the rice) · edge (strip at the screen edge) · glyph (column of Doto words and an uptime ring, from glyph-rice) · cassini (serif list next to a Cassini photo of Saturn, from surface-dots) · cozytile (five big icons on the wallpaper, after Cozytile) · dial (actions on a ring, hold to confirm the dangerous ones; Modern's default)"
+          "label": "Power menu — auto (by the rice) · edge (strip at the screen edge) · glyph (column of Doto words and an uptime ring, from glyph-rice) · cassini (serif list next to a Cassini photo of Saturn, from surface-dots) · cozytile (five big icons on the wallpaper, after Cozytile) · dial (actions on a ring, hold to confirm the dangerous ones; Modern's default) · nodes (a page of the Nodes centre: dotted icons, a second press confirms)"
         },
         {
           "key": "starmapNav",
@@ -1301,9 +1302,10 @@
             "mono",
             "wired",
             "hex",
-            "guardian"
+            "guardian",
+            "nodes"
           ],
-          "label": "Super+M panel — auto (by the rice) · drawer (DOT-MATRIX settings drawer) · quick (Quick from glyph-rice: Wi-Fi / Bluetooth lists, tiles, recording) · surface (the Hub of surface-dots: toggles, sliders, Wi-Fi / Bluetooth / sound lists, player, calendar, notifications) · unit3 (the NieR radial control center of Unit-3: Wi-Fi / Bluetooth, sound, file sharing, notifications; WASD / arrows) · bruteon (sticker board) · yami (pixel terminal) · cozytile (shelf of tabs) · rumda (caramel capsule) · glassring (Vitreus glass ring) · instrument (DOT-MATRIX instrument panel) · hex (console of HEX: modules, options, typed commands) · guardian (the character screen of Destiny 2: tiles with item tooltips)"
+          "label": "Super+M panel — auto (by the rice) · drawer (DOT-MATRIX settings drawer) · quick (Quick from glyph-rice: Wi-Fi / Bluetooth lists, tiles, recording) · surface (the Hub of surface-dots: toggles, sliders, Wi-Fi / Bluetooth / sound lists, player, calendar, notifications) · unit3 (the NieR radial control center of Unit-3: Wi-Fi / Bluetooth, sound, file sharing, notifications; WASD / arrows) · bruteon (sticker board) · yami (pixel terminal) · cozytile (shelf of tabs) · rumda (caramel capsule) · glassring (Vitreus glass ring) · instrument (DOT-MATRIX instrument panel) · hex (console of HEX: modules, options, typed commands) · guardian (the character screen of Destiny 2: tiles with item tooltips) · nodes (the centre of Nodes with every panel open)"
         },
         {
           "key": "gdFigure",
@@ -1608,6 +1610,15 @@
           "short": "Notes folder"
         },
         {
+          "key": "ndZones",
+          "type": "text",
+          "default": "New_York London Dubai Tokyo",
+          "label": "Nodes: cities of the world clock on the dashboard, names from the time zone list, up to four",
+          "rice": "nodes",
+          "group": "Tools",
+          "short": "World clock cities"
+        },
+        {
           "key": "ndEdgeVol",
           "type": "bool",
           "default": true,
@@ -1757,6 +1768,15 @@
           "rice": "nodes",
           "group": "Music",
           "short": "Romaji"
+        },
+        {
+          "key": "ndPlayLyrics",
+          "type": "bool",
+          "default": true,
+          "label": "Nodes: the player shows the lyrics below",
+          "rice": "nodes",
+          "group": "Music",
+          "short": "Player: lyrics"
         },
         {
           "key": "ndStoryBeat",
@@ -2730,7 +2750,8 @@
             "mono",
             "wired",
             "hex",
-            "guardian"
+            "guardian",
+            "nodes"
           ],
           "label": "Dashboard: style"
         },

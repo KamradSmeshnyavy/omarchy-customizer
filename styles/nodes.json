@@ -47,7 +47,7 @@
     "networkAnchor": "top-left",
     "media": false,
     "mediaAnchor": "bottom-left",
-    "dashStyle": "space",
+    "dashStyle": "nodes",
     "dashFollowBar": false,
     "dashAttach": "floating",
     "dashBackground": "background",
