@@ -11,6 +11,7 @@
 #   retro    — 8-битные квадраты, свои мотивы             neon   — синт-пила с проходом фильтра, хорус
 #   hex      — щелчки реле, тональный набор, модем
 #   nodes    — сухие щелчки и писк точечного табло; ещё tick и toggle — шаг и нажатие в его окнах
+#   nodes-video — то же ближе к видео, по которому сделан Nodes: частоты и затухание сняты с двух его звуков, синтез свой
 import os
 import subprocess
 import sys
@@ -21,7 +22,7 @@ import numpy as np
 
 SR = 48000
 EVENTS = ("open", "close", "switch", "special", "fullscreen", "lock", "power", "menu", "notify", "critical", "volume")
-EXTRA = {"nodes": ("tick", "toggle")}
+EXTRA = {"nodes": ("tick", "toggle"), "nodes-video": ("tick", "toggle")}
 RNG = np.random.default_rng(20261104)
 
 
@@ -359,9 +360,39 @@ def nodes(ev):
     }[ev]
 
 
+def nodes_video(ev):
+    """Nodes, ближе к видео: мягкие ноты 330 и 440 Гц с тихой октавой и щелчок 2143 Гц с глухим ударом 90 Гц."""
+    def soft(f, d, a=1.0, tau=0.027):        # −31 → −40 дБ за 40 мс, октава тише на 19 дБ
+        t = t_(d)
+        e = np.exp(-t / tau) * np.clip(t / 0.003, 0, 1) * np.clip((d - t) / 0.004, 0, 1)
+        return (sine(f, d) + 0.11 * sine(note(f) * 2, d)) * e * a
+
+    def click(f=2143, a=1.0, body=90, d=0.05):
+        t = t_(d)
+        return (sine(f, d) * np.exp(-t / 0.0095) + 0.19 * sine(body, d) * np.exp(-t / 0.04)
+                + 0.5 * band(noise(d), 200, 6000) * np.exp(-t / 0.004)) * np.clip(t / 0.0008, 0, 1) * a
+
+    up, down = (330, 440), (440, 330)
+    return {
+        "tick": click(a=0.8),
+        "toggle": seq(click(1700, 0.9, 110), (click(2143, 0.6), 0.045)),
+        "menu": seq(soft(up[0], 0.04), (soft(up[1], 0.085), 0.036)),
+        "close": seq(soft(down[0], 0.04), (soft(down[1], 0.085), 0.036)),
+        "open": seq(soft(440, 0.04, 0.9), (soft(587, 0.08, 0.9), 0.036)),
+        "switch": seq(click(1700, 0.8), (soft(440, 0.05, 0.5), 0.012)),
+        "special": seq(soft(330, 0.04), (soft(440, 0.04), 0.036), (soft(587, 0.085), 0.072)),
+        "fullscreen": seq(soft(220, 0.05), (soft(330, 0.09), 0.04)),
+        "lock": seq(soft(440, 0.045), (soft(330, 0.045), 0.04), (soft(220, 0.12, tau=0.045), 0.08), (click(1500, 0.5, 80), 0.15)),
+        "power": seq(soft(587, 0.08), (soft(440, 0.08), 0.075), (soft(330, 0.08), 0.15), (soft(220, 0.22, tau=0.07), 0.225)),
+        "notify": seq(soft(440, 0.07), (soft(660, 0.14, tau=0.045), 0.07)),
+        "critical": seq(*[(soft(f, 0.07, 1.0, 0.04), i * 0.085) for i, f in enumerate((660, 440, 660, 440))]),
+        "volume": click(2143, 0.7),
+    }[ev]
+
+
 PACKS = {"flat": flat, "glass": glass, "fluent": fluent, "paper": paper,
-         "neumorph": neumorph, "brutal": brutal, "retro": retro, "neon": neon, "hex": hexa, "nodes": nodes}
-PEAK = {"brutal": 0.55, "neon": 0.5, "retro": 0.45, "hex": 0.5, "nodes": 0.45}
+         "neumorph": neumorph, "brutal": brutal, "retro": retro, "neon": neon, "hex": hexa, "nodes": nodes, "nodes-video": nodes_video}
+PEAK = {"brutal": 0.55, "neon": 0.5, "retro": 0.45, "hex": 0.5, "nodes": 0.45, "nodes-video": 0.5}
 
 
 def write_ogg(x, path, tmp):

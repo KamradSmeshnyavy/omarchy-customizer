@@ -127,6 +127,7 @@ _PACK_DESC = {
     "retro": "Retro 9x: 8-bit square-wave chiptune motifs", "neon": "Neon: synth saw with a filter sweep",
     "hex": "HEX: relay clicks, dial tones and a modem carrier",
     "nodes": "Nodes: dry ticks and dotted-display blips",
+    "nodes-video": "Nodes, closer to the video: soft 330 and 440 Hz notes and a click with a low thump",
 }
 
 

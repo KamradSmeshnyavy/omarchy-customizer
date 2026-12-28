@@ -101,6 +101,6 @@ This project includes or is based on:
 - animations/caelestia.lua — window animations of caelestia-dots (https://github.com/caelestia-dots/caelestia,
   hypr/hyprland/animations.lua), GPL-3.0.
 
-- Nodes (`styles/nodes.json`, `presets/Nodes-*.json`, `animations/nodes.lua`, `hypr/tape.lua`, sounds/nodes): own work; look and
+- Nodes (`styles/nodes.json`, `presets/Nodes-*.json`, `animations/nodes.lua`, `hypr/tape.lua`, sounds/nodes, sounds/nodes-video): own work; look and
   behaviour after a video on r/unixporn by u/Sturdy_Individual (https://www.reddit.com/r/unixporn/comments/1yu19jk/; the
   configs are not published). The sounds are synthesised by scripts/sound-pack.py.
