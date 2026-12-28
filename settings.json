@@ -1242,9 +1242,22 @@
             "modern",
             "tree",
             "loadouts",
-            "nodes"
+            "nodes",
+            "niri"
           ],
-          "label": "Workspace overview — auto (by the rice) · grid (workspaces with live windows, drag to move) · starmap (3D star map: a galaxy of your workspaces and an uncharted belt, windows are planets; route or free flight) · voyage (the star map of elifouts as it is: take off from the land, fly freely with the mouse and WASD, land on a planet; Space's default) · tree (tmux choose-tree: workspaces, windows and tmux windows with a preview; default of HEX) · loadouts (Destiny 2 loadouts: a tile per workspace, live preview, its windows; default of Guardian) · nodes (cards on tree lines with live windows, scratchpads below, type to filter; only with the Nodes rice)"
+          "label": "Workspace overview — auto (by the rice) · grid (workspaces with live windows, drag to move) · starmap (3D star map: a galaxy of your workspaces and an uncharted belt, windows are planets; route or free flight) · voyage (the star map of elifouts as it is: take off from the land, fly freely with the mouse and WASD, land on a planet; Space's default) · tree (tmux choose-tree: workspaces, windows and tmux windows with a preview; default of HEX) · loadouts (Destiny 2 loadouts: a tile per workspace, live preview, its windows; default of Guardian) · nodes (cards on tree lines with live windows, scratchpads below, type to filter; only with the Nodes rice) · niri (zooms out over the whole strip and the stacked workspaces; turned on by the niri mode)"
+        },
+        {
+          "key": "niriZoom",
+          "type": "num",
+          "min": 0.25,
+          "max": 0.75,
+          "step": 0.05,
+          "default": 0.5,
+          "label": "Niri overview: how small a workspace gets",
+          "rice": "nodes",
+          "group": "Niri mode",
+          "short": "Overview scale"
         },
         {
           "key": "bootIntro",
@@ -1371,6 +1384,81 @@
           "rice": "nodes",
           "group": "Moving windows",
           "short": "Square at the pointer"
+        },
+        {
+          "key": "ndRingHide",
+          "type": "bool",
+          "default": true,
+          "label": "Nodes: hide the pointer itself while the square is shown",
+          "rice": "nodes",
+          "group": "Moving windows",
+          "short": "Hide the pointer"
+        },
+        {
+          "key": "ndRingSize",
+          "type": "num",
+          "min": 30,
+          "max": 160,
+          "step": 2,
+          "default": 68,
+          "label": "Nodes: size of the square at the pointer",
+          "rice": "nodes",
+          "group": "Moving windows",
+          "short": "Square size"
+        },
+        {
+          "key": "ndRingLine",
+          "type": "num",
+          "min": 1,
+          "max": 6,
+          "step": 1,
+          "default": 2,
+          "label": "Nodes: line thickness of the square at the pointer",
+          "rice": "nodes",
+          "group": "Moving windows",
+          "short": "Square line"
+        },
+        {
+          "key": "ndRingPop",
+          "type": "num",
+          "min": 0,
+          "max": 500,
+          "step": 20,
+          "default": 140,
+          "label": "Nodes: how fast the square appears (0 — at once)",
+          "rice": "nodes",
+          "group": "Moving windows",
+          "short": "Square pop-in"
+        },
+        {
+          "key": "ndDodge",
+          "type": "bool",
+          "default": true,
+          "label": "Nodes: a pinned window (Super+O) moves away from the pointer; hold ALT to reach it",
+          "rice": "nodes",
+          "group": "Moving windows",
+          "short": "Pinned window dodges"
+        },
+        {
+          "key": "ndOverRow",
+          "type": "num",
+          "min": 4,
+          "max": 8,
+          "step": 1,
+          "default": 5,
+          "label": "Nodes: workspaces per row in the overview",
+          "rice": "nodes",
+          "group": "Overview",
+          "short": "Workspaces per row"
+        },
+        {
+          "key": "ndOverLive",
+          "type": "bool",
+          "default": true,
+          "label": "Nodes: live windows in the overview; off — one still picture per window, lighter",
+          "rice": "nodes",
+          "group": "Overview",
+          "short": "Live previews"
         },
         {
           "key": "ndTicks",
@@ -1527,6 +1615,18 @@
           "rice": "nodes",
           "group": "Tools",
           "short": "Volume at the left edge"
+        },
+        {
+          "key": "ndSwipeVol",
+          "type": "num",
+          "min": 0,
+          "max": 3,
+          "step": 0.25,
+          "default": 1,
+          "label": "Nodes: volume with SUPER and four fingers up or down — speed (0 — off)",
+          "rice": "nodes",
+          "group": "Tools",
+          "short": "Volume swipe"
         },
         {
           "key": "ndSounds",
@@ -3589,6 +3689,36 @@
           "rice": "nodes",
           "group": "Tape layout",
           "short": "Side window height"
+        },
+        {
+          "key": "windowNiriWidth",
+          "type": "num",
+          "min": 0.3,
+          "max": 1,
+          "step": 0.05,
+          "default": 0.5,
+          "label": "Niri mode (Super+Ctrl+Alt+P): width of a new column",
+          "rice": "nodes",
+          "group": "Niri mode",
+          "short": "Column width"
+        },
+        {
+          "key": "windowNiriFill",
+          "type": "bool",
+          "default": true,
+          "label": "Niri mode: a lone column fills the screen",
+          "rice": "nodes",
+          "group": "Niri mode",
+          "short": "Lone column fills"
+        },
+        {
+          "key": "windowNiriCenter",
+          "type": "bool",
+          "default": false,
+          "label": "Niri mode: the focused column always stays in the middle",
+          "rice": "nodes",
+          "group": "Niri mode",
+          "short": "Focus in the middle"
         }
       ]
     },

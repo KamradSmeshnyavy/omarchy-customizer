@@ -211,6 +211,16 @@ geometry (a style writes its geometry there too), with a live mini-screen previe
 layout of the enabled widgets on a mini desktop and marks overlapping ones in red. The overlay opens on a given tab
 with a payload: `omarchy-shell shell toggle kamradsmeshnyavy.customizer '{"category":"windows"}'`.
 
+**Niri mode** (`hypr/niri.lua`): workspaces become a stack of endless strips of columns, on Hyprland's own `scrolling` layout, with niri-like
+keys, four-finger gestures and an overview (`overviewStyle: "niri"` of the desktop widgets). Loaded by `hypr/customizer.lua`; bind it yourself:
+
+```lua
+o.bind("SUPER + CTRL + ALT + P", "Niri mode", function() Niri.toggle() end)
+```
+
+The state is `~/.local/state/omarchy/niri`; turning the mode off reloads Hyprland, so your own keys and gestures come back. If you have your own
+four-finger gestures, list their directions before the hook: `gestures_4 = { "horizontal", "up", "down" }`. Settings: Windows → Layout.
+
 ## Styles
 
 Theme = colours and wallpaper, **style** = form, preset = theme + style + wallpaper. A style is a preset file

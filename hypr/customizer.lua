@@ -231,6 +231,11 @@ if exists(anims) then
 	dofile(anims)
 end
 
+-- Режим niri (hypr/niri.lua) — после клавиш райса и анимаций: пока он включён, его клавиши и движение столов важнее
+if exists(plugin .. "/hypr/niri.lua") then
+	dofile(plugin .. "/hypr/niri.lua")
+end
+
 -- Blur behind the Customizer overlay itself.
 hl.layer_rule({ match = { namespace = "omarchy-customizer" }, blur = true, ignore_alpha = 0.6 })
 
