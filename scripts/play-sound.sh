@@ -26,7 +26,7 @@ fi
 
 # Throttle rapid events (held volume keys or window/workspace bursts).
 case "$event" in
-audio-volume-change | volume | open | close | switch | special | fullscreen)
+audio-volume-change | volume | open | close | switch | special | fullscreen | tick)
   stamp=${XDG_RUNTIME_DIR:-/tmp}/omarchy-sound-$event
   now=$(date +%s%3N)
   last=0

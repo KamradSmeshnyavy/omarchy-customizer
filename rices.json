@@ -532,6 +532,24 @@
       ]
     },
     {
+      "id": "nodes",
+      "name": "Nodes",
+      "after": "u/Sturdy_Individual",
+      "note": "After a video on r/unixporn whose configs are not published: no bar, everything appears around the centre of the screen. Measured from the frames, own code.",
+      "note_ru": "По видео с r/unixporn, конфиги которого не выложены: без бара, всё появляется вокруг центра экрана. Размеры сняты с кадров, код свой.",
+      "variants": [
+        {
+          "preset": "Nodes-Dark",
+          "name": "Nodes",
+          "name_ru": "Nodes"
+        }
+      ],
+      "profiles": [
+        "Nodes-Dark",
+        "Nodes-Light"
+      ]
+    },
+    {
       "id": "caelestia",
       "name": "Caelestia",
       "after": "caelestia-dots/shell (GPL-3.0), AyushKr2003/omacale (GPL-3.0)",

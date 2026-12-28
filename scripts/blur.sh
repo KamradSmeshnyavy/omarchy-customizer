@@ -39,6 +39,7 @@ PRESETS=(
     "wired    3  1 0.16 0.000"
     "hex      4  2 0.00 0.000"
     "guardian 8  3 0.10 0.000"
+    "nodes    0  1 0.00 0.000"
 )
 DEFAULT=medium
 

@@ -1,0 +1,10 @@
+{
+  "name": "Nodes Light",
+  "name_ru": "Nodes Light",
+  "note": "The Nodes style on the white theme (the video has none, picked here).",
+  "note_ru": "Стиль Nodes на белой теме (на видео её нет, подобрана здесь).",
+  "style": "nodes",
+  "theme": "nodes-light",
+  "wallpaper": "~/.config/omarchy/themes/nodes-light/backgrounds/1-plain.png",
+  "fonts": "nodes"
+}

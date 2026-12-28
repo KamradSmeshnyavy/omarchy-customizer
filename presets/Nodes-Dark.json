@@ -1,0 +1,10 @@
+{
+  "name": "Nodes Dark",
+  "name_ru": "Nodes Dark",
+  "note": "The Nodes style as in the video: greys, black plates and one orange.",
+  "note_ru": "Стиль Nodes как на видео: серое, чёрные плашки и один оранжевый.",
+  "style": "nodes",
+  "theme": "nodes-dark",
+  "wallpaper": "~/.config/omarchy/themes/nodes-dark/backgrounds/1-plain.png",
+  "fonts": "nodes"
+}

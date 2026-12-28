@@ -126,6 +126,7 @@ _PACK_DESC = {
     "neumorph": "Neumorphism: muted soft thuds", "brutal": "Brutalism: hard clicks and low thumps",
     "retro": "Retro 9x: 8-bit square-wave chiptune motifs", "neon": "Neon: synth saw with a filter sweep",
     "hex": "HEX: relay clicks, dial tones and a modem carrier",
+    "nodes": "Nodes: dry ticks and dotted-display blips",
 }
 
 

@@ -36,6 +36,14 @@ This project includes or is based on:
   SIL Open Font License 1.1, Copyright 2020 The Inter Project Authors (fonts/guardian/OFL-Inter.txt).
   Interface typeface of the Guardian style (fonts/guardian/Inter[opsz,wght].ttf), unmodified.
 
+- IBM Plex Sans — https://github.com/IBM/plex
+  SIL Open Font License 1.1, Copyright © 2017 IBM Corp. (fonts/nodes/OFL-IBMPlexSans.txt).
+  Interface typeface of the Nodes style (fonts/nodes/IBMPlexSans[wdth,wght].ttf), unmodified.
+
+- DotMatrix — https://github.com/Gissio/font_DotMatrix
+  SIL Open Font License 1.1, Copyright 2026 The DotMatrix Project Authors (fonts/nodes/OFL-DotMatrix.txt).
+  Terminal typeface of the Nodes style (fonts/nodes/DotMatrixCode-*.otf), unmodified.
+
 - Forum — https://fonts.google.com/specimen/Forum
   SIL Open Font License 1.1, Copyright 2011 Denis Masharov (fonts/guardian/OFL-Forum.txt).
   Display typeface of the Guardian style (fonts/guardian/Forum-Regular.ttf), unmodified.
@@ -92,3 +100,7 @@ This project includes or is based on:
 
 - animations/caelestia.lua — window animations of caelestia-dots (https://github.com/caelestia-dots/caelestia,
   hypr/hyprland/animations.lua), GPL-3.0.
+
+- Nodes (`styles/nodes.json`, `presets/Nodes-*.json`, `animations/nodes.lua`, `hypr/tape.lua`, sounds/nodes): own work; look and
+  behaviour after a video on r/unixporn by u/Sturdy_Individual (https://www.reddit.com/r/unixporn/comments/1yu19jk/; the
+  configs are not published). The sounds are synthesised by scripts/sound-pack.py.

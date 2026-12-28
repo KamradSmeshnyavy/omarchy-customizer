@@ -139,6 +139,8 @@ hook from your Hyprland config (e.g. at the end of `~/.config/hypr/looknfeel.lua
 dofile(os.getenv("HOME") .. "/.config/omarchy/plugins/kamradsmeshnyavy.customizer/hypr/customizer.lua")
 ```
 
+The hook also loads `keys.lua` of the current theme, if there is one: the key bindings of a rice. They win over your own and go away with the theme.
+
 The scripts work on their own too — bind them if you like:
 
 ```lua
@@ -225,7 +227,7 @@ omarchy-drawer-notifications.
 
 **Neumorphism, Brutalism, Retro 9x, Neon** — panels drawn with their own material (soft relief, thick border
 with a hard shadow, 3D bevel, accent glow), matching bar skins (`soft`, `brutal`, `bevel`, `neon`), theme pairs, sound packs,
-GTK / Firefox looks; Neon adds the `neon` scanline shader, Retro the `retro` pixel font profile. The `hex` sound pack (relay clicks, dial tones, a modem) belongs to the HEX rice. Guardian (after the menus of Destiny 2) has eight presets, `Guardian-*`, one per element plus a light one; each brings its own animated cursor theme and the `guardian` font profile (Inter).
+GTK / Firefox looks; Neon adds the `neon` scanline shader, Retro the `retro` pixel font profile. The `hex` sound pack (relay clicks, dial tones, a modem) belongs to the HEX rice, `nodes` (dry ticks, display blips) to Nodes. Guardian (after the menus of Destiny 2) has eight presets, `Guardian-*`, one per element plus a light one; each brings its own animated cursor theme and the `guardian` font profile (Inter). Nodes (after a video on r/unixporn, own code) has two presets, `Nodes-Dark` and `Nodes-Light`, and the `nodes` font profile: IBM Plex Sans in the shell, DotMatrix Code by Gissio in the terminal; the lock screen, the volume, the menu and the settings sheet change with it.
 
 **Paper** — sheets of paper instead of panels (torn bottom edge, grain, a strip of tape in the accent colour),
 handwritten [Caveat](https://github.com/googlefonts/caveat) (OFL, bundled in `fonts/`), the `paper` bar skin and the

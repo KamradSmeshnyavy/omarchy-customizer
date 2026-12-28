@@ -430,13 +430,19 @@
             "right",
             "bottom"
           ],
-          "label": "Caelestia: bar edge"
+          "label": "Caelestia: bar edge",
+          "rice": "caelestia",
+          "group": "Frame and bar",
+          "short": "Bar edge"
         },
         {
           "key": "bar.persistent",
           "type": "bool",
           "default": true,
-          "label": "Caelestia: bar always visible (off — slides out on hover)"
+          "label": "Caelestia: bar always visible (off — slides out on hover)",
+          "rice": "caelestia",
+          "group": "Frame and bar",
+          "short": "Bar always visible"
         },
         {
           "key": "appearance.scale.ui",
@@ -445,7 +451,10 @@
           "max": 1.4,
           "step": 0.05,
           "default": 0.85,
-          "label": "Caelestia: size of the bar and panels"
+          "label": "Caelestia: size of the bar and panels",
+          "rice": "caelestia",
+          "group": "Frame and bar",
+          "short": "Size"
         },
         {
           "key": "border.thickness",
@@ -454,7 +463,10 @@
           "max": 40,
           "step": 1,
           "default": 10,
-          "label": "Caelestia: frame thickness"
+          "label": "Caelestia: frame thickness",
+          "rice": "caelestia",
+          "group": "Frame and bar",
+          "short": "Frame thickness"
         },
         {
           "key": "border.rounding",
@@ -463,7 +475,10 @@
           "max": 60,
           "step": 1,
           "default": 25,
-          "label": "Caelestia: frame rounding"
+          "label": "Caelestia: frame rounding",
+          "rice": "caelestia",
+          "group": "Frame and bar",
+          "short": "Frame rounding"
         },
         {
           "key": "border.smoothing",
@@ -472,25 +487,37 @@
           "max": 60,
           "step": 2,
           "default": 20,
-          "label": "Caelestia: how far drawers melt into the frame"
+          "label": "Caelestia: how far drawers melt into the frame",
+          "rice": "caelestia",
+          "group": "Frame and bar",
+          "short": "Melting into the frame"
         },
         {
           "key": "appearance.transparency.enabled",
           "type": "bool",
           "default": false,
-          "label": "Caelestia: translucent panels"
+          "label": "Caelestia: translucent panels",
+          "rice": "caelestia",
+          "group": "Frame and bar",
+          "short": "Translucent panels"
         },
         {
           "key": "glass.enabled",
           "type": "bool",
           "default": false,
-          "label": "Caelestia: glass frame and panels"
+          "label": "Caelestia: glass frame and panels",
+          "rice": "caelestia",
+          "group": "Frame and bar",
+          "short": "Glass"
         },
         {
           "key": "liquid.enabled",
           "type": "bool",
           "default": false,
-          "label": "Caelestia: liquid motion (springs and drops)"
+          "label": "Caelestia: liquid motion (springs and drops)",
+          "rice": "caelestia",
+          "group": "Frame and bar",
+          "short": "Liquid motion"
         },
         {
           "key": "appearance.animScale",
@@ -499,7 +526,10 @@
           "max": 3,
           "step": 0.1,
           "default": 1,
-          "label": "Caelestia: animation length"
+          "label": "Caelestia: animation length",
+          "rice": "caelestia",
+          "group": "Frame and bar",
+          "short": "Animation length"
         },
         {
           "section": "Caelestia: bar modules"
@@ -511,7 +541,10 @@
             "shapes",
             "numbers"
           ],
-          "label": "Caelestia: workspaces"
+          "label": "Caelestia: workspaces",
+          "rice": "caelestia",
+          "group": "Bar modules",
+          "short": "Workspaces"
         },
         {
           "key": "bar.workspaces.shown",
@@ -520,67 +553,100 @@
           "max": 10,
           "step": 1,
           "default": 5,
-          "label": "Caelestia: number of workspaces shown"
+          "label": "Caelestia: number of workspaces shown",
+          "rice": "caelestia",
+          "group": "Bar modules",
+          "short": "Workspaces shown"
         },
         {
           "key": "bar.workspaces.showWindows",
           "type": "bool",
           "default": true,
-          "label": "Caelestia: window icons on workspaces"
+          "label": "Caelestia: window icons on workspaces",
+          "rice": "caelestia",
+          "group": "Bar modules",
+          "short": "Window icons"
         },
         {
           "key": "bar.activeWindow.enabled",
           "type": "bool",
           "default": true,
-          "label": "Caelestia: active window title"
+          "label": "Caelestia: active window title",
+          "rice": "caelestia",
+          "group": "Bar modules",
+          "short": "Active window title"
         },
         {
           "key": "bar.apps.enabled",
           "type": "bool",
           "default": false,
-          "label": "Caelestia: running apps (taskbar)"
+          "label": "Caelestia: running apps (taskbar)",
+          "rice": "caelestia",
+          "group": "Bar modules",
+          "short": "Running apps"
         },
         {
           "key": "bar.tray.enabled",
           "type": "bool",
           "default": true,
-          "label": "Caelestia: tray"
+          "label": "Caelestia: tray",
+          "rice": "caelestia",
+          "group": "Bar modules",
+          "short": "Tray"
         },
         {
           "key": "bar.clock.enabled",
           "type": "bool",
           "default": true,
-          "label": "Caelestia: clock"
+          "label": "Caelestia: clock",
+          "rice": "caelestia",
+          "group": "Bar modules",
+          "short": "Clock"
         },
         {
           "key": "bar.clock.showDate",
           "type": "bool",
           "default": false,
-          "label": "Caelestia: date under the clock"
+          "label": "Caelestia: date under the clock",
+          "rice": "caelestia",
+          "group": "Bar modules",
+          "short": "Date under the clock"
         },
         {
           "key": "bar.status.audio",
           "type": "bool",
           "default": false,
-          "label": "Caelestia: volume icon"
+          "label": "Caelestia: volume icon",
+          "rice": "caelestia",
+          "group": "Bar modules",
+          "short": "Volume icon"
         },
         {
           "key": "bar.status.battery",
           "type": "bool",
           "default": true,
-          "label": "Caelestia: battery icon"
+          "label": "Caelestia: battery icon",
+          "rice": "caelestia",
+          "group": "Bar modules",
+          "short": "Battery icon"
         },
         {
           "key": "bar.logo",
           "type": "bool",
           "default": true,
-          "label": "Caelestia: logo button"
+          "label": "Caelestia: logo button",
+          "rice": "caelestia",
+          "group": "Bar modules",
+          "short": "Logo button"
         },
         {
           "key": "bar.power",
           "type": "bool",
           "default": true,
-          "label": "Caelestia: power button"
+          "label": "Caelestia: power button",
+          "rice": "caelestia",
+          "group": "Bar modules",
+          "short": "Power button"
         },
         {
           "section": "Caelestia: desktop"
@@ -589,13 +655,19 @@
           "key": "background.desktopClock.enabled",
           "type": "bool",
           "default": false,
-          "label": "Caelestia: clock on the desktop"
+          "label": "Caelestia: clock on the desktop",
+          "rice": "caelestia",
+          "group": "Desktop",
+          "short": "Desktop clock"
         },
         {
           "key": "background.visualiser.enabled",
           "type": "bool",
           "default": false,
-          "label": "Caelestia: music visualiser on the desktop"
+          "label": "Caelestia: music visualiser on the desktop",
+          "rice": "caelestia",
+          "group": "Desktop",
+          "short": "Music visualiser"
         },
         {
           "section": "Omarchy bar (other rices)"
@@ -660,6 +732,30 @@
           "key": "avatar",
           "type": "file",
           "label": "Avatar"
+        },
+        {
+          "key": "ndLockTilt",
+          "type": "num",
+          "min": 0,
+          "max": 15,
+          "step": 1,
+          "default": 8,
+          "label": "Nodes: lock screen boxes lean after the cursor, 0 — flat",
+          "rice": "nodes",
+          "group": "Lock, volume, sudo",
+          "short": "Lock screen tilt"
+        },
+        {
+          "key": "ndLockBack",
+          "type": "num",
+          "min": 3,
+          "max": 30,
+          "step": 1,
+          "default": 8,
+          "label": "Nodes: seconds without typing before the clock is back",
+          "rice": "nodes",
+          "group": "Lock, volume, sudo",
+          "short": "Clock returns after"
         }
       ]
     },
@@ -1093,12 +1189,18 @@
             "route",
             "free"
           ],
-          "label": "Star map (Space): controls it opens with — route (h/l along the workspace route, k/j to the uncharted belt, arrows show where a key leads) · free (WASD flight like the original); F switches"
+          "label": "Star map (Space): controls it opens with — route (h/l along the workspace route, k/j to the uncharted belt, arrows show where a key leads) · free (WASD flight like the original); F switches",
+          "rice": "space",
+          "group": "Star map",
+          "short": "Controls"
         },
         {
           "key": "starmapSpin",
           "type": "bool",
-          "label": "Star map (Space): planets spin inside a system (30 steps a second; costs GPU while you look)"
+          "label": "Star map (Space): planets spin inside a system (30 steps a second; costs GPU while you look)",
+          "rice": "space",
+          "group": "Star map",
+          "short": "Spinning planets"
         },
         {
           "key": "settingsSkin",
@@ -1123,7 +1225,8 @@
             "fantasy",
             "mono",
             "wired",
-            "hex"
+            "hex",
+            "nodes"
           ],
           "label": "Settings sheet skin (Super+Alt+I): auto — the rice's own"
         },
@@ -1138,9 +1241,10 @@
             "table",
             "modern",
             "tree",
-            "loadouts"
+            "loadouts",
+            "nodes"
           ],
-          "label": "Workspace overview — auto (by the rice) · grid (workspaces with live windows, drag to move) · starmap (3D star map: a galaxy of your workspaces and an uncharted belt, windows are planets; route or free flight) · voyage (the star map of elifouts as it is: take off from the land, fly freely with the mouse and WASD, land on a planet; Space's default) · tree (tmux choose-tree: workspaces, windows and tmux windows with a preview; default of HEX) · loadouts (Destiny 2 loadouts: a tile per workspace, live preview, its windows; default of Guardian)"
+          "label": "Workspace overview — auto (by the rice) · grid (workspaces with live windows, drag to move) · starmap (3D star map: a galaxy of your workspaces and an uncharted belt, windows are planets; route or free flight) · voyage (the star map of elifouts as it is: take off from the land, fly freely with the mouse and WASD, land on a planet; Space's default) · tree (tmux choose-tree: workspaces, windows and tmux windows with a preview; default of HEX) · loadouts (Destiny 2 loadouts: a tile per workspace, live preview, its windows; default of Guardian) · nodes (cards on tree lines with live windows, scratchpads below, type to filter; only with the Nodes rice)"
         },
         {
           "key": "bootIntro",
@@ -1153,9 +1257,10 @@
           "values": [
             "auto",
             "stock",
-            "glyph"
+            "glyph",
+            "nodes"
           ],
-          "label": "Super+Ctrl+V clipboard — auto (by the rice) · stock (Omarchy) · glyph (Clip from glyph-rice: filters, pins, preview card)"
+          "label": "Super+Ctrl+V clipboard — auto (by the rice) · stock (Omarchy) · glyph (Clip from glyph-rice: filters, pins, preview card) · nodes (a tree with filters, pins and a preview; only with the Nodes rice)"
         },
         {
           "key": "settingsPanel",
@@ -1195,7 +1300,10 @@
             "emblem",
             "laptop"
           ],
-          "label": "Guardian: figure in the middle of Super+M — core (faceted core) · emblem (sign of the element) · laptop; the S key there switches it too"
+          "label": "Guardian: figure in the middle of Super+M — core (faceted core) · emblem (sign of the element) · laptop; the S key there switches it too",
+          "rice": "guardian",
+          "group": "Guardian",
+          "short": "Super+M figure"
         },
         {
           "key": "gdHud",
@@ -1205,7 +1313,410 @@
             "always",
             "off"
           ],
-          "label": "Guardian: HUD on the desktop — empty (only on an empty workspace) · always (under the windows too) · off. While it is on, the corner widgets are hidden"
+          "label": "Guardian: HUD on the desktop — empty (only on an empty workspace) · always (under the windows too) · off. While it is on, the corner widgets are hidden",
+          "rice": "guardian",
+          "group": "Guardian",
+          "short": "HUD on the desktop"
+        },
+        {
+          "key": "ndClock",
+          "type": "bool",
+          "default": true,
+          "label": "Nodes: big workspace number with the clock on an empty workspace",
+          "rice": "nodes",
+          "group": "Desktop and corners",
+          "short": "Number and clock"
+        },
+        {
+          "key": "ndCorners",
+          "type": "bool",
+          "default": true,
+          "label": "Nodes: two thin corners that fly to the window you switch to",
+          "rice": "nodes",
+          "group": "Desktop and corners",
+          "short": "Flying corners"
+        },
+        {
+          "key": "ndLone",
+          "type": "bool",
+          "default": true,
+          "label": "Nodes: a lone window stands in a frame of empty space",
+          "rice": "nodes",
+          "group": "Desktop and corners",
+          "short": "Frame a lone window"
+        },
+        {
+          "key": "ndLines",
+          "type": "bool",
+          "default": true,
+          "label": "Nodes: edge lines, coordinates and size while a window is moved or resized",
+          "rice": "nodes",
+          "group": "Moving windows",
+          "short": "Edge lines and sizes"
+        },
+        {
+          "key": "ndCentre",
+          "type": "bool",
+          "default": true,
+          "label": "Nodes: centre lines as well while a window is moved or resized",
+          "rice": "nodes",
+          "group": "Moving windows",
+          "short": "Centre lines"
+        },
+        {
+          "key": "ndRing",
+          "type": "bool",
+          "default": false,
+          "label": "Nodes: a square around the pointer while SUPER is held",
+          "rice": "nodes",
+          "group": "Moving windows",
+          "short": "Square at the pointer"
+        },
+        {
+          "key": "ndTicks",
+          "type": "bool",
+          "default": true,
+          "label": "Nodes: workspace ticks at the screen edge, scratchpads at the bottom",
+          "rice": "nodes",
+          "group": "Workspace ticks",
+          "short": "Ticks at the edge"
+        },
+        {
+          "key": "ndCards",
+          "type": "bool",
+          "default": true,
+          "label": "Nodes: notification cards unfold from the ticks (off: the tick only blinks)",
+          "rice": "nodes",
+          "group": "Workspace ticks",
+          "short": "Notification cards"
+        },
+        {
+          "key": "ndCardTime",
+          "type": "num",
+          "min": 2,
+          "max": 20,
+          "step": 1,
+          "default": 6,
+          "label": "Nodes: a notification card stays for, seconds",
+          "rice": "nodes",
+          "group": "Workspace ticks",
+          "short": "Card stays for"
+        },
+        {
+          "key": "ndSudo",
+          "type": "bool",
+          "default": true,
+          "label": "Nodes: sudo asks for the password in a window, not in the terminal",
+          "rice": "nodes",
+          "group": "Lock, volume, sudo",
+          "short": "Password window"
+        },
+        {
+          "key": "ndDim",
+          "type": "num",
+          "min": 0,
+          "max": 90,
+          "step": 5,
+          "default": 50,
+          "label": "Nodes: how dark the desktop gets behind the centre",
+          "rice": "nodes",
+          "group": "Centre",
+          "short": "Background dim"
+        },
+        {
+          "key": "ndDrift",
+          "type": "num",
+          "min": 0,
+          "max": 60,
+          "step": 5,
+          "default": 30,
+          "label": "Nodes: how far the centre panels slide away from the cursor",
+          "rice": "nodes",
+          "group": "Centre",
+          "short": "Drift from the cursor"
+        },
+        {
+          "key": "ndTilt",
+          "type": "num",
+          "min": 0,
+          "max": 8,
+          "step": 1,
+          "default": 3,
+          "label": "Nodes: tilt of the centre panels, 0 keeps them flat",
+          "rice": "nodes",
+          "group": "Centre",
+          "short": "3D tilt"
+        },
+        {
+          "key": "ndBob",
+          "type": "num",
+          "min": 0,
+          "max": 12,
+          "step": 1,
+          "default": 5,
+          "label": "Nodes: how much the rows of the launcher and the clipboard bob, 0 keeps them still",
+          "rice": "nodes",
+          "group": "Centre",
+          "short": "Rows bobbing"
+        },
+        {
+          "key": "ndKeys",
+          "type": "bool",
+          "default": false,
+          "label": "Nodes: show the pressed keys at the bottom, typed text only as squares",
+          "rice": "nodes",
+          "group": "Tools",
+          "short": "Show keys"
+        },
+        {
+          "key": "ndHole",
+          "type": "bool",
+          "default": true,
+          "label": "Nodes: a corner that holds files: drop them in, drag them out",
+          "rice": "nodes",
+          "group": "Tools",
+          "short": "Black hole for files"
+        },
+        {
+          "key": "ndHoleSize",
+          "type": "num",
+          "min": 60,
+          "max": 160,
+          "step": 10,
+          "default": 90,
+          "label": "Nodes: size of the open corner for files",
+          "rice": "nodes",
+          "group": "Tools",
+          "short": "Size of the black hole"
+        },
+        {
+          "key": "ndHoleWeb",
+          "type": "bool",
+          "default": true,
+          "label": "Nodes: pictures dropped from a browser are downloaded",
+          "rice": "nodes",
+          "group": "Tools",
+          "short": "Pictures from the web"
+        },
+        {
+          "key": "ndVolStep",
+          "type": "num",
+          "min": 1,
+          "max": 10,
+          "step": 1,
+          "default": 3,
+          "label": "Nodes: step of the window volume, SUPER+SHIFT+scroll",
+          "rice": "nodes",
+          "group": "Tools",
+          "short": "Window volume step"
+        },
+        {
+          "key": "ndNotes",
+          "type": "text",
+          "default": "~/Notes",
+          "label": "Nodes: folder for the notes, an Obsidian vault will do",
+          "rice": "nodes",
+          "group": "Tools",
+          "short": "Notes folder"
+        },
+        {
+          "key": "ndEdgeVol",
+          "type": "bool",
+          "default": true,
+          "label": "Nodes: scroll at the left edge of the screen to change the volume",
+          "rice": "nodes",
+          "group": "Tools",
+          "short": "Volume at the left edge"
+        },
+        {
+          "key": "ndSounds",
+          "type": "bool",
+          "default": true,
+          "label": "Nodes: ticks when moving through the centre and the settings — needs sounds on and the Nodes sound pack",
+          "rice": "nodes",
+          "group": "Tools",
+          "short": "Interface sounds"
+        },
+        {
+          "key": "ndTimer",
+          "type": "num",
+          "min": 1,
+          "max": 120,
+          "step": 1,
+          "default": 25,
+          "label": "Nodes: the timer starts with this many minutes",
+          "rice": "nodes",
+          "group": "Timer",
+          "short": "Timer starts with"
+        },
+        {
+          "key": "ndChime",
+          "type": "bool",
+          "default": true,
+          "label": "Nodes: a sound when the time is up",
+          "rice": "nodes",
+          "group": "Timer",
+          "short": "Timer sound"
+        },
+        {
+          "key": "ndChimeVol",
+          "type": "num",
+          "min": 5,
+          "max": 100,
+          "step": 5,
+          "default": 70,
+          "label": "Nodes: how loud the timer rings",
+          "rice": "nodes",
+          "group": "Timer",
+          "short": "Timer volume"
+        },
+        {
+          "key": "ndRingFor",
+          "type": "num",
+          "min": 5,
+          "max": 300,
+          "step": 5,
+          "default": 60,
+          "label": "Nodes: the timer rings until stopped, at most this long",
+          "rice": "nodes",
+          "group": "Timer",
+          "short": "Timer rings for"
+        },
+        {
+          "key": "ndRipple",
+          "type": "num",
+          "min": 0,
+          "max": 5,
+          "step": 0.5,
+          "default": 1.5,
+          "label": "Nodes: seconds between the squares of a ringing timer, 0 — none",
+          "rice": "nodes",
+          "group": "Timer",
+          "short": "Squares every"
+        },
+        {
+          "key": "ndPair",
+          "type": "text",
+          "default": "USD RUB",
+          "label": "Nodes: exchange rate in the node mode, two currency codes",
+          "rice": "nodes",
+          "group": "Node mode",
+          "short": "Exchange rate"
+        },
+        {
+          "key": "ndWaterGoal",
+          "type": "num",
+          "min": 0,
+          "max": 5000,
+          "step": 250,
+          "default": 2000,
+          "label": "Nodes: water a day in the node mode, 0 hides the panel",
+          "rice": "nodes",
+          "group": "Node mode",
+          "short": "Water a day"
+        },
+        {
+          "key": "ndGlass",
+          "type": "num",
+          "min": 50,
+          "max": 1000,
+          "step": 50,
+          "default": 250,
+          "label": "Nodes: one glass of water",
+          "rice": "nodes",
+          "group": "Node mode",
+          "short": "One glass"
+        },
+        {
+          "key": "ndSong",
+          "type": "bool",
+          "default": true,
+          "label": "Nodes: the song playing now in the bottom left corner of the desktop",
+          "rice": "nodes",
+          "group": "Music",
+          "short": "Song in the corner"
+        },
+        {
+          "key": "ndLyricsSide",
+          "type": "enum",
+          "values": [
+            "bottom",
+            "top"
+          ],
+          "default": "bottom",
+          "label": "Nodes: edge of the screen for the lyrics (SUPER+Y)",
+          "rice": "nodes",
+          "group": "Music",
+          "short": "Lyrics at"
+        },
+        {
+          "key": "ndRomaji",
+          "type": "bool",
+          "default": true,
+          "label": "Nodes: romaji under Japanese lyrics",
+          "rice": "nodes",
+          "group": "Music",
+          "short": "Romaji"
+        },
+        {
+          "key": "ndStoryBeat",
+          "type": "bool",
+          "default": true,
+          "label": "Nodes: Spotify Story flashes to the beat",
+          "rice": "nodes",
+          "group": "Music",
+          "short": "Story: beat flashes"
+        },
+        {
+          "key": "ndStoryLyrics",
+          "type": "bool",
+          "default": false,
+          "label": "Nodes: lyrics in Spotify Story in place of the diamond",
+          "rice": "nodes",
+          "group": "Music",
+          "short": "Story: lyrics"
+        },
+        {
+          "key": "ndStoryLen",
+          "type": "num",
+          "min": 5,
+          "max": 60,
+          "step": 5,
+          "default": 15,
+          "label": "Nodes: length of the clip Spotify Story records",
+          "rice": "nodes",
+          "group": "Music",
+          "short": "Story: clip length"
+        },
+        {
+          "key": "ndStoryName",
+          "type": "text",
+          "default": "",
+          "label": "Nodes: name after // in Spotify Story, empty is the user name",
+          "rice": "nodes",
+          "group": "Music",
+          "short": "Story: name"
+        },
+        {
+          "key": "ndGrey",
+          "type": "bool",
+          "default": true,
+          "label": "Nodes: the screen turns grey on low battery",
+          "rice": "nodes",
+          "group": "Low battery",
+          "short": "Grey screen"
+        },
+        {
+          "key": "ndGreyAt",
+          "type": "num",
+          "min": 5,
+          "max": 50,
+          "step": 1,
+          "default": 15,
+          "label": "Nodes: low battery means below, %",
+          "rice": "nodes",
+          "group": "Low battery",
+          "short": "Below"
         },
         {
           "key": "deckDim",
@@ -1281,7 +1792,10 @@
           "key": "edgeMerge",
           "type": "bool",
           "default": true,
-          "label": "Merge cards with the bar / frame: a card at its edge sits flush and joins it (Vitreus)"
+          "label": "Merge cards with the bar / frame: a card at its edge sits flush and joins it (Vitreus)",
+          "rice": "vitreus",
+          "group": "Vitreus",
+          "short": "Merge cards with the bar"
         },
         {
           "key": "tint",
@@ -1329,7 +1843,10 @@
             "pipe",
             "digital"
           ],
-          "label": "Clock (vitreus): layout — rule (hours over minutes) · pipe (12 | 34) · digital (12:34)"
+          "label": "Clock (vitreus): layout — rule (hours over minutes) · pipe (12 | 34) · digital (12:34)",
+          "rice": "vitreus",
+          "group": "Vitreus",
+          "short": "Clock layout"
         },
         {
           "key": "clockVitreusSize",
@@ -1338,7 +1855,10 @@
           "max": 3,
           "step": 0.1,
           "default": 1.4,
-          "label": "Clock (vitreus): size"
+          "label": "Clock (vitreus): size",
+          "rice": "vitreus",
+          "group": "Vitreus",
+          "short": "Clock size"
         },
         {
           "key": "clockAnchor",
@@ -1761,9 +2281,22 @@
             "mono",
             "bruteon",
             "wired",
-            "hex"
+            "hex",
+            "nodes"
           ],
           "label": "OSD: style (edge — slides out of the screen edge / frame · space — square HUD plate at the bottom, from the Space rice · vitreus — a drop out of the right frame edge with a pencil slider)"
+        },
+        {
+          "key": "ndOsdDim",
+          "type": "num",
+          "min": 0,
+          "max": 90,
+          "step": 2,
+          "default": 46,
+          "label": "Nodes: how dark the window gets under the volume square, %",
+          "rice": "nodes",
+          "group": "Lock, volume, sudo",
+          "short": "Window dim under volume"
         },
         {
           "key": "osdFollowBar",
@@ -1936,7 +2469,8 @@
             "mono",
             "bruteon",
             "wired",
-            "hex"
+            "hex",
+            "nodes"
           ],
           "label": "Cards"
         },
@@ -2234,19 +2768,28 @@
           "key": "glyphEnabled",
           "type": "bool",
           "default": false,
-          "label": "Glyph: perimeter lighting"
+          "label": "Glyph: perimeter lighting",
+          "rice": "glyph",
+          "group": "Glyph light",
+          "short": "Perimeter lighting"
         },
         {
           "key": "glyphCriticalRed",
           "type": "bool",
           "default": true,
-          "label": "Glyph: signal red on critical alerts"
+          "label": "Glyph: signal red on critical alerts",
+          "rice": "glyph",
+          "group": "Glyph light",
+          "short": "Red on critical alerts"
         },
         {
           "key": "glyphCharger",
           "type": "bool",
           "default": true,
-          "label": "Glyph: rising beams on charger plug-in"
+          "label": "Glyph: rising beams on charger plug-in",
+          "rice": "glyph",
+          "group": "Glyph light",
+          "short": "Beams on charger plug-in"
         },
         {
           "key": "glyphInsetMode",
@@ -2256,7 +2799,10 @@
             "frame",
             "edge"
           ],
-          "label": "Glyph: path around the screen"
+          "label": "Glyph: path around the screen",
+          "rice": "glyph",
+          "group": "Glyph light",
+          "short": "Path"
         },
         {
           "section": "Appearance"
@@ -2265,13 +2811,19 @@
           "key": "glyphColor",
           "type": "color",
           "default": "foreground",
-          "label": "Glyph: light colour"
+          "label": "Glyph: light colour",
+          "rice": "glyph",
+          "group": "Glyph light",
+          "short": "Colour"
         },
         {
           "key": "glyphCriticalColor",
           "type": "color",
           "default": "urgent",
-          "label": "Glyph: critical colour"
+          "label": "Glyph: critical colour",
+          "rice": "glyph",
+          "group": "Glyph light",
+          "short": "Critical colour"
         },
         {
           "key": "glyphDuration",
@@ -2280,7 +2832,10 @@
           "max": 3000,
           "step": 100,
           "default": 1100,
-          "label": "Glyph: sweep duration, ms"
+          "label": "Glyph: sweep duration, ms",
+          "rice": "glyph",
+          "group": "Glyph light",
+          "short": "Sweep duration"
         },
         {
           "key": "glyphThickness",
@@ -2289,7 +2844,10 @@
           "max": 8,
           "step": 0.5,
           "default": 2.5,
-          "label": "Glyph: core thickness"
+          "label": "Glyph: core thickness",
+          "rice": "glyph",
+          "group": "Glyph light",
+          "short": "Thickness"
         }
       ]
     },
@@ -2550,7 +3108,10 @@
             "theme",
             "mono"
           ],
-          "label": "DOT-MATRIX: palette (theme — omarchy colours, mono — original black & white)"
+          "label": "DOT-MATRIX: palette (theme — omarchy colours, mono — original black & white)",
+          "rice": "dotmatrix",
+          "group": "DOT-MATRIX",
+          "short": "Palette"
         },
         {
           "section": "DOT-MATRIX colours"
@@ -2559,55 +3120,82 @@
           "key": "dotmatrixBg",
           "type": "color",
           "default": "default",
-          "label": "DOT-MATRIX: background (bar, drawers, cards)"
+          "label": "DOT-MATRIX: background (bar, drawers, cards)",
+          "rice": "dotmatrix",
+          "group": "DOT-MATRIX",
+          "short": "Background"
         },
         {
           "key": "dotmatrixFg",
           "type": "color",
           "default": "default",
-          "label": "DOT-MATRIX: text"
+          "label": "DOT-MATRIX: text",
+          "rice": "dotmatrix",
+          "group": "DOT-MATRIX",
+          "short": "Text"
         },
         {
           "key": "dotmatrixDim",
           "type": "color",
           "default": "default",
-          "label": "DOT-MATRIX: secondary text"
+          "label": "DOT-MATRIX: secondary text",
+          "rice": "dotmatrix",
+          "group": "DOT-MATRIX",
+          "short": "Secondary text"
         },
         {
           "key": "dotmatrixMuted",
           "type": "color",
           "default": "default",
-          "label": "DOT-MATRIX: labels and app names"
+          "label": "DOT-MATRIX: labels and app names",
+          "rice": "dotmatrix",
+          "group": "DOT-MATRIX",
+          "short": "Muted"
         },
         {
           "key": "dotmatrixLine",
           "type": "color",
           "default": "default",
-          "label": "DOT-MATRIX: hairlines and card borders"
+          "label": "DOT-MATRIX: hairlines and card borders",
+          "rice": "dotmatrix",
+          "group": "DOT-MATRIX",
+          "short": "Lines"
         },
         {
           "key": "dotmatrixSurface",
           "type": "color",
           "default": "default",
-          "label": "DOT-MATRIX: raised surfaces (rows, fields)"
+          "label": "DOT-MATRIX: raised surfaces (rows, fields)",
+          "rice": "dotmatrix",
+          "group": "DOT-MATRIX",
+          "short": "Raised surfaces"
         },
         {
           "key": "dotmatrixLit",
           "type": "color",
           "default": "default",
-          "label": "DOT-MATRIX: lit LEDs, sliders, active toggles"
+          "label": "DOT-MATRIX: lit LEDs, sliders, active toggles",
+          "rice": "dotmatrix",
+          "group": "DOT-MATRIX",
+          "short": "Lit dots"
         },
         {
           "key": "dotmatrixSignal",
           "type": "color",
           "default": "default",
-          "label": "DOT-MATRIX: signal (accent marks and indicators)"
+          "label": "DOT-MATRIX: signal (accent marks and indicators)",
+          "rice": "dotmatrix",
+          "group": "DOT-MATRIX",
+          "short": "Signal"
         },
         {
           "key": "dotmatrixDanger",
           "type": "color",
           "default": "default",
-          "label": "DOT-MATRIX: danger (critical, confirmations)"
+          "label": "DOT-MATRIX: danger (critical, confirmations)",
+          "rice": "dotmatrix",
+          "group": "DOT-MATRIX",
+          "short": "Danger"
         }
       ]
     },
@@ -2977,6 +3565,30 @@
             "master"
           ],
           "label": "Tiling layout: dwindle (spiral) · master (one big window)"
+        },
+        {
+          "key": "windowTapeMain",
+          "type": "num",
+          "min": 0.3,
+          "max": 0.85,
+          "step": 0.05,
+          "default": 0.6,
+          "label": "Tape layout: width of the main window",
+          "rice": "nodes",
+          "group": "Tape layout",
+          "short": "Main window width"
+        },
+        {
+          "key": "windowTapeSide",
+          "type": "num",
+          "min": 0.3,
+          "max": 1,
+          "step": 0.05,
+          "default": 0.85,
+          "label": "Tape layout: height of a side window",
+          "rice": "nodes",
+          "group": "Tape layout",
+          "short": "Side window height"
         }
       ]
     },

@@ -10,6 +10,7 @@
 #   neumorph — приглушённые мягкие «тук»                  brutal — жёсткие клики и низкие удары
 #   retro    — 8-битные квадраты, свои мотивы             neon   — синт-пила с проходом фильтра, хорус
 #   hex      — щелчки реле, тональный набор, модем
+#   nodes    — сухие щелчки и писк точечного табло; ещё tick и toggle — шаг и нажатие в его окнах
 import os
 import subprocess
 import sys
@@ -20,6 +21,7 @@ import numpy as np
 
 SR = 48000
 EVENTS = ("open", "close", "switch", "special", "fullscreen", "lock", "power", "menu", "notify", "critical", "volume")
+EXTRA = {"nodes": ("tick", "toggle")}
 RNG = np.random.default_rng(20261104)
 
 
@@ -329,9 +331,37 @@ def hexa(ev):
     }[ev]
 
 
+def nodes(ev):
+    """Nodes: точечное табло — сухой щелчок, короткий чистый писк, квадрат для тревоги."""
+    def tick(f=2600, d=0.014, a=1.0):
+        return (sine(f, d) * env(d, 0.0003, d * 0.35, 5) + 0.35 * band(noise(d), 3000, 9000) * env(d, 0.0002, d * 0.15, 6)) * a
+
+    def pip(f, d=0.05, a=0.8):
+        return (sine(f, d) + 0.18 * sine(note(f) * 2, d)) * a * env(d, 0.001, d * 0.8, 5)
+
+    def thud(f=190, d=0.06):
+        return sine(f, d, f * 0.55) * env(d, 0.0006, d * 0.6, 5)
+
+    return {
+        "tick": tick(),
+        "toggle": seq(tick(1900, 0.016), (thud(240, 0.035) * 0.6, 0.004)),
+        "open": seq(tick(1700), (pip(1175), 0.03), (pip(1760, 0.07), 0.075)),
+        "close": seq(pip(1760, 0.04), (pip(1175, 0.06), 0.045), (tick(1500), 0.1)),
+        "switch": seq(tick(2200), (tick(2900, a=0.7), 0.035)),
+        "special": seq(tick(1500), (tick(2000), 0.03), (tick(2600), 0.06), (pip(1319, 0.06), 0.08)),
+        "fullscreen": seq(thud(150, 0.08), *[(tick(1400 + i * 260, a=0.7), 0.02 + i * 0.022) for i in range(6)]),
+        "lock": seq(thud(170, 0.07), (tick(1200), 0.05), (thud(120, 0.1), 0.11)),
+        "power": seq(*[(pip(f, 0.08), i * 0.075) for i, f in enumerate((1760, 1319, 880, 587))], (thud(110, 0.16), 0.3)),
+        "menu": seq(tick(2100), (thud(260, 0.04) * 0.7, 0.003), (tick(3000, a=0.6), 0.04)),
+        "notify": seq(pip(1568, 0.06), (pip(2093, 0.12), 0.085)),
+        "critical": seq(*[(square(f, 0.07, 0.5) * 0.4 * env(0.07, 0.001, 0.3, 2), i * 0.1) for i, f in enumerate((988, 988, 740))]),
+        "volume": tick(2400, 0.012),
+    }[ev]
+
+
 PACKS = {"flat": flat, "glass": glass, "fluent": fluent, "paper": paper,
-         "neumorph": neumorph, "brutal": brutal, "retro": retro, "neon": neon, "hex": hexa}
-PEAK = {"brutal": 0.55, "neon": 0.5, "retro": 0.45, "hex": 0.5}
+         "neumorph": neumorph, "brutal": brutal, "retro": retro, "neon": neon, "hex": hexa, "nodes": nodes}
+PEAK = {"brutal": 0.55, "neon": 0.5, "retro": 0.45, "hex": 0.5, "nodes": 0.45}
 
 
 def write_ogg(x, path, tmp):
@@ -352,9 +382,9 @@ def main():
         for name in names:
             out = os.path.join(root, name)
             os.makedirs(out, exist_ok=True)
-            for ev in EVENTS:
+            for ev in EVENTS + EXTRA.get(name, ()):
                 write_ogg(finish(PACKS[name](ev), PEAK.get(name, 0.6)), os.path.join(out, ev + ".ogg"), tmp)
-            print(name, len(EVENTS))
+            print(name, len(EVENTS + EXTRA.get(name, ())))
 
 
 if __name__ == "__main__":

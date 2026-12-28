@@ -213,6 +213,18 @@ do
 	end
 end
 
+-- Раскладка «главное окно и лента» (hypr/tape.lua): включается на столе по Tape.toggle()
+if exists(plugin .. "/hypr/tape.lua") then
+	dofile(plugin .. "/hypr/tape.lua")
+end
+
+-- Клавиши райса: файл keys.lua темы. Он загружается после своих привязок пользователя и потому важнее их; другая тема —
+-- файла нет, и привязки прежние.
+local keys = state .. "/omarchy/current/theme/keys.lua"
+if exists(keys) then
+	dofile(keys)
+end
+
 -- The animation preset picked in the Customizer.
 local anims = state .. "/omarchy-customizer/animations.lua"
 if exists(anims) then

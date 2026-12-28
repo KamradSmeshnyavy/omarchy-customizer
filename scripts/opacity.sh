@@ -37,6 +37,7 @@ PRESETS=(
     "wired   0.92 0.85"
     "hex     0.95 0.88"
     "guardian 0.94 0.88"
+    "nodes   1.00 1.00"
 )
 DEFAULT=subtle
 
